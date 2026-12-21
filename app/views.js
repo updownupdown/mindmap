@@ -75,7 +75,8 @@ function intro() {
 /** A dim star with plenty of lit neighbours, rotating daily. */
 function suggestion() {
   const s = store.get();
-  const dark = G.nodes.filter((n) => !s.read[n.title]);
+  // Unread articles of a comfortable length (about 3 to 20 minutes), not the broad overviews.
+  const dark = G.nodes.filter((n) => !s.read[n.title] && n.words >= 600 && n.words <= 4600);
   if (!dark.length) return null;
   const score = (n) => n.in.filter((i) => s.seen[G.nodes[i].title]).length * 3 + n.in.length / 10 + (s.seen[n.title] ? 2 : 0);
   const top = dark.sort((a, b) => score(b) - score(a)).slice(0, 12);
