@@ -31,14 +31,15 @@ export function layout(realmOf, out, realmCount) {
   const C = Array.from({ length: realmCount }, (_, r) => {
     const a = (r / realmCount) * Math.PI * 2;
     const R = SP * 9;
-    return [Math.cos(a) * R, Math.sin(a) * R];
+    return [Math.cos(a) * R * 0.7, Math.sin(a) * R * 1.4];
   });
   const gap = SP * 1.6;
   for (let it = 0; it < 3000; it++) {
     const t = 1 - it / 3000;
     // Attraction by affinity, and a pull to the middle so the sky stays round.
     for (let a = 0; a < realmCount; a++) {
-      let fx = -C[a][0] * 0.002, fy = -C[a][1] * 0.002;
+      // Pull to the middle, harder sideways, so the sky comes out taller than wide: a phone's shape.
+      let fx = -C[a][0] * 0.009, fy = -C[a][1] * 0.0008;
       for (let b = 0; b < realmCount; b++) {
         if (a === b) continue;
         const dx = C[b][0] - C[a][0], dy = C[b][1] - C[a][1];
@@ -81,7 +82,7 @@ export function layout(realmOf, out, realmCount) {
         let d2 = dx * dx + dy * dy;
         if (d2 < 0.01) { dx = rand() - 0.5; dy = rand() - 0.5; d2 = 0.5; }
         const d = Math.sqrt(d2);
-        const f = (SP * SP) / d2 * SP * 0.5;
+        const f = Math.min((SP * SP) / d2 * SP * 0.16, SP);
         F[i][0] -= (dx / d) * f; F[i][1] -= (dy / d) * f;
         F[j][0] += (dx / d) * f; F[j][1] += (dy / d) * f;
       }
@@ -100,7 +101,7 @@ export function layout(realmOf, out, realmCount) {
         for (const [me, other] of [[a, rb], [b, ra]]) {
           const dx = C[other][0] - P[me][0], dy = C[other][1] - P[me][1];
           const d = Math.hypot(dx, dy) || 1;
-          F[me][0] += (dx / d) * 0.35 * w; F[me][1] += (dy / d) * 0.35 * w;
+          F[me][0] += (dx / d) * 0.07 * w; F[me][1] += (dy / d) * 0.07 * w;
         }
       }
     }
@@ -117,10 +118,9 @@ export function layout(realmOf, out, realmCount) {
     }
   }
 
-  // 3. Fit into a 0–1000 box (keeping proportions) and round.
+  // 3. Fit into a box 1000 across its longer side (keeping proportions) and round.
   const xs = P.map((p) => p[0]), ys = P.map((p) => p[1]);
   const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
   const s = 1000 / Math.max(maxX - minX, maxY - minY, 1);
-  const ox = (1000 - (maxX - minX) * s) / 2, oy = (1000 - (maxY - minY) * s) / 2;
-  return P.map(([x, y]) => [Math.round((x - minX) * s + ox), Math.round((y - minY) * s + oy)]);
+  return P.map(([x, y]) => [Math.round((x - minX) * s), Math.round((y - minY) * s)]);
 }

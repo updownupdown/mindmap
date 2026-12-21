@@ -38,6 +38,7 @@ export function renderToday(main) {
   }
 
   if (t && !t.done) prefetch(byName(T.here(t)?.title || t.from));
+  if (!s.settings.introSeen) { store.update((x) => { x.settings.introSeen = 1; }); setTimeout(intro, 400); }
   main.innerHTML = `<div class="wrap">
     ${head('', '')}
     ${daily}
@@ -59,6 +60,18 @@ export function renderToday(main) {
   </div>`;
 }
 
+function intro() {
+  const el = sheet(`<div class="sheet-body"><h2 class="sheet-title">Welcome to Mindmap</h2>
+    <p class="muted mt-s">A map of psychology, made of ${G.nodes.length} Wikipedia articles and the links between them.</p>
+    <ul class="intro-steps">
+      <li>${ICON.trail}<span><b>Follow a trail</b>Each day, get from one idea to another by following the articles’ own links, in as few steps as you can.</span></li>
+      <li>${ICON.map}<span><b>Light up the map</b>Every article you meet becomes a star. Read one through and it shines.</span></li>
+      <li>${ICON.book}<span><b>Read as you go</b>Any article opens in the app, with links to the rest of the map picked out in colour.</span></li>
+    </ul>
+    <button class="btn primary full mt" data-close>Start exploring</button></div>`, { label: 'Welcome to Mindmap' });
+  return el;
+}
+
 /** A dim star with plenty of lit neighbours, rotating daily. */
 function suggestion() {
   const s = store.get();
@@ -77,7 +90,8 @@ function week() {
     const k = store.addDays(store.today(), -i);
     const t = s.daily[k];
     const st = t?.done ? (t.gaveUp ? 'gave' : T.steps(t) <= t.par ? 'par' : 'done') : t?.started ? 'part' : '';
-    days.push(`<li class="${st} ${i === 0 ? 'now' : ''}"><span class="wd">${esc(fmtDay(k, { weekday: 'narrow' }))}</span><span class="wdot" title="${esc(fmtDay(k))}${st ? `: ${st === 'par' ? 'on par' : st === 'done' ? 'done' : st === 'gave' ? 'revealed' : 'started'}` : ''}"></span></li>`);
+    const label = `${fmtDay(k, { weekday: 'long', month: 'short', day: 'numeric' })}: ${st === 'par' ? 'on par' : st === 'done' ? 'done' : st === 'gave' ? 'revealed' : st === 'part' ? 'started' : 'not played'}`;
+    days.push(`<li class="${st} ${i === 0 ? 'now' : ''}"><a href="#/play/daily-${k}" aria-label="${esc(label)}"><span class="wd" aria-hidden="true">${esc(fmtDay(k, { weekday: 'narrow' }))}</span><span class="wdot"></span></a></li>`);
   }
   return `<ol class="week" aria-label="This week’s trails">${days.join('')}</ol>`;
 }
@@ -89,7 +103,8 @@ function miniMap() {
     const st = s.read[n.title] ? 'r' : s.seen[n.title] ? 's' : 'd';
     h += `<circle cx="${n.x}" cy="${n.y}" r="${st === 'r' ? 7 : st === 's' ? 5.5 : 3.4}" fill="${G.realms[n.realm].color}" opacity="${st === 'd' ? 0.28 : 1}"/>`;
   }
-  return `<svg class="mm-svg" viewBox="-30 -30 1060 1060" aria-hidden="true" preserveAspectRatio="xMidYMid slice">${h}</svg>`;
+  const b = G.box;
+  return `<svg class="mm-svg" viewBox="${b.x0 - 30} ${b.y0 - 30} ${b.x1 - b.x0 + 60} ${b.y1 - b.y0 + 60}" aria-hidden="true" preserveAspectRatio="xMidYMid slice">${h}</svg>`;
 }
 
 // ---------- Trails ----------

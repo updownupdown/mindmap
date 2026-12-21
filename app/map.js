@@ -117,7 +117,8 @@ export function renderMap(main, { query }) {
   // ----- Camera -----
   const measure = () => { const b = svg.getBoundingClientRect(); W = b.width; H = b.height; };
   measure();
-  const fitView = (box = { x0: 0, y0: 0, x1: 1000, y1: 1000 }, pad = 0.9) => {
+  const whole = () => ({ x0: G.box.x0 - 30, y0: G.box.y0 - 30, x1: G.box.x1 + 30, y1: G.box.y1 + 30 });
+  const fitView = (box = whole(), pad = 0.96) => {
     const k = Math.min(W / (box.x1 - box.x0), (H - 150) / (box.y1 - box.y0)) * pad;
     return { k, x: W / 2 - ((box.x0 + box.x1) / 2) * k, y: (H + 30) / 2 - ((box.y0 + box.y1) / 2) * k };
   };
@@ -153,13 +154,35 @@ export function renderMap(main, { query }) {
     }
     glows.forEach((c) => c.setAttribute('r', (18 * grow / k).toFixed(2)));
     for (const c of gPatch.children) c.style.opacity = realmSel >= 0 && +c.dataset.r !== realmSel ? 0.25 : 1;
-    realmLabels.forEach((t, i) => {
+    // Realm names: largest realms first; a name that would overlap one already placed waits
+    // until you zoom in far enough for both to fit.
+    const placed = [];
+    const order = G.realms.map((r, i) => i).sort((a, b) => (a === realmSel ? -1 : b === realmSel ? 1 : G.realms[b].nodes.length - G.realms[a].nodes.length));
+    for (const i of order) {
+      const t = realmLabels[i], r = G.realms[i];
       t.setAttribute('font-size', (13.5 / k).toFixed(2));
-      t.style.opacity = zoom > 3.2 ? 0 : realmSel >= 0 && i !== realmSel ? 0.25 : 1;
-    });
+      const w = r.name.length * 13.5 * 0.56, h = 18;
+      const x = r.cx * k + view.x, y = r.cy * k + view.y;
+      const box = [x - w / 2, y - h / 2, x + w / 2, y + h / 2];
+      const clash = placed.some((b) => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1]);
+      if (!clash) placed.push(box);
+      t.style.opacity = zoom > 3.2 || clash ? 0 : realmSel >= 0 && i !== realmSel ? 0.25 : 1;
+    }
     // Edge styles only change with the selection, not with every frame of a pan or zoom.
     if (edgeKey !== `${selected}/${realmSel}`) {
       edgeKey = `${selected}/${realmSel}`;
+      // A selected star shows all its links, lit or not.
+      gEdges.querySelectorAll('line.temp').forEach((l) => l.remove());
+      if (selected >= 0) {
+        const n = G.nodes[selected];
+        let h = '';
+        for (const j of n.out) {
+          const m = G.nodes[j];
+          if (isLit(n) && isLit(m)) continue;
+          h += `<line x1="${n.x}" y1="${n.y}" x2="${m.x}" y2="${m.y}" stroke="${G.realms[n.realm].color}" class="temp hot" data-a="${n.id}" data-b="${m.id}" vector-effect="non-scaling-stroke"/>`;
+        }
+        gEdges.insertAdjacentHTML('beforeend', h);
+      }
       for (const l of gEdges.children) {
         const a = +l.dataset.a, b = +l.dataset.b;
         l.classList.toggle('hot', a === selected || b === selected);
@@ -263,6 +286,14 @@ export function renderMap(main, { query }) {
   svg.addEventListener('pointerup', end);
   svg.addEventListener('pointercancel', end);
   svg.addEventListener('wheel', (e) => { e.preventDefault(); const [x, y] = local(e); zoomAt(x, y, Math.exp(-e.deltaY * 0.0015)); }, { passive: false });
+  svg.setAttribute('tabindex', '0');
+  svg.addEventListener('keydown', (e) => {
+    const step = 60;
+    const moves = { ArrowLeft: [step, 0], ArrowRight: [-step, 0], ArrowUp: [0, step], ArrowDown: [0, -step] };
+    if (moves[e.key]) { view.x += moves[e.key][0]; view.y += moves[e.key][1]; apply(); e.preventDefault(); }
+    else if (e.key === '+' || e.key === '=') { zoomAt(W / 2, H / 2, 1.4); e.preventDefault(); }
+    else if (e.key === '-') { zoomAt(W / 2, H / 2, 1 / 1.4); e.preventDefault(); }
+  });
   svg.addEventListener('dblclick', (e) => { const [x, y] = local(e); zoomAt(x, y, 2); });
 
   function tap([px, py]) {

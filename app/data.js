@@ -1,7 +1,7 @@
 // The map: articles, the links between them, and the realms they belong to.
 // Built from Wikipedia by tools/build-graph.mjs and shipped as data/graph.json.
 
-export const G = { realms: [], nodes: [], built: '', ready: false };
+export const G = { realms: [], nodes: [], built: '', ready: false, box: { x0: 0, y0: 0, x1: 1000, y1: 1000 } };
 const byTitle = new Map();
 const bySlug = new Map();
 
@@ -27,6 +27,8 @@ export async function loadGraph() {
     r.cx = mine.reduce((s, n) => s + n.x, 0) / (mine.length || 1);
     r.cy = mine.reduce((s, n) => s + n.y, 0) / (mine.length || 1);
   });
+  const xs = G.nodes.map((n) => n.x), ys = G.nodes.map((n) => n.y);
+  G.box = { x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys) };
   G.ready = true;
   return G;
 }

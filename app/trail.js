@@ -10,6 +10,11 @@ export function dist(trail) {
   return distCache.get(to.id);
 }
 
+// A light tap of the phone's vibration on each step (Android), unless reduced motion is on.
+function buzz(p) {
+  try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) navigator.vibrate?.(p); } catch { /* not supported */ }
+}
+
 export const steps = (t) => t.path.length - 1 + (t.back || 0);
 export const here = (t) => byName(t.path[t.path.length - 1]);
 export const valid = (t) => !!(t && byName(t.from) && byName(t.to) && t.path.every((p) => byName(p)));
@@ -52,7 +57,13 @@ export function newFree({ par = 4, realm = null, to = null, from = null } = {}) 
 export function find(id) {
   const s = store.get();
   if (id === 'daily') return daily();
-  if (id.startsWith('daily-')) return s.daily[id.slice(6)] || null;
+  if (id.startsWith('daily-')) {
+    const key = id.slice(6);
+    if (s.daily[key]) return s.daily[key];
+    // A missed day from the past month can still be played.
+    const now = store.today();
+    return /^\d{4}-\d{2}-\d{2}$/.test(key) && key <= now && key >= store.addDays(now, -30) ? daily(key) : null;
+  }
   return s.trails.find((t) => t.id === id) || null;
 }
 export const unfinished = () => [...store.get().trails].reverse().find((t) => !t.done && t.started && valid(t)) || null;
@@ -81,6 +92,7 @@ export function step(t, id) {
   if (lit) t.lit.push(n.title);
   const won = n.title === t.to;
   if (won) { t.done = true; t.ended = Date.now(); }
+  buzz(won ? [18, 60, 28] : 8);
   save(t);
   return { won, lit };
 }

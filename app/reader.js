@@ -101,7 +101,8 @@ export function renderReader(main, { slug: s, query }) {
       const head = sec !== last ? `<li class="group">${esc(sec)}</li>` : '';
       last = sec;
       const tgt = inTrail && m.title === trail.to;
-      return `${head}<li><button class="li ${tgt ? 'is-target' : ''}" data-go="${id}">${dot(G.realms[m.realm].color)}<span class="grow"><span class="li-t">${esc(m.title)}</span><span class="li-d">${esc(m.desc)}</span></span>${tgt ? `<span class="tag target">target</span>` : ''}</button></li>`;
+      const been = inTrail && trail.path.includes(m.title);
+      return `${head}<li><button class="li ${tgt ? 'is-target' : ''} ${been ? 'visited' : ''}" data-go="${id}">${dot(G.realms[m.realm].color)}<span class="grow"><span class="li-t">${esc(m.title)}</span><span class="li-d">${esc(m.desc)}</span></span>${tgt ? `<span class="tag target">target</span>` : been ? '<span class="tag">visited</span>' : ''}</button></li>`;
     }).join('');
     const el = sheet(`<div class="sheet-body"><h2 class="sheet-title">Links to the map</h2><p class="muted small">${seen.size} in this article, in reading order.${inTrail ? ' Tap one to follow it.' : ''}</p><ul class="pick-list sheet-links">${rows}</ul></div>`, { label: 'Links to the map' });
     el.addEventListener('click', (ev) => {
