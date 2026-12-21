@@ -4,6 +4,7 @@ import * as T from './trail.js';
 import * as store from './store.js';
 import { esc, ICON, dot, sheet, closeSheet, toast, sparkle, fmtDay, confirmSheet, reducedMotion } from './ui.js';
 import { navigate } from './main.js';
+import { prefetch } from './wiki.js';
 
 const realmColor = (n) => G.realms[n.realm].color;
 
@@ -15,7 +16,6 @@ export function renderPlay(main, { id }) {
   }
   T.start(t);
   let filter = '';
-  let lastFocus = null;
 
   const draw = (anim = '') => {
     if (t.done) { drawDone(main, t); return; }
@@ -94,7 +94,8 @@ export function renderPlay(main, { id }) {
         again.focus(); again.setSelectionRange(pos, pos);
       });
     }
-    if (lastFocus === 'top') main.querySelector('.here-t')?.setAttribute('tabindex', '-1');
+    // Have the current article ready for when the reader opens it.
+    prefetch(cur);
   };
 
   main.onclick = async (e) => {

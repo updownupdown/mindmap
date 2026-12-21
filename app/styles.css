@@ -335,8 +335,9 @@ body[data-view="map"] #main { padding: 0; }
 .sky { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
 .sky:active { cursor: grabbing; }
 .dust circle { fill: #fff; opacity: .18; }
+.patches circle { transition: opacity .3s; pointer-events: none; }
 .star { fill: var(--c); transition: opacity .3s; }
-.star.dark { fill: color-mix(in srgb, var(--c) 55%, #8F96B8); opacity: .42; }
+.star.dark { fill: color-mix(in srgb, var(--c) 60%, #A9B0D0); opacity: .5; }
 .star.seen { opacity: .95; }
 .star.read { fill: color-mix(in srgb, var(--c) 70%, #fff); }
 .star.read:nth-child(5n) { animation: twinkle 4s ease-in-out infinite; }

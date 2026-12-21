@@ -24,7 +24,7 @@ export function renderMap(main, { query }) {
         <radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
       </defs>
       <g class="dust" aria-hidden="true"></g>
-      <g class="cam"><g class="edges"></g><g class="route"></g><g class="stars"></g><g class="labels"></g></g>
+      <g class="cam"><g class="patches"></g><g class="edges"></g><g class="route"></g><g class="stars"></g><g class="labels"></g></g>
     </svg>
     <div class="map-top">
       <div>
@@ -95,6 +95,14 @@ export function renderMap(main, { query }) {
       <circle cx="${to.x}" cy="${to.y}" class="route-target" r="9" vector-effect="non-scaling-stroke"/>`;
   }
 
+  // ----- Soft patches of colour behind each realm -----
+  const gPatch = g.querySelector('.patches');
+  gPatch.innerHTML = G.realms.map((r) => {
+    const rad = Math.max(...r.nodes.map((i) => Math.hypot(G.nodes[i].x - r.cx, G.nodes[i].y - r.cy))) + 18;
+    return `<circle cx="${r.cx.toFixed(1)}" cy="${r.cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="url(#patch-${r.index})" data-r="${r.index}"/>`;
+  }).join('');
+  svg.querySelector('defs').insertAdjacentHTML('beforeend', G.realms.map((r) => `<radialGradient id="patch-${r.index}"><stop offset="0" stop-color="${r.color}" stop-opacity=".16"/><stop offset=".7" stop-color="${r.color}" stop-opacity=".07"/><stop offset="1" stop-color="${r.color}" stop-opacity="0"/></radialGradient>`).join(''));
+
   // ----- Labels -----
   const realmLabels = G.realms.map((r) => {
     const t = document.createElementNS(NS, 'text');
@@ -138,23 +146,30 @@ export function renderMap(main, { query }) {
     const k = view.k, zoom = k / base();
     const grow = Math.pow(zoom, 0.55);
     for (const x of stars) {
-      const r = (x.state === 'read' ? 3.6 : x.state === 'seen' ? 2.7 : 1.7) * grow / k * (x.n.id === selected ? 1.6 : 1) * (onRoute.has(x.n.id) ? 1.3 : 1);
+      const r = (x.state === 'read' ? 4.6 : x.state === 'seen' ? 3.6 : 2.4) * grow / k * (x.n.id === selected ? 1.6 : 1) * (onRoute.has(x.n.id) ? 1.3 : 1);
       x.c.setAttribute('r', r.toFixed(2));
       x.c.classList.toggle('dim', realmSel >= 0 && x.n.realm !== realmSel);
       x.c.classList.toggle('sel', x.n.id === selected);
     }
-    glows.forEach((c) => c.setAttribute('r', (16 * grow / k).toFixed(2)));
+    glows.forEach((c) => c.setAttribute('r', (18 * grow / k).toFixed(2)));
+    for (const c of gPatch.children) c.style.opacity = realmSel >= 0 && +c.dataset.r !== realmSel ? 0.25 : 1;
     realmLabels.forEach((t, i) => {
-      t.setAttribute('font-size', (13 / k).toFixed(2));
+      t.setAttribute('font-size', (13.5 / k).toFixed(2));
       t.style.opacity = zoom > 3.2 ? 0 : realmSel >= 0 && i !== realmSel ? 0.25 : 1;
     });
-    for (const l of gEdges.children) {
-      const a = +l.dataset.a, b = +l.dataset.b;
-      l.classList.toggle('hot', a === selected || b === selected);
-      l.classList.toggle('dim', realmSel >= 0 && G.nodes[a].realm !== realmSel && G.nodes[b].realm !== realmSel);
+    // Edge styles only change with the selection, not with every frame of a pan or zoom.
+    if (edgeKey !== `${selected}/${realmSel}`) {
+      edgeKey = `${selected}/${realmSel}`;
+      for (const l of gEdges.children) {
+        const a = +l.dataset.a, b = +l.dataset.b;
+        l.classList.toggle('hot', a === selected || b === selected);
+        l.classList.toggle('dim', realmSel >= 0 && G.nodes[a].realm !== realmSel && G.nodes[b].realm !== realmSel);
+      }
     }
-    drawNodeLabels(zoom);
+    clearTimeout(labelTimer);
+    labelTimer = setTimeout(() => drawNodeLabels(zoom), pts.size ? 140 : 0);
   }
+  let edgeKey = '', labelTimer = 0;
   function drawNodeLabels(zoom) {
     nodeLabels.forEach((t) => t.remove());
     nodeLabels = [];
@@ -284,7 +299,7 @@ export function renderMap(main, { query }) {
 
   apply();
   if (focusNode) setTimeout(() => nodeSheet(focusNode), 250);
-  return () => { removeEventListener('resize', onResize); cancelAnimationFrame(anim); cancelAnimationFrame(raf); closeSheet(true); };
+  return () => { clearTimeout(labelTimer); removeEventListener('resize', onResize); cancelAnimationFrame(anim); cancelAnimationFrame(raf); closeSheet(true); };
 }
 
 function nodeSheet(n) {

@@ -1,6 +1,8 @@
 // Mindmap's offline worker. The app and the map are cached so everything but full articles
-// works offline (articles are saved by the app itself). Network first for the app's own files,
-// so a reload shows the newest version; the cache answers when there's no network.
+// works offline (articles are saved by the app itself).
+// - Fonts and icons never change: cache first.
+// - The app's code, page and map: network first, but if the network takes longer than
+//   2.5 seconds the cached copy answers, so a weak signal never holds the app up.
 const VERSION = 'mindmap-__VERSION__';
 const FILES = [
   './', './index.html', './manifest.webmanifest', './data/graph.json',
@@ -16,9 +18,12 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     for (const key of await caches.keys()) if (key.startsWith('mindmap-') && key !== VERSION && !key.startsWith('mindmap-articles')) await caches.delete(key);
+    if (self.registration.navigationPreload) await self.registration.navigationPreload.enable().catch(() => {});
     await self.clients.claim();
   })());
 });
+
+const STATIC = /\/(fonts|icons)\//;
 
 self.addEventListener('fetch', (event) => {
   const req = event.request;
@@ -27,14 +32,30 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return; // Wikipedia is handled by the page
   event.respondWith((async () => {
     const cache = await caches.open(VERSION);
-    try {
-      const res = await fetch(req, { cache: 'no-cache' });
-      if (res.ok && res.type === 'basic') cache.put(req, res.clone()).catch(() => {});
+    if (STATIC.test(url.pathname)) {
+      const hit = await cache.match(req, { ignoreSearch: true });
+      if (hit) return hit;
+    }
+    const network = (async () => {
+      const res = (req.mode === 'navigate' && (await event.preloadResponse)) || (await fetch(req, { cache: 'no-cache' }));
+      if (res.ok && res.type === 'basic') { const copy = res.clone(); cache.put(req, copy).catch(() => {}); }
       return res;
-    } catch (err) {
+    })();
+    const fallback = async () => {
       const hit = await cache.match(req, { ignoreSearch: true });
       if (hit) return hit;
       if (req.mode === 'navigate') { const page = await cache.match('./index.html'); if (page) return page; }
+      return null;
+    };
+    network.catch(() => {});
+    const slow = new Promise((resolve) => setTimeout(resolve, 2500, 'slow'));
+    try {
+      const first = await Promise.race([network, slow]);
+      if (first !== 'slow') return first;
+      return (await fallback()) || (await network);
+    } catch (err) {
+      const hit = await fallback();
+      if (hit) return hit;
       throw err;
     }
   })());

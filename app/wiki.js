@@ -124,7 +124,8 @@ async function cacheOpen() { try { return await caches.open(CACHE); } catch { re
 const keyFor = (n) => `${location.origin}${location.pathname.replace(/[^/]*$/, '')}__article/${n.rev || slug(n.title)}`;
 
 async function fromWikipedia(n) {
-  const base = { action: 'parse', prop: 'text', format: 'json', formatversion: '2', origin: '*', disableeditsection: '1', disabletoc: '1', disablelimitreport: '1' };
+  // A revision never changes, so Wikipedia's servers may cache the answer for a month.
+  const base = { action: 'parse', prop: 'text', format: 'json', formatversion: '2', origin: '*', disableeditsection: '1', disabletoc: '1', disablelimitreport: '1', maxage: '2592000', smaxage: '2592000' };
   const tryUrl = async (params) => {
     const res = await fetch(`${API}?${new URLSearchParams({ ...base, ...params })}`);
     if (!res.ok) throw new Error(`Wikipedia ${res.status}`);
@@ -140,6 +141,15 @@ async function fromWikipedia(n) {
     html = await tryUrl({ page: n.title, redirects: '1' }); // revision gone: read the current one
   }
   return prune(html, n);
+}
+
+/** Fetches an article in the background when the device is idle and the connection allows. */
+export function prefetch(n) {
+  if (!n || memo.has(n.id) || !navigator.onLine) return;
+  const c = navigator.connection;
+  if (c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || ''))) return;
+  const go = () => { article(n).catch(() => {}); };
+  if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 4000 }); else setTimeout(go, 1200);
 }
 
 /** The pruned article, from the device if saved, else from Wikipedia (then saved). */
@@ -194,6 +204,11 @@ export async function saveAll(onProgress, signal) {
   };
   await Promise.all([worker(), worker(), worker()]);
   return { failed, aborted: !!signal?.aborted };
+}
+
+/** Bytes the app is using on this device, if the browser says. */
+export async function usage() {
+  try { const e = await navigator.storage.estimate(); return e.usage || 0; } catch { return 0; }
 }
 
 export async function clearSaved() {

@@ -2,7 +2,7 @@
 import { G, byName, fromSlug, slug } from './data.js';
 import * as T from './trail.js';
 import * as store from './store.js';
-import { savedCount, saveAll, clearSaved, isSaved, credit } from './wiki.js';
+import { savedCount, saveAll, clearSaved, isSaved, credit, usage, prefetch } from './wiki.js';
 import { esc, ICON, mark, dot, fmtDay, minutes, plural, toast, confirmSheet, sheet, closeSheet } from './ui.js';
 import { navigate, checkForUpdate, APP_VERSION } from './main.js';
 
@@ -36,6 +36,7 @@ export function renderToday(main) {
     </a>`;
   }
 
+  if (t && !t.done) prefetch(byName(T.here(t)?.title || t.from));
   main.innerHTML = `<div class="wrap">
     ${head('', '')}
     ${daily}
@@ -328,7 +329,12 @@ export function renderSettings(main) {
     </section>
   </div>`;
   const bar = main.querySelector('[data-bar]'), label = main.querySelector('[data-saved]'), btn = main.querySelector('[data-save]');
-  const show = (done, total) => { bar.style.width = `${(100 * done) / total}%`; label.textContent = `${done} of ${total} articles saved on this device`; };
+  const show = async (done, total) => {
+    bar.style.width = `${(100 * done) / total}%`;
+    label.textContent = `${done} of ${total} articles saved on this device`;
+    const b = await usage();
+    if (b && main.isConnected) label.textContent = `${done} of ${total} articles saved · ${(b / 1048576).toFixed(b > 1e7 ? 0 : 1)} MB used`;
+  };
   savedCount().then((c) => main.isConnected && show(c, G.nodes.length));
   if (saving) { btn.textContent = 'Stop saving'; saving.onProgress = (d, t) => main.isConnected && show(d, t); }
   main.onclick = async (e) => {

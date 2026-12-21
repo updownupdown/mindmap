@@ -321,17 +321,18 @@ async function main() {
     nodes: nodes.map((n, i) => {
       const x = info.get(n.title) || {};
       const thumb = /^https:\/\/upload\.wikimedia\.org\/wikipedia\//.test(x.thumb || '') ? x.thumb.replace('https://upload.wikimedia.org/wikipedia/', '') : '';
+      // Empty and default fields are left out to keep the file small.
       return {
         t: n.title,
         r: n.realm,
-        d: x.desc || '',
+        ...(x.desc ? { d: x.desc } : {}),
         s: trimLead(x.extract),
         v: n.rev,
         w: n.words,
-        i: thumb,
+        ...(thumb ? { i: thumb } : {}),
         x: pos[i][0],
         y: pos[i][1],
-        c: core[i] ? 1 : 0,
+        ...(core[i] ? {} : { c: 0 }),
         o: n.out,
         ...(Object.keys(n.alias).length ? { a: n.alias } : {}),
       };
