@@ -162,7 +162,9 @@ export function renderMap(main, { query }) {
       const t = realmLabels[i], r = G.realms[i];
       t.setAttribute('font-size', (13.5 / k).toFixed(2));
       const w = r.name.length * 13.5 * 0.56, h = 18;
-      const x = r.cx * k + view.x, y = r.cy * k + view.y;
+      // Keep a name on screen when its realm sits at the edge.
+      const x = Math.max(w / 2 + 8, Math.min(W - w / 2 - 8, r.cx * k + view.x)), y = r.cy * k + view.y;
+      t.setAttribute('x', ((x - view.x) / k).toFixed(1));
       const box = [x - w / 2, y - h / 2, x + w / 2, y + h / 2];
       const clash = placed.some((b) => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1]);
       if (!clash) placed.push(box);
