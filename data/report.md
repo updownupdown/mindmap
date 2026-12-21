@@ -1,12 +1,12 @@
 # Map build report
 
-Built 2026-12-21 from en.wikipedia.org in 180 s with 749 API calls.
+Built 2026-12-21 from en.wikipedia.org in 41 s with 121 API calls.
 
 - Articles: 578 in 17 realms
 - Links between them: 9842 (average 17.0 out of each)
 - Core (every article reachable from every other): 573
 - Shortest trail lengths, sampled: 1: 1232, 2: 12100, 3: 17525, 4: 3195, 5: 361, 6: 26, 7: 1
-- graph.json: 391 KB
+- graph.json: 384 KB
 
 ## Realms
 
