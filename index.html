@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mindmap</title>
+<meta name="description" content="A curated map of psychology on Wikipedia. Walk from one idea to another by following links, light up the map, and read as you go.">
+<meta name="theme-color" content="#F4F3EF">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mindmap">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon-64.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="preload" href="./fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./data/graph.json" as="fetch" type="application/json" crossorigin>
+<link rel="preconnect" href="https://en.wikipedia.org" crossorigin>
+<link rel="stylesheet" href="./app/styles.css">
+</head>
+<body>
+<div id="app">
+  <main id="main" tabindex="-1"><p class="loading">Loading the map…</p></main>
+  <nav class="tabbar" id="tabbar" aria-label="Sections"></nav>
+</div>
+<div id="sheet-root"></div>
+<noscript><p class="loading">Mindmap needs JavaScript to run.</p></noscript>
+<script type="module" src="./app/main.js"></script>
+</body>
+</html>

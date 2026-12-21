@@ -1,0 +1,617 @@
+# Mindmap's curated map of psychology. One Wikipedia article title per line, grouped into realms.
+# A realm line is:  @ id | name | colour | one-line description
+# The graph builder (tools/build-graph.mjs) resolves redirects, so a title may be a redirect.
+# A title that appears twice is kept in its first realm.
+
+@ biases | Judgement and bias | #5463C2 | The shortcuts and slips of everyday judgement.
+Cognitive bias
+Heuristic (psychology)
+Anchoring effect
+Availability heuristic
+Representativeness heuristic
+Confirmation bias
+Hindsight bias
+Overconfidence effect
+Framing effect (psychology)
+Prospect theory
+Loss aversion
+Sunk cost
+Status quo bias
+Endowment effect
+Gambler's fallacy
+Base rate fallacy
+Conjunction fallacy
+Planning fallacy
+Optimism bias
+Negativity bias
+Halo effect
+Dunning–Kruger effect
+Bias blind spot
+Illusory correlation
+Survivorship bias
+Decoy effect
+Hyperbolic discounting
+Bounded rationality
+Dual process theory
+Thinking, Fast and Slow
+Nudge theory
+Mental accounting
+Behavioral economics
+Illusion of control
+Just-world fallacy
+Belief perseverance
+Motivated reasoning
+Choice-supportive bias
+Expected utility hypothesis
+Satisficing
+
+@ memory | Memory | #2F8E86 | How remembering works, and how it fails.
+Memory
+Working memory
+Short-term memory
+Long-term memory
+Episodic memory
+Semantic memory
+Procedural memory
+Implicit memory
+Explicit memory
+Sensory memory
+Iconic memory
+Atkinson–Shiffrin memory model
+Baddeley's model of working memory
+The Magical Number Seven, Plus or Minus Two
+Chunking (psychology)
+Serial-position effect
+Forgetting curve
+Spacing effect
+Testing effect
+Levels of processing model
+Encoding specificity principle
+Context-dependent memory
+State-dependent memory
+False memory
+Misinformation effect
+Flashbulb memory
+Reminiscence bump
+Childhood amnesia
+Tip of the tongue
+Method of loci
+Memory consolidation
+Reconsolidation
+Anterograde amnesia
+Retrograde amnesia
+Henry Molaison
+Interference theory
+Recall (memory)
+Recognition memory
+Autobiographical memory
+Mnemonic
+
+@ perception | Perception and attention | #C2702C | What we notice, what we miss, and how the senses build a world.
+Perception
+Sensation (psychology)
+Attention
+Selective attention
+Visual perception
+Color vision
+Depth perception
+Gestalt psychology
+Principles of grouping
+Figure–ground (perception)
+Optical illusion
+Müller-Lyer illusion
+Ebbinghaus illusion
+Ponzo illusion
+Necker cube
+Rubin vase
+Illusory contour
+Change blindness
+Inattentional blindness
+Cocktail party effect
+Stroop effect
+Visual search
+Feature integration theory
+Attentional blink
+Pareidolia
+McGurk effect
+Synesthesia
+Proprioception
+Weber–Fechner law
+Detection theory
+Face perception
+Prosopagnosia
+Multisensory integration
+Perceptual learning
+Psychophysics
+Just-noticeable difference
+Ambiguous image
+Time perception
+
+@ social | Social psychology | #B9506A | How other people shape what we think and do.
+Social psychology
+Conformity
+Asch conformity experiments
+Obedience (human behavior)
+Milgram experiment
+Stanford prison experiment
+Bystander effect
+Diffusion of responsibility
+Cognitive dissonance
+Attribution (psychology)
+Fundamental attribution error
+Self-serving bias
+False consensus effect
+Spotlight effect
+Mere-exposure effect
+Social comparison theory
+Social facilitation
+Social loafing
+Groupthink
+Group polarization
+Deindividuation
+In-group favoritism
+Social identity theory
+Realistic conflict theory
+Robbers Cave experiment
+Stereotype
+Prejudice
+Stereotype threat
+Implicit-association test
+Persuasion
+Elaboration likelihood model
+Foot-in-the-door technique
+Door-in-the-face technique
+Reciprocity (social psychology)
+Social proof
+Pluralistic ignorance
+Attitude (psychology)
+Self-fulfilling prophecy
+Interpersonal attraction
+Contact hypothesis
+
+@ development | Development | #6F9B3D | How minds grow, from the first months to old age.
+Developmental psychology
+Piaget's theory of cognitive development
+Object permanence
+Conservation (psychology)
+Egocentrism
+Theory of mind
+Sally–Anne test
+Zone of proximal development
+Instructional scaffolding
+Attachment theory
+Strange situation
+Attachment in children
+Imprinting (psychology)
+Critical period
+Language acquisition
+Erikson's stages of psychosocial development
+Kohlberg's stages of moral development
+Identity formation
+Adolescence
+Nature versus nurture
+Temperament
+Parenting styles
+Stanford marshmallow experiment
+Mirror test
+Moral development
+Play (activity)
+Infant cognitive development
+Joint attention
+Cognitive development
+Developmental stage theories
+
+@ emotion | Emotion and motivation | #D2654E | Feelings, drives, and what moves us to act.
+Emotion
+Emotion classification
+Affect (psychology)
+James–Lange theory
+Cannon–Bard theory
+Two-factor theory of emotion
+Appraisal theory
+Facial feedback hypothesis
+Emotional intelligence
+Emotional self-regulation
+Facial Action Coding System
+Motivation
+Self-determination theory
+Overjustification effect
+Maslow's hierarchy of needs
+Drive theory
+Arousal
+Yerkes–Dodson law
+Fight-or-flight response
+Stress (biology)
+Learned helplessness
+Affective forecasting
+Delayed gratification
+Ego depletion
+Need for achievement
+Fear
+Anger
+Disgust
+Empathy
+Triangular theory of love
+Shame
+Guilt (emotion)
+Curiosity
+Boredom
+
+@ personality | Personality and intelligence | #8B5DBA | What makes people different, and how psychologists try to measure it.
+Personality psychology
+Personality
+Big Five personality traits
+Openness to experience
+Conscientiousness
+Extraversion and introversion
+Agreeableness
+Neuroticism
+HEXACO model of personality structure
+Trait theory
+Dark triad
+Narcissism
+Machiavellianism (psychology)
+Psychopathy
+Locus of control
+Self-efficacy
+Self-esteem
+Grit (personality trait)
+Myers–Briggs Type Indicator
+Barnum effect
+Type A and Type B personality theory
+Intelligence
+G factor (psychometrics)
+Intelligence quotient
+Theory of multiple intelligences
+Fluid and crystallized intelligence
+Triarchic theory of intelligence
+Flynn effect
+Psychometrics
+Heritability of IQ
+Need for cognition
+Sensation seeking
+Mindset
+Self-concept
+Self-monitoring
+
+@ learning | Learning and behaviour | #3A86C4 | How experience changes what we do.
+Behaviorism
+Classical conditioning
+Operant conditioning
+Reinforcement
+Punishment (psychology)
+Extinction (psychology)
+Spontaneous recovery
+Shaping (psychology)
+Operant conditioning chamber
+Habituation
+Sensitization
+Little Albert experiment
+Bobo doll experiment
+Observational learning
+Social learning theory
+Latent learning
+Cognitive map
+Learning curve
+Transfer of learning
+Desirable difficulty
+Overlearning
+Conditioned taste aversion
+Law of effect
+Premack's principle
+Token economy
+Animal cognition
+Comparative psychology
+Stimulus control
+Learning
+Generalization (learning)
+
+@ brain | Mind and brain | #BF5E92 | The biology underneath thought and feeling.
+Neuroscience
+Behavioral neuroscience
+Cognitive neuroscience
+Neuron
+Synapse
+Neurotransmitter
+Dopamine
+Serotonin
+Oxytocin
+Cortisol
+Prefrontal cortex
+Amygdala
+Hippocampus
+Cerebral cortex
+Limbic system
+Basal ganglia
+Cerebellum
+Lateralization of brain function
+Split-brain
+Broca's area
+Wernicke's area
+Phineas Gage
+Neuroplasticity
+Mirror neuron
+Reward system
+Hebbian theory
+Functional magnetic resonance imaging
+Electroencephalography
+Default mode network
+Executive functions
+Autonomic nervous system
+Hypothalamus
+Thalamus
+Neurogenesis
+
+@ consciousness | Consciousness, sleep and dreams | #5A7D8C | The mind looking at itself, awake and asleep.
+Consciousness
+Hard problem of consciousness
+Qualia
+Global workspace theory
+Integrated information theory
+Neural correlates of consciousness
+Blindsight
+Altered state of consciousness
+Sleep
+Rapid eye movement sleep
+Circadian rhythm
+Dream
+Lucid dream
+Sleep paralysis
+Hypnagogia
+Insomnia
+Sleep deprivation
+Hypnosis
+Meditation
+Mindfulness
+Mind-wandering
+Introspection
+Introspection illusion
+Self-awareness
+Sense of agency
+Neuroscience of free will
+Free will
+Philosophy of mind
+Mind–body problem
+Psychedelic drug
+Out-of-body experience
+Confabulation
+Unconscious mind
+Attention schema theory
+
+@ cognition | Thought and language | #8E8A2A | Reasoning, problem solving, concepts and words.
+Cognition
+Cognitive psychology
+Cognitive science
+Problem solving
+Insight
+Functional fixedness
+Einstellung effect
+Candle problem
+Creativity
+Divergent thinking
+Decision-making
+Deductive reasoning
+Inductive reasoning
+Wason selection task
+Mental model
+Concept
+Prototype theory
+Categorization
+Language
+Psycholinguistics
+Linguistic relativity
+Universal grammar
+Language acquisition device
+Critical period hypothesis
+Internal monologue
+Metacognition
+Mental rotation
+Mental image
+Aphasia
+Dyslexia
+Embodied cognition
+Computational theory of mind
+Connectionism
+Analogy
+
+@ clinical | Mental health | #8C6B52 | How minds struggle, and how psychology describes it.
+Mental disorder
+Diagnostic and Statistical Manual of Mental Disorders
+Clinical psychology
+Abnormal psychology
+Major depressive disorder
+Bipolar disorder
+Anxiety disorder
+Generalized anxiety disorder
+Panic disorder
+Phobia
+Social anxiety disorder
+Obsessive–compulsive disorder
+Post-traumatic stress disorder
+Schizophrenia
+Psychosis
+Hallucination
+Delusion
+Attention deficit hyperactivity disorder
+Autism
+Personality disorder
+Borderline personality disorder
+Eating disorder
+Addiction
+Substance use disorder
+Dissociative identity disorder
+Dissociation (psychology)
+Psychological trauma
+Occupational burnout
+Seasonal affective disorder
+Hypochondriasis
+Rumination (psychology)
+Diathesis–stress model
+Biopsychosocial model
+Psychiatry
+
+@ therapy | Therapies | #4E9E6C | The talking cures, and what the evidence says about them.
+Psychotherapy
+Cognitive behavioral therapy
+Cognitive therapy
+Rational emotive behavior therapy
+Dialectical behavior therapy
+Acceptance and commitment therapy
+Exposure therapy
+Systematic desensitization
+Eye movement desensitization and reprocessing
+Mindfulness-based cognitive therapy
+Mindfulness-based stress reduction
+Psychodynamic psychotherapy
+Person-centered therapy
+Gestalt therapy
+Existential therapy
+Logotherapy
+Interpersonal psychotherapy
+Family therapy
+Group psychotherapy
+Behaviour therapy
+Motivational interviewing
+Cognitive distortion
+Therapeutic relationship
+Dodo bird verdict
+Psychiatric medication
+Selective serotonin reuptake inhibitor
+Electroconvulsive therapy
+Psychedelic therapy
+Defence mechanism
+Catharsis
+Transference
+Schema therapy
+
+@ schools | Schools of thought | #9B5A4A | The big movements that shaped what psychology is.
+Psychology
+History of psychology
+Structuralism (psychology)
+Functional psychology
+Psychoanalysis
+Humanistic psychology
+Cognitive revolution
+Evolutionary psychology
+Positive psychology
+Id, ego and superego
+Collective unconscious
+Archetype
+Psychosexual development
+Oedipus complex
+Repression (psychology)
+Analytical psychology
+Individual psychology
+Existential psychology
+Ecological psychology
+Cultural psychology
+Neuropsychology
+Experimental psychology
+Health psychology
+Industrial and organizational psychology
+
+@ pioneers | Pioneers | #6D6F80 | The people behind the ideas.
+Wilhelm Wundt
+William James
+Sigmund Freud
+Carl Jung
+Alfred Adler
+Ivan Pavlov
+John B. Watson
+B. F. Skinner
+Jean Piaget
+Lev Vygotsky
+Abraham Maslow
+Carl Rogers
+Erik Erikson
+John Bowlby
+Mary Ainsworth
+Albert Bandura
+Stanley Milgram
+Solomon Asch
+Leon Festinger
+Philip Zimbardo
+Daniel Kahneman
+Amos Tversky
+Elizabeth Loftus
+Aaron T. Beck
+Albert Ellis
+Martin Seligman
+Noam Chomsky
+Hermann Ebbinghaus
+Viktor Frankl
+Paul Ekman
+Harry Harlow
+Oliver Sacks
+Karen Horney
+Anna Freud
+Hans Eysenck
+Gordon Allport
+Herbert A. Simon
+Mihaly Csikszentmihalyi
+Walter Mischel
+Edward Thorndike
+
+@ methods | Experiments and methods | #3D9AA8 | How psychology knows what it knows, and where it went wrong.
+Experimental psychology methods
+Randomized controlled trial
+Blinded experiment
+Placebo
+Nocebo
+Hawthorne effect
+Demand characteristics
+Observer-expectancy effect
+Replication crisis
+Publication bias
+Data dredging
+Preregistration (science)
+Statistical significance
+P-value
+Effect size
+Meta-analysis
+Regression toward the mean
+Correlation does not imply causation
+Case study
+Longitudinal study
+Twin study
+Survey methodology
+Likert scale
+Self-report study
+Ecological validity
+Operationalization
+Confounding
+Clever Hans
+Mental chronometry
+Open science
+Reproducibility
+Sampling bias
+
+@ wellbeing | Wellbeing | #D4A63A | Happiness, meaning, and the psychology of living well.
+Happiness
+Subjective well-being
+Eudaimonia
+Flow (psychology)
+Gratitude
+Psychological resilience
+Post-traumatic growth
+Optimism
+Hope
+Character strengths and virtues
+Broaden-and-build
+Self-compassion
+Loneliness
+Social support
+Hedonic treadmill
+Easterlin paradox
+Savoring
+Learned optimism
+Altruism
+Forgiveness
+Biophilia hypothesis
+Habit
+Self-control
+Procrastination
+Meaning-making
+Well-being
+Life satisfaction
+Awe
