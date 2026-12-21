@@ -25,16 +25,23 @@ async function api(params) {
   const qs = new URLSearchParams({ format: 'json', formatversion: '2', maxlag: '5', ...params });
   for (let attempt = 0; ; attempt++) {
     calls++;
+    let wait = 0;
     try {
       const res = await fetch(`${API}?${qs}`, { headers: { 'User-Agent': UA, 'Accept-Encoding': 'gzip' } });
-      if (res.status === 429 || res.status >= 500) throw new Error(`HTTP ${res.status}`);
+      if (res.status === 429 || res.status >= 500) {
+        // Wikipedia asks robots to slow down; it may say for how long.
+        wait = Number(res.headers.get('retry-after')) * 1000 || 0;
+        throw new Error(`HTTP ${res.status}`);
+      }
       const json = await res.json();
-      if (json.error?.code === 'maxlag') throw new Error('maxlag');
-      if (json.error) throw new Error(`${json.error.code}: ${json.error.info}`);
+      if (json.error?.code === 'maxlag') { wait = Number(res.headers.get('retry-after')) * 1000 || 5000; throw new Error('maxlag'); }
+      if (json.error) throw Object.assign(new Error(`${json.error.code}: ${json.error.info}`), { fatal: true });
       return json;
     } catch (err) {
-      if (attempt >= 5) throw err;
-      await sleep(1000 * 2 ** attempt);
+      if (err.fatal || attempt >= 8) throw err;
+      const ms = Math.max(wait, Math.min(60000, 1500 * 2 ** attempt));
+      console.log(`  ${err.message}; trying again in ${Math.round(ms / 1000)} s`);
+      await sleep(ms);
     }
   }
 }
@@ -269,11 +276,27 @@ async function main() {
     });
   }
 
-  // 4. Each article's wikitext, read for its prose links.
-  await pool(nodes, 4, async (n) => {
+  // 4. Each article's wikitext, read for its prose links. Fetched 10 articles to a request
+  // (the API's limit for page content is 50, but long articles make big answers).
+  const source = new Map();
+  for (const group of chunks(nodes.map((n) => n.title), 10)) {
+    await queryAll({ titles: group.join('|'), prop: 'revisions', rvprop: 'ids|content', rvslots: 'main' }, (q) => {
+      for (const p of q.pages || []) {
+        const rev = p.revisions?.[0];
+        if (rev?.slots?.main?.content != null) source.set(p.title, { text: rev.slots.main.content, rev: rev.revid });
+      }
+    });
+  }
+  // Anything a batch left out is read on its own.
+  for (const n of nodes) {
+    if (source.has(n.title)) continue;
     const r = await api({ action: 'parse', page: n.title, prop: 'wikitext|revid', redirects: '1' });
-    const text = prose(r.parse?.wikitext || '');
-    n.rev = r.parse?.revid || 0;
+    source.set(n.title, { text: r.parse?.wikitext || '', rev: r.parse?.revid || 0 });
+  }
+  await pool(nodes, 1, async (n) => {
+    const src = source.get(n.title);
+    const text = prose(src.text);
+    n.rev = src.rev || 0;
     n.words = wordCount(text);
     const seen = new Set();
     n.out = [];
