@@ -302,16 +302,31 @@ async function main() {
     n.out = [];
     n.alias = {};
     n.rawLinks = 0;
-    for (const t of links(text)) {
-      n.rawLinks++;
-      const j = alias.get(t);
-      if (j === undefined || j === byTitle.get(n.title)) continue;
-      // The app's reader sees links as written, often a redirect; it needs to know where they go.
-      if (t !== nodes[j].title) n.alias[t] = j;
-      if (seen.has(j)) continue;
-      seen.add(j);
-      n.out.push(j);
+    // Where links first appear: in the lead (before the first heading), in the body, or only in
+    // "See also". Links are kept in order of first appearance, so two counts say where each is.
+    const firstHead = text.search(/^==[^=]/m);
+    const seeAlso = text.search(/^==\s*See also\s*==\s*$/im);
+    const parts = [
+      firstHead > 0 ? text.slice(0, firstHead) : text,
+      firstHead > 0 ? text.slice(firstHead, seeAlso > firstHead ? seeAlso : undefined) : '',
+      seeAlso > firstHead && firstHead > 0 ? text.slice(seeAlso) : '',
+    ];
+    const counts = [];
+    for (const part of parts) {
+      for (const t of links(part)) {
+        n.rawLinks++;
+        const j = alias.get(t);
+        if (j === undefined || j === byTitle.get(n.title)) continue;
+        // The app's reader sees links as written, often a redirect; it needs to know where they go.
+        if (t !== nodes[j].title) n.alias[t] = j;
+        if (seen.has(j)) continue;
+        seen.add(j);
+        n.out.push(j);
+      }
+      counts.push(n.out.length);
     }
+    n.lead = counts[0];
+    n.body = counts[1];
   });
 
   // 5. Checks.
@@ -357,6 +372,8 @@ async function main() {
         y: pos[i][1],
         ...(core[i] ? {} : { c: 0 }),
         o: n.out,
+        // Of o: how many appear first in the lead, and how many before "See also".
+        l: [n.lead, n.body],
         ...(Object.keys(n.alias).length ? { a: n.alias } : {}),
       };
     }),

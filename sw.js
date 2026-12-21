@@ -6,7 +6,7 @@
 const VERSION = 'mindmap-__VERSION__';
 const FILES = [
   './', './index.html', './manifest.webmanifest', './data/graph.json',
-  './app/styles.css', './app/main.js', './app/data.js', './app/store.js', './app/ui.js', './app/wiki.js', './app/trail.js', './app/play.js', './app/reader.js', './app/map.js', './app/views.js',
+  './app/styles.css', './app/main.js', './app/data.js', './app/store.js', './app/ui.js', './app/wiki.js', './app/trail.js', './app/play.js', './app/reader.js', './app/map.js', './app/views.js', './app/nofone.js',
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/favicon-64.png',
   './fonts/outfit-latin-wght-normal.woff2', './fonts/outfit-latin-ext-wght-normal.woff2',
 ];

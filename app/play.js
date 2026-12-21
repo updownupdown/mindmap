@@ -28,6 +28,18 @@ export function renderPlay(main, { id }) {
     const f = filter.trim().toLowerCase();
     const shown = f ? outs.filter((n) => n.title.toLowerCase().includes(f) || n.desc.toLowerCase().includes(f)) : outs;
     const visited = new Set(t.path);
+    // Links come in the order they first appear in the article; label where each group starts.
+    const where = new Map(cur.out.map((j, i) => [j, i < cur.inLead ? 0 : i < cur.beforeSeeAlso ? 1 : 2]));
+    const labels = ['In the summary', 'Further in the article', 'See also'];
+    let lastGroup = -1;
+    const groupHead = (n) => {
+      if (f) return '';
+      const g = where.get(n.id);
+      if (g === lastGroup) return '';
+      lastGroup = g;
+      const count = g === 0 ? cur.inLead : g === 1 ? cur.beforeSeeAlso - cur.inLead : cur.out.length - cur.beforeSeeAlso;
+      return `<li class="group" aria-hidden="true">${labels[g]} <span>${count}</span></li>`;
+    };
     main.innerHTML = `
     <div class="wrap play">
       <div class="page-head head-row">
@@ -71,7 +83,7 @@ export function renderPlay(main, { id }) {
       </div>
       ${outs.length ? '' : `<div class="empty small"><p>This article links to nothing else on the map. Step back to try another way.</p></div>`}
       <ul class="links" role="list">
-        ${shown.map((n) => `<li><button class="link ${visited.has(n.title) ? 'visited' : ''} ${n.title === t.to ? 'is-target' : ''}" data-step="${n.id}">
+        ${shown.map((n) => `${groupHead(n)}<li><button class="link ${visited.has(n.title) ? 'visited' : ''} ${n.title === t.to ? 'is-target' : ''}" data-step="${n.id}">
           ${dot(realmColor(n))}
           <span class="link-t"><span class="link-n">${esc(n.title)}</span>${n.desc ? `<span class="link-d">${esc(n.desc)}</span>` : ''}</span>
           ${visited.has(n.title) ? '<span class="tag">visited</span>' : ''}

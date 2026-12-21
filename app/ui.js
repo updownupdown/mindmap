@@ -29,6 +29,7 @@ export const ICON = {
   minus: P('<path d="M5 12h14"/>'),
   target: P('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8" fill="currentColor"/>'),
   download: P('<path d="M12 3v12M7.5 10.5L12 15l4.5-4.5"/><path d="M5 19.5h14"/>'),
+  flask: P('<path d="M9.5 3h5M10.5 3v6L5 18.5A1.7 1.7 0 0 0 6.5 21h11a1.7 1.7 0 0 0 1.5-2.5L13.5 9V3"/><path d="M7.5 15h9"/>'),
   locate: P('<circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>'),
 };
 

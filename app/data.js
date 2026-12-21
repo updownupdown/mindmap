@@ -14,9 +14,9 @@ export async function loadGraph() {
   G.realms = g.realms;
   G.built = g.built;
   G.nodes = g.nodes.map((n, id) => ({
-    id, title: n.t, realm: n.r, desc: n.d || '', lead: n.s || '', rev: n.v, words: n.w || 0,
+    id, title: n.t, realm: n.r, desc: n.d || '', rev: n.v, words: n.w || 0,
     thumb: n.i ? `https://upload.wikimedia.org/wikipedia/${n.i}` : '',
-    x: n.x, y: n.y, core: n.c !== 0, out: n.o, alias: n.a || null, in: [],
+    x: n.x, y: n.y, core: n.c !== 0, out: n.o, lead: n.s || '', inLead: n.l ? n.l[0] : n.o.length, beforeSeeAlso: n.l ? n.l[1] : n.o.length, alias: n.a || null, in: [],
   }));
   for (const n of G.nodes) for (const j of n.out) G.nodes[j].in.push(n.id);
   for (const n of G.nodes) { byTitle.set(n.title, n); bySlug.set(slug(n.title), n); }

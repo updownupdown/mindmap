@@ -5,6 +5,7 @@ import * as store from './store.js';
 import { savedCount, saveAll, clearSaved, isSaved, credit, usage, prefetch } from './wiki.js';
 import { esc, ICON, mark, dot, fmtDay, minutes, plural, toast, confirmSheet, sheet, closeSheet } from './ui.js';
 import { navigate, checkForUpdate, APP_VERSION } from './main.js';
+import { NOFONE, NOFONE_URL } from './nofone.js';
 
 const color = (n) => G.realms[n.realm].color;
 const head = (eyebrow, title, extra = '') => `<header class="page-head"><div class="head-row"><div class="brand">${mark(20)}<span>Mindmap</span></div><a class="icon-btn" href="#/settings" aria-label="Settings">${ICON.gear}</a></div>${eyebrow ? `<div class="eyebrow mt">${eyebrow}</div>` : ''}${title ? `<h1 class="title">${title}</h1>` : ''}${extra}</header>`;
@@ -169,6 +170,8 @@ function pickEnds() {
 
 // ---------- Search ----------
 const fold = (x) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[–—-]/g, ' ');
+const leadFold = new Map();
+const foldedLead = (n) => { if (!leadFold.has(n.id)) leadFold.set(n.id, fold(n.lead)); return leadFold.get(n.id); };
 export function search(text) {
   const q = fold(text.trim());
   if (!q) return [...G.nodes].sort((a, b) => b.in.length - a.in.length);
@@ -181,6 +184,7 @@ export function search(text) {
     if (t.startsWith(q)) sc += 40;
     if (words.every((w) => t.includes(w))) sc += 20;
     else if (words.every((w) => t.includes(w) || d.includes(w))) sc += 8;
+    else if (q.length > 3 && words.every((w) => foldedLead(n).includes(w))) sc += 2;
     else continue;
     scored.push([sc + n.in.length / 50, n]);
   }
@@ -284,6 +288,7 @@ export function renderConcept(main, { slug: sl }) {
       <button class="btn ghost" data-trail aria-label="Start a trail to here">${ICON.trail}Trail here</button>
       <a class="btn ghost icon-only" href="#/map?c=${encodeURIComponent(n.title.replace(/ /g, '_'))}" aria-label="Show on the map">${ICON.map}</a>
     </div>
+    ${NOFONE[n.title] ? `<a class="card row-card nofone mt" href="${NOFONE_URL}#/x/${encodeURIComponent(NOFONE[n.title][0][0])}" target="_blank" rel="noopener">${ICON.flask}<span class="grow"><span class="rc-t">Try it on yourself</span><span class="rc-d">${esc(NOFONE[n.title].map((x) => x[1]).join(' · '))} in N of One</span></span>${ICON.external}</a>` : ''}
     <p class="muted small mt-s" data-saved>${s.read[n.title] ? 'Read' : isNew ? 'Newly lit on your map' : 'Lit on your map'}</p>
     ${outs.length ? `<section class="section"><h2 class="eyebrow">Links to · ${outs.length}</h2><div class="chips">${outs.map(chip).join('')}</div></section>` : ''}
     ${ins.length ? `<section class="section"><h2 class="eyebrow">Also linked from · ${ins.length}</h2><div class="chips">${ins.map(chip).join('')}</div></section>` : ''}

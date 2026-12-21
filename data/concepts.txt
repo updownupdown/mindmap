@@ -44,6 +44,14 @@ Motivated reasoning
 Choice-supportive bias
 Expected utility hypothesis
 Satisficing
+Hot hand
+Clustering illusion
+Ambiguity aversion
+Ellsberg paradox
+Allais paradox
+Overchoice
+Cognitive reflection test
+Texas sharpshooter fallacy
 
 @ memory | Memory | #2F8E86 | How remembering works, and how it fails.
 Memory
@@ -85,6 +93,14 @@ Recall (memory)
 Recognition memory
 Autobiographical memory
 Mnemonic
+Memory span
+Corsi block-tapping test
+Brown–Peterson task
+Self-reference effect
+Generation effect
+Deese–Roediger–McDermott paradigm
+Source-monitoring error
+Implicit learning
 
 @ perception | Perception and attention | #C2702C | What we notice, what we miss, and how the senses build a world.
 Perception
@@ -97,13 +113,6 @@ Depth perception
 Gestalt psychology
 Principles of grouping
 Figure–ground (perception)
-Optical illusion
-Müller-Lyer illusion
-Ebbinghaus illusion
-Ponzo illusion
-Necker cube
-Rubin vase
-Illusory contour
 Change blindness
 Inattentional blindness
 Cocktail party effect
@@ -111,8 +120,6 @@ Stroop effect
 Visual search
 Feature integration theory
 Attentional blink
-Pareidolia
-McGurk effect
 Synesthesia
 Proprioception
 Weber–Fechner law
@@ -123,8 +130,46 @@ Multisensory integration
 Perceptual learning
 Psychophysics
 Just-noticeable difference
-Ambiguous image
 Time perception
+Simon effect
+Eriksen flanker task
+Posner cueing task
+Inhibition of return
+Task switching (psychology)
+Hick's law
+Approximate number system
+Subitizing
+
+@ illusions | Illusions | #9C7BD6 | When seeing, hearing and feeling are not quite believing.
+Optical illusion
+Müller-Lyer illusion
+Ebbinghaus illusion
+Ponzo illusion
+Poggendorff illusion
+Vertical–horizontal illusion
+Café wall illusion
+Checker shadow illusion
+Necker cube
+Rubin vase
+Ambiguous image
+Illusory contour
+Contrast effect
+Lateral inhibition
+Afterimage
+Opponent process
+Troxler's fading
+Motion aftereffect
+Pareidolia
+McGurk effect
+Rubber hand illusion
+Ames room
+Hollow-face illusion
+Penrose triangle
+Impossible object
+Moon illusion
+Shepard tone
+Phi phenomenon
+Beta movement
 
 @ social | Social psychology | #B9506A | How other people shape what we think and do.
 Social psychology
@@ -234,6 +279,7 @@ Shame
 Guilt (emotion)
 Curiosity
 Boredom
+Power posing
 
 @ personality | Personality and intelligence | #8B5DBA | What makes people different, and how psychologists try to measure it.
 Personality psychology
@@ -584,6 +630,9 @@ Mental chronometry
 Open science
 Reproducibility
 Sampling bias
+Registered report
+N-of-1 trial
+Single-subject research
 
 @ wellbeing | Wellbeing | #D4A63A | Happiness, meaning, and the psychology of living well.
 Happiness
