@@ -1,6 +1,6 @@
 # Map build report
 
-Built 2026-12-21 from en.wikipedia.org in 37 s with 130 API calls.
+Built 2026-12-21 from en.wikipedia.org in 36 s with 130 API calls.
 
 - Articles: 625 in 18 realms
 - Links between them: 10163 (average 16.3 out of each)
