@@ -77,7 +77,6 @@ Childhood amnesia
 Tip of the tongue
 Method of loci
 Memory consolidation
-Reconsolidation
 Anterograde amnesia
 Retrograde amnesia
 Henry Molaison
@@ -89,9 +88,9 @@ Mnemonic
 
 @ perception | Perception and attention | #C2702C | What we notice, what we miss, and how the senses build a world.
 Perception
-Sensation (psychology)
+Sense
 Attention
-Selective attention
+Attentional control
 Visual perception
 Color vision
 Depth perception
@@ -131,7 +130,7 @@ Time perception
 Social psychology
 Conformity
 Asch conformity experiments
-Obedience (human behavior)
+Obedience
 Milgram experiment
 Stanford prison experiment
 Bystander effect
@@ -152,7 +151,6 @@ Deindividuation
 In-group favoritism
 Social identity theory
 Realistic conflict theory
-Robbers Cave experiment
 Stereotype
 Prejudice
 Stereotype threat
@@ -186,7 +184,7 @@ Imprinting (psychology)
 Critical period
 Language acquisition
 Erikson's stages of psychosocial development
-Kohlberg's stages of moral development
+Lawrence Kohlberg's stages of moral development
 Identity formation
 Adolescence
 Nature versus nurture
@@ -278,7 +276,7 @@ Self-monitoring
 Behaviorism
 Classical conditioning
 Operant conditioning
-Reinforcement
+Reinforcement (psychology)
 Punishment (psychology)
 Extinction (psychology)
 Spontaneous recovery
@@ -396,14 +394,15 @@ Wason selection task
 Mental model
 Concept
 Prototype theory
-Categorization
+Concept learning
+Categorical perception
 Language
 Psycholinguistics
 Linguistic relativity
 Universal grammar
 Language acquisition device
 Critical period hypothesis
-Internal monologue
+Intrapersonal communication
 Metacognition
 Mental rotation
 Mental image
@@ -444,7 +443,7 @@ Dissociation (psychology)
 Psychological trauma
 Occupational burnout
 Seasonal affective disorder
-Hypochondriasis
+Hypochondria
 Rumination (psychology)
 Diathesis–stress model
 Biopsychosocial model
@@ -499,10 +498,9 @@ Collective unconscious
 Archetype
 Psychosexual development
 Oedipus complex
-Repression (psychology)
+Repression (psychoanalysis)
 Analytical psychology
 Individual psychology
-Existential psychology
 Ecological psychology
 Cultural psychology
 Neuropsychology
@@ -534,7 +532,7 @@ Philip Zimbardo
 Daniel Kahneman
 Amos Tversky
 Elizabeth Loftus
-Aaron T. Beck
+Aaron Beck
 Albert Ellis
 Martin Seligman
 Noam Chomsky
@@ -553,7 +551,8 @@ Walter Mischel
 Edward Thorndike
 
 @ methods | Experiments and methods | #3D9AA8 | How psychology knows what it knows, and where it went wrong.
-Experimental psychology methods
+Psychological research
+Research design
 Randomized controlled trial
 Blinded experiment
 Placebo
@@ -596,7 +595,7 @@ Psychological resilience
 Post-traumatic growth
 Optimism
 Hope
-Character strengths and virtues
+Values in Action Inventory of Strengths
 Broaden-and-build
 Self-compassion
 Loneliness

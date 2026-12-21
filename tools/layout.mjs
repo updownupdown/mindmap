@@ -1,6 +1,7 @@
 // Places the articles on Mindmap's constellation map. Deterministic: the same graph always gives
-// the same picture. Realms are laid out first, as clusters pulled together by the links between
-// them, then each article settles inside its realm, near the articles it links with.
+// the same picture. Each realm gets a round patch of sky sized to its number of articles; realms
+// that link to each other a lot sit side by side, but patches never overlap. Inside a patch,
+// articles settle near the ones they link to, and lean towards the realms they link out to.
 
 function rng(seed) {
   let s = seed >>> 0;
@@ -10,90 +11,109 @@ function rng(seed) {
 export function layout(realmOf, out, realmCount) {
   const n = realmOf.length;
   const rand = rng(20261221);
-  // Undirected edges, with weight 2 when the link goes both ways.
+  const SP = 30; // spacing between neighbouring stars
+
+  // Undirected edges, weight 2 when the link goes both ways.
   const pair = new Map();
   out.forEach((ys, x) => ys.forEach((y) => {
-    const k = x < y ? `${x},${y}` : `${y},${x}`;
+    const k = x < y ? x * 100000 + y : y * 100000 + x;
     pair.set(k, (pair.get(k) || 0) + 1);
   }));
-  const edges = [...pair.entries()].map(([k, w]) => { const [a, b] = k.split(',').map(Number); return [a, b, w]; });
+  const edges = [...pair.entries()].map(([k, w]) => [Math.floor(k / 100000), k % 100000, w]);
 
-  // 1. Realm centres.
+  // 1. Realm patches.
   const size = Array.from({ length: realmCount }, (_, r) => realmOf.filter((x) => x === r).length);
-  const rw = Array.from({ length: realmCount }, () => new Array(realmCount).fill(0));
-  for (const [a, b, w] of edges) { const ra = realmOf[a], rb = realmOf[b]; if (ra !== rb) { rw[ra][rb] += w; rw[rb][ra] += w; } }
-  const maxW = Math.max(1, ...rw.flat());
+  const rad = size.map((s) => SP * 0.62 * Math.sqrt(s) + SP * 0.6);
+  const aff = Array.from({ length: realmCount }, () => new Array(realmCount).fill(0));
+  for (const [a, b, w] of edges) { const ra = realmOf[a], rb = realmOf[b]; if (ra !== rb) { aff[ra][rb] += w; aff[rb][ra] += w; } }
+  for (let a = 0; a < realmCount; a++) for (let b = 0; b < realmCount; b++) aff[a][b] /= Math.sqrt((size[a] || 1) * (size[b] || 1));
+  const maxA = Math.max(1e-9, ...aff.flat());
   const C = Array.from({ length: realmCount }, (_, r) => {
     const a = (r / realmCount) * Math.PI * 2;
-    return [Math.cos(a) * 400, Math.sin(a) * 400];
+    const R = SP * 9;
+    return [Math.cos(a) * R, Math.sin(a) * R];
   });
-  const rad = size.map((s) => 34 * Math.sqrt(s + 1));
-  for (let it = 0; it < 900; it++) {
-    const t = 1 - it / 900;
-    const F = C.map(() => [0, 0]);
+  const gap = SP * 1.6;
+  for (let it = 0; it < 3000; it++) {
+    const t = 1 - it / 3000;
+    // Attraction by affinity, and a pull to the middle so the sky stays round.
     for (let a = 0; a < realmCount; a++) {
-      for (let b = a + 1; b < realmCount; b++) {
+      let fx = -C[a][0] * 0.002, fy = -C[a][1] * 0.002;
+      for (let b = 0; b < realmCount; b++) {
+        if (a === b) continue;
         const dx = C[b][0] - C[a][0], dy = C[b][1] - C[a][1];
         const d = Math.hypot(dx, dy) || 1;
-        const want = (rad[a] + rad[b]) * 1.08;
-        // Repel when closer than the two clusters' sizes; attract in proportion to shared links.
-        let f = d < want ? (want - d) * 0.5 : 0;
-        f -= (rw[a][b] / maxW) * 0.06 * (d - want * 0.9);
-        const ux = dx / d, uy = dy / d;
-        F[a][0] -= ux * f; F[a][1] -= uy * f; F[b][0] += ux * f; F[b][1] += uy * f;
+        const f = (aff[a][b] / maxA) * 0.02 * (d - (rad[a] + rad[b]));
+        fx += (dx / d) * f; fy += (dy / d) * f;
       }
-      F[a][0] -= C[a][0] * 0.004; F[a][1] -= C[a][1] * 0.004; // gentle pull to the middle
+      C[a][0] += fx * (0.5 + t); C[a][1] += fy * (0.5 + t);
     }
-    C.forEach((c, i) => { c[0] += F[i][0] * (0.3 + t); c[1] += F[i][1] * (0.3 + t); });
+    // Patches never overlap.
+    for (let a = 0; a < realmCount; a++) for (let b = a + 1; b < realmCount; b++) {
+      const dx = C[b][0] - C[a][0], dy = C[b][1] - C[a][1];
+      const d = Math.hypot(dx, dy) || 0.01, want = rad[a] + rad[b] + gap;
+      if (d < want) {
+        const push = (want - d) / 2, ux = dx / d, uy = dy / d;
+        C[a][0] -= ux * push; C[a][1] -= uy * push; C[b][0] += ux * push; C[b][1] += uy * push;
+      }
+    }
   }
 
-  // 2. Articles: start on a sunflower spiral inside their realm, then relax.
+  // 2. Articles: start on a sunflower spiral inside their patch, then relax.
   const P = new Array(n);
   const k = new Array(realmCount).fill(0);
   for (let i = 0; i < n; i++) {
     const r = realmOf[i], j = k[r]++;
-    const ang = j * 2.39996 + rand() * 0.2, dist = 30 * Math.sqrt(j + 0.5);
+    const ang = j * 2.39996 + rand() * 0.3, dist = rad[r] * 0.9 * Math.sqrt((j + 0.5) / size[r]);
     P[i] = [C[r][0] + Math.cos(ang) * dist, C[r][1] + Math.sin(ang) * dist];
   }
-  const ideal = 34;
-  const iters = 500;
+  const byRealm = Array.from({ length: realmCount }, () => []);
+  realmOf.forEach((r, i) => byRealm[r].push(i));
+  const iters = 600;
   for (let it = 0; it < iters; it++) {
-    const temp = 6 * (1 - it / iters) + 0.3;
+    const temp = SP * 0.35 * (1 - it / iters) + 0.2;
     const F = P.map(() => [0, 0]);
-    // Repulsion within a cut-off radius, using a grid so this stays fast.
-    const cell = ideal * 3;
-    const grid = new Map();
-    P.forEach((p, i) => { const key = `${Math.floor(p[0] / cell)},${Math.floor(p[1] / cell)}`; (grid.get(key) || grid.set(key, []).get(key)).push(i); });
-    for (let i = 0; i < n; i++) {
-      const gx = Math.floor(P[i][0] / cell), gy = Math.floor(P[i][1] / cell);
-      for (let ox = -1; ox <= 1; ox++) for (let oy = -1; oy <= 1; oy++) {
-        for (const j of grid.get(`${gx + ox},${gy + oy}`) || []) {
-          if (j <= i) continue;
-          let dx = P[j][0] - P[i][0], dy = P[j][1] - P[i][1];
-          let d2 = dx * dx + dy * dy;
-          if (d2 < 0.01) { dx = rand() - 0.5; dy = rand() - 0.5; d2 = 0.5; }
-          const d = Math.sqrt(d2);
-          if (d > cell) continue;
-          const same = realmOf[i] === realmOf[j];
-          const f = (ideal * ideal) / d * (same ? 0.9 : 1.6);
-          F[i][0] -= (dx / d) * f; F[i][1] -= (dy / d) * f;
-          F[j][0] += (dx / d) * f; F[j][1] += (dy / d) * f;
+    // Repulsion between stars of the same patch.
+    for (const ids of byRealm) {
+      for (let x = 0; x < ids.length; x++) for (let y = x + 1; y < ids.length; y++) {
+        const i = ids[x], j = ids[y];
+        let dx = P[j][0] - P[i][0], dy = P[j][1] - P[i][1];
+        let d2 = dx * dx + dy * dy;
+        if (d2 < 0.01) { dx = rand() - 0.5; dy = rand() - 0.5; d2 = 0.5; }
+        const d = Math.sqrt(d2);
+        const f = (SP * SP) / d2 * SP * 0.5;
+        F[i][0] -= (dx / d) * f; F[i][1] -= (dy / d) * f;
+        F[j][0] += (dx / d) * f; F[j][1] += (dy / d) * f;
+      }
+    }
+    // Links: within a patch they pull stars together; across patches they only lean a star
+    // towards the other realm.
+    for (const [a, b, w] of edges) {
+      const ra = realmOf[a], rb = realmOf[b];
+      if (ra === rb) {
+        const dx = P[b][0] - P[a][0], dy = P[b][1] - P[a][1];
+        const d = Math.hypot(dx, dy) || 1;
+        const f = (d / SP) * 0.6 * w;
+        F[a][0] += (dx / d) * f; F[a][1] += (dy / d) * f;
+        F[b][0] -= (dx / d) * f; F[b][1] -= (dy / d) * f;
+      } else {
+        for (const [me, other] of [[a, rb], [b, ra]]) {
+          const dx = C[other][0] - P[me][0], dy = C[other][1] - P[me][1];
+          const d = Math.hypot(dx, dy) || 1;
+          F[me][0] += (dx / d) * 0.35 * w; F[me][1] += (dy / d) * 0.35 * w;
         }
       }
     }
-    for (const [a, b, w] of edges) {
-      const same = realmOf[a] === realmOf[b];
-      const dx = P[b][0] - P[a][0], dy = P[b][1] - P[a][1];
-      const d = Math.hypot(dx, dy) || 1;
-      const f = ((d * d) / ideal) * (same ? 0.05 : 0.004) * w;
-      F[a][0] += (dx / d) * f; F[a][1] += (dy / d) * f;
-      F[b][0] -= (dx / d) * f; F[b][1] -= (dy / d) * f;
-    }
     for (let i = 0; i < n; i++) {
-      const c = C[realmOf[i]];
-      F[i][0] += (c[0] - P[i][0]) * 0.06; F[i][1] += (c[1] - P[i][1]) * 0.06;
+      const r = realmOf[i], c = C[r];
+      // Stay inside the patch.
+      const dx = P[i][0] - c[0], dy = P[i][1] - c[1];
+      const d = Math.hypot(dx, dy);
+      const lim = rad[r] - SP * 0.25;
+      F[i][0] -= dx * 0.01; F[i][1] -= dy * 0.01;
+      if (d > lim) { F[i][0] -= (dx / d) * (d - lim) * 2; F[i][1] -= (dy / d) * (d - lim) * 2; }
       const m = Math.hypot(F[i][0], F[i][1]);
-      if (m > 0) { const s = Math.min(m, temp * 4) / m; P[i][0] += F[i][0] * s; P[i][1] += F[i][1] * s; }
+      if (m > 0) { const s = Math.min(m, temp) / m; P[i][0] += F[i][0] * s; P[i][1] += F[i][1] * s; }
     }
   }
 

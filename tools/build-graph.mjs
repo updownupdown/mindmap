@@ -152,9 +152,19 @@ function wordCount(text) {
   return plain.split(/\s+/).filter((w) => /[A-Za-z]/.test(w)).length;
 }
 
+// Plain-text extracts keep the brackets that held pronunciations and other dropped templates.
+function tidy(text) {
+  return String(text || '')
+    .replace(/\(\s*(?:[;,:]\s*)+/g, '(')
+    .replace(/\s*(?:[;,]\s*)+\)/g, ')')
+    .replace(/\(\s*\)/g, '')
+    .replace(/\s+([,.;:])/g, '$1')
+    .replace(/ {2,}/g, ' ');
+}
+
 function trimLead(extract) {
-  const paras = String(extract || '').split('\n').map((p) => p.trim()).filter((p) => p.length > 40);
-  let text = paras[0] || String(extract || '').trim();
+  const paras = tidy(extract).split('\n').map((p) => p.trim()).filter((p) => p.length > 40);
+  let text = paras[0] || tidy(extract).trim();
   if (text.length < 180 && paras[1]) text += ' ' + paras[1];
   if (text.length <= 520) return text;
   const sentences = text.match(/[^.!?]+(?:[.!?]+["')\]]?|$)\s*/g) || [text];

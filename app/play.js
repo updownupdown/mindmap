@@ -48,7 +48,7 @@ export function renderPlay(main, { id }) {
 
       <div class="trail-meta">
         <ol class="crumbs" aria-label="Your route so far">${t.path.map((p, i) => { const n = byName(p); return `<li class="${i === t.path.length - 1 ? 'on' : ''}" style="--c:${realmColor(n)}" title="${esc(p)}"><span class="sr">${esc(p)}</span></li>`; }).join('')}</ol>
-        <div class="score"><span><b>${T.steps(t)}</b> steps</span><span class="sep"></span><span>par <b>${t.par}</b></span></div>
+        <div class="score"><span><b>${T.steps(t)}</b> step${T.steps(t) === 1 ? '' : 's'}</span><span class="sep"></span><span>par <b>${t.par}</b></span></div>
       </div>
 
       <article class="card here ${anim}" aria-live="polite">
