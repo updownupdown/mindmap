@@ -16,14 +16,14 @@ There's no build step for the app: plain HTML, CSS and JavaScript modules.
 | `photos/`, `data/photos.txt` | Photos from Wikimedia Commons, with their credits |
 | `data/bench.txt` | Spare ideas that didn't make the first 250 |
 | `tools/build.py` | Cuts the pebbles to fit, and writes `data/pearls.json` |
-| `tools/icons.py` | Draws the logo and the app icons |
-| `app/` | The app itself. `app/looks.js` holds the programs that light the glass |
+| `tools/icons.mjs` | Draws the logo and the app icons with the app's own glass (needs Playwright) |
+| `app/` | The app itself. `app/shader.js` holds the program that lights the glass |
 
 ## Add or write a pearl
 
 1. To add one, put a line in `data/catalog.txt` under its group: `Title | Wikipedia article | second category | one-line hook`.
 2. To write one, add `pearls/<id>.html`. The id is the title in lower case with dashes. Two short intro paragraphs come first, then the idea in full. Links to other pearls go on the last line, in `data-near`. `app/pearl.js` lists what a pearl can hold.
-3. Run `python3 tools/build.py` (needs numpy and Pillow), and commit what changed.
+3. Run `python3 tools/build.py` (needs numpy), and commit what changed.
 
 A pebble's streaks come from its id, so they stay the same when the map grows, though its place can shift. The layout has been tried with 500 pearls: `python3 tools/build.py --copies 2`.
 

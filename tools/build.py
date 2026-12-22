@@ -1,8 +1,8 @@
-"""Turns data/catalog.txt into the map: python3 tools/build.py   (needs numpy and Pillow)
+"""Turns data/catalog.txt into the map: python3 tools/build.py   (needs numpy)
 
 Reads the catalog and the pearls written so far, lays out one pebble for each pearl, and writes
   data/pearls.json   the pearls, their categories and the shape of every pebble
-The glass itself is drawn live, by app/glass.js and app/looks.js.
+The glass itself is drawn live, by app/glass.js and app/shader.js.
 Add --copies 2 to try the layout with twice as many pearls, writing to /tmp/mindmap instead.
 """
 import json, re, sys, unicodedata

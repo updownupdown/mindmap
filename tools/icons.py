@@ -1,13 +1,12 @@
-"""Draws the logo and every app icon from the same glass as the map: python3 tools/icons.py"""
-from pathlib import Path
+"""Cuts the seven pebbles of the logo and prints them as JSON, for tools/icons.mjs to light."""
+import json
+import sys
 import numpy as np
-from PIL import Image
-from glass import centre, clip, render
+from glass import centre, clip, outline
 
-OUT = Path(__file__).resolve().parent.parent / 'icons'
-# x, y, size, colour, second colour, and the name its streaks come from
+# x, y, size, colour, second colour, and the name its light comes from
 PEBBLES = [
-    (-4, -2, 23, 'P', 'D', 'logo-gold'),
+    (-4, -2, 23, 'P', 'P', 'logo-gold'),
     (-37, -30, 20, 'M', 'B', 'logo-rose'),
     (6, -44, 19, 'D', 'B', 'logo-ember'),
     (42, -21, 20, 'L', 'F', 'logo-leaf'),
@@ -31,20 +30,9 @@ def cells(edge=64):
     return out
 
 
-def draw(px, room, gap=1.7, ground=True):
-    """px: finished size. room: half the width of the picture, in the pebbles' own units."""
-    n = max(px * 2, 512); pieces = []
-    for (x, y, s, a, b, name), c in zip(PEBBLES, cells()):
-        z, area = centre(c); pieces.append(dict(id=name, a=a, b=b, cell=c, z=z, s=area))
-    lit, _, mask = render(pieces, (-room, -room, 2 * room, 2 * room), n / (2 * room), bloom=(.34, .22), gap=gap)
-    if not ground: lit.putalpha(Image.fromarray((mask * 255).astype(np.uint8)))
-    return lit.resize((px, px), Image.LANCZOS)
-
-
 if __name__ == '__main__':
-    draw(512, 74).save(OUT / 'icon-512.png')
-    draw(192, 74, 2).save(OUT / 'icon-192.png')
-    draw(180, 76, 2).save(OUT / 'apple-touch-icon.png')
-    draw(512, 92).save(OUT / 'maskable-512.png')   # room for a round mask
-    draw(64, 66, 3.2, ground=False).save(OUT / 'favicon-64.png')
-    draw(216, 66, 2.6, ground=False).save(OUT / 'mark.png')
+    gap = float(sys.argv[1]); out = []
+    for (x, y, s, a, b, name), c in zip(PEBBLES, cells()):
+        z, area = centre(c); e = dict(id=name, cell=c, z=z, s=area)
+        out.append(dict(id=name, a=a, b=b, x=float(z[0]), y=float(z[1]), s=float(area ** .5), edge=[round(float(v), 2) for v in outline(e, gap=gap)]))
+    print(json.dumps(out))

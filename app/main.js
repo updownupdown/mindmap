@@ -1,14 +1,13 @@
 // Mindmap: start-up and the router. The map (stream, whole view or list) lives in one pane and the
 // thing being read in another. On a phone the reading pane covers the map; on a wide screen they sit side by side.
-import { load, pearl, written } from './data.js';
+import { D, load, pearl, written } from './data.js';
 import { glass } from './glass.js';
 import { $, mark, toast, wide } from './ui.js';
 import * as map from './map.js';
 import { showPearl } from './pearl.js';
 import { showReader } from './reader.js';
-import { showAbout } from './about.js';
+import { openSettings } from './settings.js';
 
-export const VERSION = '__VERSION__';
 const page = $('#page');
 let cleanup = null, first = true, opened = 0;
 
@@ -23,10 +22,10 @@ function route() {
   try { cleanup?.(); } catch (err) { console.error(err); }
   cleanup = null;
   const p = kind === 'p' ? pearl(rest) : null;
-  const reading = !!p || (kind === 'read' && rest) || kind === 'about';
+  const reading = !!p || (kind === 'read' && rest);
   document.body.classList.toggle('reading', !!reading);
   if (!reading) {
-    if (!['', 'whole', 'list', 'looks'].includes(kind)) { location.replace('#/'); return; }
+    if (!['', 'whole', 'list'].includes(kind)) { if (kind === 'about') openSettings(); location.replace('#/'); return; }
     map.show(kind || 'stream', rest);
     if (wide()) welcome(); else page.innerHTML = '';
     document.title = 'Mindmap';
@@ -35,8 +34,7 @@ function route() {
     if (p) map.pick(p, { follow: true });
     page.innerHTML = ''; page.scrollTop = 0; page.classList.remove('down');
     if (p) { document.title = `${p.t} | Mindmap`; cleanup = showPearl(page, p); }
-    else if (kind === 'read') { document.title = `${rest.replace(/_/g, ' ')} | Mindmap`; cleanup = showReader(page, rest); }
-    else { document.title = 'About | Mindmap'; cleanup = showAbout(page); }
+    else { document.title = `${rest.replace(/_/g, ' ')} | Mindmap`; cleanup = showReader(page, rest); }
     if (!first) page.focus({ preventScroll: true });
   }
   map.awake(!reading || wide());
@@ -44,10 +42,12 @@ function route() {
 }
 
 function welcome() {
-  page.innerHTML = `<div class="welcome">${mark(72)}<h1>Pick a pebble</h1><p>Each one is an idea worth knowing. The ${written().length} glowing ones are ready to read.</p></div>`;
+  page.innerHTML = `<div class="welcome">${mark(72)}<h1>Pick a pebble</h1><p>Each one is an idea worth knowing. ${written().length < D.pearls.length ? `The ${written().length} brighter ones are ready to read.` : 'Read one, collect it, and it lights up.'}</p></div>`;
 }
 
 addEventListener('hashchange', route);
+// On a wide screen, changing the view leaves whatever is being read where it is.
+$('#map').addEventListener('click', (e) => { const a = e.target.closest('[data-v]'); if (a && wide() && document.body.classList.contains('reading') && !e.ctrlKey && !e.metaKey) { e.preventDefault(); map.show(a.dataset.v); } });
 // The Back button steps aside while someone reads on, and returns when they scroll up or reach the end.
 let from = 0;
 page.addEventListener('scroll', () => { const y = page.scrollTop, end = y + page.clientHeight > page.scrollHeight - 160; if (Math.abs(y - from) < 8 && !end) return; page.classList.toggle('down', y > from && y > 120 && !end); from = y; }, { passive: true });

@@ -9,7 +9,8 @@
 import { D, INK, HUE, cat, near, pearl } from './data.js';
 import { glass, Clock, fit } from './glass.js';
 import * as store from './store.js';
-import { $, ICON, esc } from './ui.js';
+import { $, CAT, ICON, esc } from './ui.js';
+import { prefs } from './prefs.js';
 import { back } from './main.js';
 import { slug } from './wiki.js';
 
@@ -23,7 +24,7 @@ export function showPearl(page, p) {
     <div class="hero"><canvas aria-hidden="true"></canvas></div>
     <button class="back" aria-label="Back">${ICON.back}</button>
     <div class="col">
-      <header><p class="kind">${esc(c.name)}</p><h1>${esc(p.t)}</h1></header>
+      <header><p class="kind">${CAT[p.a]}${esc(c.name)}</p><h1>${esc(p.t)}</h1></header>
       <div class="text">${p.written ? '<p class="wait">Opening…</p>' : `<p>${esc(p.h)}</p><p class="wait">This pearl is on the map, but it isn’t written yet. Wikipedia has the full story in the meantime.</p>`}</div>
       <footer hidden>
         <div class="window"><canvas role="img" aria-label="This pearl’s pebble among its neighbours"></canvas></div>
@@ -47,7 +48,7 @@ export function showPearl(page, p) {
   const btn = $('[data-collect]', page);
   const label = () => { if (!btn) return; const on = store.has(p.id); btn.innerHTML = on ? `${ICON.check}Collected` : 'Collect'; btn.setAttribute('aria-pressed', String(on)); };
   label();
-  if (btn) btn.onclick = () => { const on = !store.has(p.id); store.collect(p.id, on); label(); clock.wake(); };
+  if (btn) btn.onclick = () => { const on = !store.has(p.id); store.collect(p.id, on); if (on && prefs.buzz) navigator.vibrate?.(18); label(); clock.wake(); };
   ends.push(() => clock.end(), () => eye.disconnect(), () => ro.disconnect(), () => page.removeEventListener('scroll', wake), store.onChange(() => { label(); wake(); }));
 
   const finish = (ids) => {
