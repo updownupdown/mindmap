@@ -43,13 +43,16 @@ const list = (await readFile('data/photos.txt', 'utf8').catch(() => '')).split('
 const credits = JSON.parse(await readFile('photos/credits.json', 'utf8').catch(() => '{}'));
 const plain = (h) => (h || '').replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&#0?39;/g, "'").replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 for (const [save, file, width] of list) {
-  if (credits[save]?.file === file && credits[save]?.width === +width && await access(`photos/${save}`).then(() => true, () => false)) continue;
-  const { query } = await api('commons.wikimedia.org', { action: 'query', titles: `File:${file}`, prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiurlwidth: width });
-  const info = query.pages[0].imageinfo?.[0];
-  if (!info) { console.log('No such photo:', file); credits[save] = { file, missing: true }; continue; }
-  const m = info.extmetadata;
-  await writeFile(`photos/${save}`, Buffer.from(await (await get(info.thumburl || info.url)).arrayBuffer()));
-  credits[save] = { file, width: +width, w: info.thumbwidth, h: info.thumbheight, by: plain(m.Artist?.value).slice(0, 120), licence: plain(m.LicenseShortName?.value), licenceUrl: m.LicenseUrl?.value || '', page: info.descriptionurl, about: plain(m.ImageDescription?.value).slice(0, 300) };
-  console.log('Saved', save, credits[save].licence);
+  try { // one photo that won't download shouldn't lose the others
+    if (credits[save]?.file === file && credits[save]?.width === +width && await access(`photos/${save}`).then(() => true, () => false)) continue;
+    const { query } = await api('commons.wikimedia.org', { action: 'query', titles: `File:${file}`, prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiurlwidth: width });
+    const info = query.pages[0].imageinfo?.[0];
+    if (!info) { console.log('No such photo:', file); credits[save] = { file, missing: true }; continue; }
+    const m = info.extmetadata;
+    await writeFile(`photos/${save}`, Buffer.from(await (await get(info.thumburl || info.url)).arrayBuffer()));
+    credits[save] = { file, width: +width, w: info.thumbwidth, h: info.thumbheight, by: plain(m.Artist?.value).slice(0, 120), licence: plain(m.LicenseShortName?.value), licenceUrl: m.LicenseUrl?.value || '', page: info.descriptionurl, about: plain(m.ImageDescription?.value).slice(0, 300) };
+    console.log('Saved', save, credits[save].licence);
+    await wait(400);
+  } catch (err) { console.log('Skipped', save, err.message); }
 }
 await writeFile('photos/credits.json', JSON.stringify(credits, null, 1) + '\n');
