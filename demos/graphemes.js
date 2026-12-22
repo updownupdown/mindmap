@@ -1,0 +1,8 @@
+// Find the 2s among the 5s, with and without colour.
+import { panel } from './kit.js';
+export default function graphemes(box) {
+  const SHAPE = { triangle: [[2, 1], [3, 1], [3, 2], [4, 1], [4, 2], [4, 3]], square: [[2, 1], [2, 2], [2, 3], [4, 1], [4, 2], [4, 3], [3, 1], [3, 3]], 'letter L': [[1, 1], [2, 1], [3, 1], [4, 1], [4, 2], [4, 3]] }, $ = panel(box, `<svg viewBox="0 0 320 210" role="img" aria-label="Rows of fives, with some twos hidden among them"></svg><button class="btn wide main" id="go"></button><button class="btn wide" id="re">Hide a new shape</button><p class="note" id="n"></p>`); let on = false, k = '', dx = 0, dy = 0;
+  function deal() { const o = Object.keys(SHAPE).filter((s) => s !== k); k = o[(Math.random() * o.length) | 0]; dx = (Math.random() * 6) | 0; dy = (Math.random() * 2) | 0; on = false; draw(); }
+  function draw() { const S = new Set(SHAPE[k].map(([r, c]) => `${r + dy - 1},${c + dx}`)); let s = ''; for (let r = 0; r < 6; r++) for (let c = 0; c < 10; c++) { const two = S.has(`${r},${c}`); s += `<text x="${20 + c * 31}" y="${32 + r * 33}" text-anchor="middle" font-size="25" font-weight="600" fill="${on ? (two ? '#FF7A6B' : '#7FCB6B') : '#F3F1EC'}" style="font-family:ui-monospace,monospace">${two ? 2 : 5}</text>`; } $('svg').innerHTML = s; $('#go').textContent = on ? 'Take the colours away' : 'Look with colours'; $('#n').textContent = on ? `The 2s make a ${k}. Some people see it a bit like this without any help.` : 'There are some 2s hidden among the 5s. What shape do they make?'; }
+  $('#go').onclick = () => { on = !on; draw(); }; $('#re').onclick = deal; deal();
+}
