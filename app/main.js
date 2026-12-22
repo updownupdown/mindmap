@@ -1,105 +1,79 @@
-// Mindmap: start-up, the router and the tab bar.
-import { loadGraph, G } from './data.js';
-import { ICON, toast, closeSheet } from './ui.js';
-import { renderToday, renderTrails, renderLibrary, renderRealm, renderConcept, renderSettings } from './views.js';
-import { renderPlay } from './play.js';
-import { renderReader } from './reader.js';
-import { renderMap } from './map.js';
-import { pruneOld } from './wiki.js';
+// Mindmap: start-up and the router. The map (stream, whole view or list) lives in one pane and the
+// thing being read in another. On a phone the reading pane covers the map; on a wide screen they sit side by side.
+import { load, pearl, written } from './data.js';
+import { glass } from './glass.js';
+import { $, mark, toast, wide } from './ui.js';
+import * as map from './map.js';
+import { showPearl } from './pearl.js';
+import { showReader } from './reader.js';
+import { showAbout } from './about.js';
 
-export const APP_VERSION = '__VERSION__';
-const main = document.getElementById('main');
-const tabbar = document.getElementById('tabbar');
+export const VERSION = '__VERSION__';
+const page = $('#page');
+let cleanup = null, first = true, opened = 0;
 
-const TABS = [
-  ['today', '#/', 'Today', ICON.today],
-  ['trails', '#/trails', 'Trails', ICON.trail],
-  ['map', '#/map', 'Map', ICON.map],
-  ['library', '#/library', 'Library', ICON.library],
-];
-const ROUTES = [
-  [/^\/?$/, 'today', renderToday],
-  [/^\/trails$/, 'trails', renderTrails],
-  [/^\/play\/([^/]+)$/, 'trails', (m, p) => renderPlay(m, { ...p, id: decodeURIComponent(p.args[0]) })],
-  [/^\/map$/, 'map', renderMap],
-  [/^\/library$/, 'library', renderLibrary],
-  [/^\/realm\/([^/]+)$/, 'library', (m, p) => renderRealm(m, { ...p, id: p.args[0] })],
-  [/^\/c\/(.+)$/, 'library', (m, p) => renderConcept(m, { ...p, slug: p.args[0] })],
-  [/^\/read\/(.+)$/, 'library', (m, p) => renderReader(m, { ...p, slug: p.args[0] })],
-  [/^\/settings$/, '', renderSettings],
-];
-
-tabbar.innerHTML = TABS.map(([id, href, label, icon]) => `<a href="${href}" data-tab="${id}">${icon}<span>${label}</span></a>`).join('');
-
-let cleanup = null;
-const scrolls = new Map();
-let lastKey = '';
-
-export function navigate(hash, replace = false) {
-  if (replace) { history.replaceState(null, '', hash); route(); }
-  else if (location.hash === hash) route();
-  else location.hash = hash;
-}
+export const go = (hash) => { if (location.hash === hash) route(); else location.hash = hash; };
+/** Back to where the person came from inside the app, or to `fallback` when this was the first screen. */
+export function back(fallback = '#/') { if (opened > 1) history.back(); else location.replace(fallback); }
 
 function route() {
-  if (!G.ready) return;
-  const raw = location.hash.replace(/^#/, '') || '/';
-  const [path, qs] = raw.split('?');
-  const query = new URLSearchParams(qs || '');
-  scrolls.set(lastKey, scrollY);
-  closeSheet(true);
-  try { cleanup?.(); } catch { /* ignore */ }
+  const raw = decodeURI(location.hash.replace(/^#\/?/, ''));
+  const [, kind = '', rest = ''] = /^([^/]*)\/?(.*)$/s.exec(raw) || [];
+  opened++;
+  try { cleanup?.(); } catch (err) { console.error(err); }
   cleanup = null;
-  main.onclick = null;
-  for (const [re, tab, fn] of ROUTES) {
-    const m = re.exec(path);
-    if (!m) continue;
-    tabbar.querySelectorAll('a').forEach((a) => { if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-    document.body.dataset.view = path.split('/')[1] || 'today';
-    try { cleanup = fn(main, { args: m.slice(1), query }) || null; }
-    catch (err) { console.error(err); main.innerHTML = `<div class="wrap"><div class="empty"><p>Something went wrong showing this page.</p><a class="btn ghost mt" href="#/">Back to Today</a></div></div>`; }
-    lastKey = raw;
-    const y = popped ? scrolls.get(raw) || 0 : 0;
-    popped = false;
-    requestAnimationFrame(() => scrollTo(0, y));
-    return;
+  const p = kind === 'p' ? pearl(rest) : null;
+  const reading = !!p || (kind === 'read' && rest) || kind === 'about';
+  document.body.classList.toggle('reading', !!reading);
+  if (!reading) {
+    if (!['', 'whole', 'list'].includes(kind)) { location.replace('#/'); return; }
+    map.show(kind || 'stream', rest);
+    if (wide()) welcome(); else page.innerHTML = '';
+    document.title = 'Mindmap';
+  } else {
+    if (first) map.show('stream');
+    if (p) map.pick(p, { follow: true });
+    page.innerHTML = ''; page.scrollTop = 0; page.classList.remove('down');
+    if (p) { document.title = `${p.t} | Mindmap`; cleanup = showPearl(page, p); }
+    else if (kind === 'read') { document.title = `${rest.replace(/_/g, ' ')} | Mindmap`; cleanup = showReader(page, rest); }
+    else { document.title = 'About | Mindmap'; cleanup = showAbout(page); }
+    if (!first) page.focus({ preventScroll: true });
   }
-  navigate('#/', true);
+  map.awake(!reading || wide());
+  first = false;
 }
 
-let popped = false;
-addEventListener('popstate', () => { popped = true; });
+function welcome() {
+  page.innerHTML = `<div class="welcome">${mark(72)}<h1>Pick a pebble</h1><p>Each one is an idea worth knowing. The ${written().length} glowing ones are ready to read.</p></div>`;
+}
+
 addEventListener('hashchange', route);
+// The Back button steps aside while someone reads on, and returns when they scroll up or reach the end.
+let from = 0;
+page.addEventListener('scroll', () => { const y = page.scrollTop, end = y + page.clientHeight > page.scrollHeight - 160; if (Math.abs(y - from) < 8 && !end) return; page.classList.toggle('down', y > from && y > 120 && !end); from = y; }, { passive: true });
+let was = wide();
+addEventListener('resize', () => { if (wide() !== was) { was = wide(); if (!document.body.classList.contains('reading')) { if (was) welcome(); else page.innerHTML = ''; } map.awake(!document.body.classList.contains('reading') || was); } });
 
 // ---------- Updates ----------
-let reg = null;
-export async function checkForUpdate(manual = false) {
-  if (!reg) { if (manual) toast('Updates aren’t available in this browser.'); return; }
-  try {
-    await reg.update();
-    if (reg.installing || reg.waiting) { if (manual) toast('Updating…'); }
-    else if (manual) toast('You have the newest version.');
-  } catch { if (manual) toast('Couldn’t check just now.'); }
-}
-if ('serviceWorker' in navigator && location.protocol === 'https:') {
-  navigator.serviceWorker.register('./sw.js').then((r) => { reg = r; }).catch(() => {});
-  let reloading = false;
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.search === '?offline')) {
+  const had = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('./sw.js').then((r) => { document.addEventListener('visibilitychange', () => { if (!document.hidden) r.update().catch(() => {}); }); }).catch(() => {});
+  let done = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (reloading || !navigator.serviceWorker.controller) return;
-    reloading = true;
-    // Reload quietly unless the person is in the middle of reading.
-    if (document.body.dataset.view === 'read') toast('Mindmap updated. It will refresh next time you open it.');
+    if (done || !had) return;
+    done = true;
+    // Refresh quietly, unless the person is in the middle of reading.
+    if (document.body.classList.contains('reading')) toast('Mindmap has an update. You’ll have it next time you open it.');
     else location.reload();
   });
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg?.update().catch(() => {}); });
 }
 
 // ---------- Start ----------
-loadGraph().then(() => {
+load().then(() => glass.load()).then(() => {
+  map.start($('#map'));
   route();
-  // Old saved revisions are cleared once the new map is in use.
-  setTimeout(() => pruneOld().catch(() => {}), 4000);
 }).catch((err) => {
   console.error(err);
-  main.innerHTML = `<div class="wrap"><div class="empty"><p>${navigator.onLine ? 'The map couldn’t be loaded.' : 'You’re offline, and the map hasn’t been saved on this device yet.'}</p><button class="btn primary mt" onclick="location.reload()">Try again</button></div></div>`;
+  $('#map').innerHTML = `<div class="empty"><p>${navigator.onLine ? 'The map couldn’t be loaded.' : 'You’re offline, and the map isn’t saved on this device yet.'}</p><button class="btn" id="retry">Try again</button></div>`;
+  $('#retry').onclick = () => location.reload();
 });

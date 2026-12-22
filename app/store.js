@@ -1,89 +1,22 @@
-// Everything Mindmap remembers lives in this one record in localStorage, on this device only.
-// Articles are keyed by title, so progress survives the map being rebuilt.
-const KEY = 'mindmap.v1';
-
-const blank = () => ({
-  seen: {},      // title -> time first opened (in a trail, on its page or in the reader)
-  read: {},      // title -> time the article was read through
-  daily: {},     // 'YYYY-MM-DD' -> trail
-  trails: [],    // free trails, newest last
-  settings: { hints: 'direction', labels: true },
-  made: Date.now(),
-});
-
-let state = load();
+// What Mindmap remembers: the pearls you have collected. Kept in localStorage, on this device only.
+const KEY = 'mindmap.pearls.v1';
+const blank = () => ({ got: {}, last: '' }); // got: pearl id -> time collected; last: the pearl last picked on the map
+let state = blank();
+try { state = { ...state, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* start fresh */ }
 const listeners = new Set();
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* storage full or blocked */ } };
 
-function load() {
-  try {
-    const raw = JSON.parse(localStorage.getItem(KEY) || 'null');
-    if (raw && typeof raw === 'object') {
-      const b = blank();
-      return { ...b, ...raw, settings: { ...b.settings, ...(raw.settings || {}) } };
-    }
-  } catch { /* start fresh */ }
-  return blank();
-}
-
-let saveTimer = 0;
-function save() {
-  clearTimeout(saveTimer);
-  saveTimer = setTimeout(flush, 120);
-}
-export function flush() {
-  clearTimeout(saveTimer);
-  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* storage full or blocked */ }
-}
-addEventListener('pagehide', flush);
-addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); });
-
-export const get = () => state;
-export function update(fn) {
-  fn(state);
+export const has = (id) => !!state.got[id];
+export const got = () => state.got;
+export const count = () => Object.keys(state.got).length;
+export const last = () => state.last;
+export function setLast(id) { state.last = id; save(); }
+export function collect(id, on) {
+  if (on) state.got[id] = Date.now(); else delete state.got[id];
   save();
-  listeners.forEach((l) => l(state));
+  listeners.forEach((f) => f(id, on));
 }
-export function onChange(fn) { listeners.add(fn); return () => listeners.delete(fn); }
-
-/** Marks an article seen; returns true when it is new. */
-export function markSeen(title) {
-  if (state.seen[title]) return false;
-  update((s) => { s.seen[title] = Date.now(); });
-  return true;
-}
-export function markRead(title) {
-  if (state.read[title]) return false;
-  update((s) => { s.read[title] = Date.now(); if (!s.seen[title]) s.seen[title] = Date.now(); });
-  return true;
-}
-export function reset() {
-  state = blank();
-  flush();
-  listeners.forEach((l) => l(state));
-}
-
-/** Local calendar day as YYYY-MM-DD. */
-export function today(d = new Date()) {
-  const p = (n) => String(n).padStart(2, '0');
-  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
-}
-export function addDays(key, n) {
-  const [y, m, d] = key.split('-').map(Number);
-  return today(new Date(y, m - 1, d + n));
-}
-
-/** Days in a row with a finished daily trail, ending today or yesterday. */
-export function streak() {
-  const done = (k) => state.daily[k]?.done && !state.daily[k]?.gaveUp;
-  let k = today();
-  if (!done(k)) k = addDays(k, -1);
-  let n = 0;
-  while (done(k)) { n++; k = addDays(k, -1); }
-  return n;
-}
-export function bestStreak() {
-  const keys = Object.keys(state.daily).filter((k) => state.daily[k].done && !state.daily[k].gaveUp).sort();
-  let best = 0, run = 0, prev = null;
-  for (const k of keys) { run = prev && addDays(prev, 1) === k ? run + 1 : 1; best = Math.max(best, run); prev = k; }
-  return best;
-}
+export function reset() { state = blank(); save(); listeners.forEach((f) => f(null, false)); }
+export function onChange(f) { listeners.add(f); return () => listeners.delete(f); }
+// Two tabs open at once stay in step.
+addEventListener('storage', (e) => { if (e.key === KEY) { try { state = { ...blank(), ...JSON.parse(e.newValue || '{}') }; } catch { return; } listeners.forEach((f) => f(null, false)); } });

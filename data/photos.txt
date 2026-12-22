@@ -5,7 +5,6 @@ snow-map.jpg | Snow-cholera-map-1.jpg | 1600
 broad-street-pump.jpg | John Snow memorial and pub.jpg | 1000
 clever-hans.jpg | CleverHans.jpg | 1100
 clever-hans-2.jpg | Osten und Hans.jpg | 1100
-gateway-arch.jpg | Gateway Arch - St. Louis - Missouri.jpg | 1000
 casa-mila.jpg | LaPedreraParabola.jpg | 1000
 hanging-chain.jpg | Kette Kettenkurve Catenary 2008 PD.JPG | 1000
 gaudi-model.jpg | Maqueta funicular.jpg | 1000

@@ -1,23 +1,22 @@
 {
   "name": "Mindmap",
   "short_name": "Mindmap",
-  "description": "A curated map of psychology on Wikipedia: follow links from idea to idea, light up the map, and read as you go.",
+  "description": "Neat ideas from every corner, one glass pebble each. Read a pearl, collect it, and light up the map.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#F4F3EF",
-  "theme_color": "#F4F3EF",
-  "categories": ["education", "books", "games"],
+  "orientation": "any",
+  "background_color": "#060708",
+  "theme_color": "#060708",
+  "categories": ["education", "books"],
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
-    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Today's trail", "url": "./#/play/daily" },
-    { "name": "Map", "url": "./#/map" }
+    { "name": "List and search", "url": "./#/list" },
+    { "name": "The whole map", "url": "./#/whole" }
   ]
 }

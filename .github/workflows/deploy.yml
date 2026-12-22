@@ -5,11 +5,10 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - data/concepts.txt
       - tools/**
-      - data/report.md
+      - README.md
+      - data/bench.txt
   workflow_dispatch:
-  workflow_call:
 
 permissions:
   contents: write
@@ -24,15 +23,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # The map job calls this right after it pushes, so build from the newest main.
           ref: main
       - name: Collect and publish the site
         run: |
-          if [ ! -f data/graph.json ]; then echo "No map yet: the Build the map job makes it, then publishes."; exit 0; fi
           VERSION="$(date -u +%Y.%m.%d-%H%M)-$(git rev-parse --short HEAD)"
           mkdir -p _site/data
-          cp -r index.html manifest.webmanifest sw.js app icons fonts _site/
-          cp data/graph.json _site/data/
+          cp -r index.html manifest.webmanifest sw.js app icons fonts glass pearls demos photos _site/
+          cp data/pearls.json _site/data/
           touch _site/.nojekyll
           sed -i "s/__VERSION__/${VERSION}/g" _site/sw.js _site/app/main.js
           cd _site

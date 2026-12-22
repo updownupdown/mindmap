@@ -1,19 +1,34 @@
 # Mindmap
 
-A curated map of psychology on Wikipedia, as an installable web app.
+Neat ideas from every corner, one glass pebble each. Read a pearl, collect it, and light up the map.
 
-- **Trails.** Get from one idea to another by following the links in the articles themselves, in as few steps as you can. There's a new trail every day, and free trails of any length.
-- **The map.** Every article is a star, grouped into realms (memory, perception, social psychology, therapies, the pioneers and more). Stars you meet light up, stars you read shine, and the links between them draw your constellations.
-- **The library and reader.** Each article, pruned to its prose, with the links that lead elsewhere on the map picked out in their realm's colour. Articles can be saved for offline reading.
+Live at https://updownupdown.github.io/mindmap/. Every push to `main` publishes it.
 
-Live at https://updownupdown.github.io/mindmap/
+## How it's put together
 
-## How the map is made
+There's no build step for the app: plain HTML, CSS and JavaScript modules.
 
-`data/concepts.txt` lists the articles, grouped into realms. `tools/build-graph.mjs` reads each one from Wikipedia (redirects resolved, lead, short description, picture, and the links the article's own text makes to the other listed articles) and writes `data/graph.json` and a report, `data/report.md`. Links are read from the wikitext with templates, tables, pictures and footnotes taken out, so navigation boxes and sidebars, which link everything to everything, don't count. The reader strips the same parts and opens each article at the revision the map was built from, so the links you see match the graph.
+| Where | What |
+| --- | --- |
+| `data/catalog.txt` | The map: 12 categories, their groups, and one line for each pearl |
+| `pearls/<id>.html` | The text of a pearl. A pearl without a file shows on the map as not written yet |
+| `demos/<name>.js` | Things to try inside a pearl |
+| `photos/`, `data/photos.txt` | Photos from Wikimedia Commons, with their credits |
+| `data/bench.txt` | Spare ideas that didn't make the first 250 |
+| `tools/build.py` | Cuts and lights the glass, and writes `data/pearls.json` and `glass/` |
+| `tools/icons.py` | Draws the logo and the app icons |
+| `app/` | The app itself |
 
-The **Build the map** workflow runs the builder when the list changes, every Monday, and by hand, then publishes. The **Deploy** workflow publishes the site on every push to `main`.
+## Add or write a pearl
 
-No build step and no dependencies: plain ES modules in `app/`, a service worker for offline use, and the Outfit typeface (SIL Open Font License, `fonts/`).
+1. To add one, put a line in `data/catalog.txt` under its group: `Title | Wikipedia article | second category | one-line hook`.
+2. To write one, add `pearls/<id>.html`. The id is the title in lower case with dashes. Two short intro paragraphs come first, then the idea in full. Links to other pearls go on the last line, in `data-near`. `app/pearl.js` lists what a pearl can hold.
+3. Run `python3 tools/build.py` (needs numpy and Pillow), and commit what changed.
 
-Article text is from Wikipedia, available under CC BY-SA 4.0.
+A pebble's streaks come from its id, so they stay the same when the map grows, though its place can shift. The layout has been tried with 500 pearls: `python3 tools/build.py --copies 2`.
+
+Pushing a change to the catalog or to `data/photos.txt` runs a job that looks up every article on Wikipedia and fetches new photos.
+
+## Credits
+
+Articles come from Wikipedia, under CC BY-SA 4.0. Photo credits are in `photos/credits.json` and beside each photo. The typeface is Outfit, under the SIL Open Font License.

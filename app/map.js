@@ -1,360 +1,158 @@
-// The constellation map: every article is a star, grouped by realm. Stars you have met glow,
-// stars you have read shine brightest, and the links between lit stars draw your constellations.
-import { G, byName, slug } from './data.js';
-import * as T from './trail.js';
+// The map in its three forms: the stream of pebbles, the whole of it at once, and a list.
+import { D, INK, cat, written, pearl } from './data.js';
+import { glass, Clock, fit } from './glass.js';
 import * as store from './store.js';
-import { esc, ICON, dot, sheet, closeSheet, reducedMotion } from './ui.js';
-import { navigate } from './main.js';
+import { $, ICON, esc, mark, still, wide } from './ui.js';
+import { go } from './main.js';
 
-const NS = 'http://www.w3.org/2000/svg';
-let cam = null; // kept between visits, so the map opens where you left it
+let root, view = '', picked = null, clock, size = { w: 0, h: 0 }, geo = {}, target = null;
+const el = {};
+const HEAD = 56;
 
-export function renderMap(main, { query }) {
-  const s = store.get();
-  const trail = query.get('trail') ? T.find(query.get('trail')) : null;
-  const focusNode = query.get('c') ? byName(decodeURIComponent(query.get('c')).replace(/_/g, ' ')) : null;
-  const focusRealm = query.get('realm') ? G.realms.find((r) => r.id === query.get('realm')) : null;
-  const lit = G.nodes.filter((n) => s.seen[n.title]).length;
-  const read = G.nodes.filter((n) => s.read[n.title]).length;
-
-  main.innerHTML = `
-  <div class="mapview">
-    <svg class="sky" aria-label="Map of ${G.nodes.length} psychology articles in ${G.realms.length} realms" role="img">
-      <defs>
-        <radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-      </defs>
-      <g class="dust" aria-hidden="true"></g>
-      <g class="cam"><g class="patches"></g><g class="edges"></g><g class="route"></g><g class="stars"></g><g class="labels"></g></g>
-    </svg>
-    <div class="map-top">
-      <div>
-        <div class="eyebrow light">${trail ? (trail.kind === 'daily' ? 'Today’s trail' : 'Trail') : 'Your map'}</div>
-        <div class="map-count">${trail ? `${esc(trail.from)} → ${esc(trail.to)}` : `<b>${lit}</b> of ${G.nodes.length} lit · <b>${read}</b> read`}</div>
-      </div>
-      <div class="map-tools">
-        ${trail ? `<a class="map-btn" href="#/play/${encodeURIComponent(trail.id)}" aria-label="Back to the trail">${ICON.back}</a>` : ''}
-        <button class="map-btn" data-z="in" aria-label="Zoom in">${ICON.plus}</button>
-        <button class="map-btn" data-z="out" aria-label="Zoom out">${ICON.minus}</button>
-        <button class="map-btn" data-z="fit" aria-label="Show the whole map">${ICON.locate}</button>
-      </div>
-    </div>
-    <div class="realm-chips" role="toolbar" aria-label="Realms">
-      <button class="chip ${focusRealm ? '' : 'on'}" data-realm="">All</button>
-      ${G.realms.map((r) => { const k = r.nodes.filter((i) => s.seen[G.nodes[i].title]).length; return `<button class="chip ${focusRealm === r ? 'on' : ''}" data-realm="${r.id}">${dot(r.color)}${esc(r.name)} <span class="chip-n">${k}/${r.nodes.length}</span></button>`; }).join('')}
-    </div>
-  </div>`;
-
-  const svg = main.querySelector('.sky');
-  const g = main.querySelector('.cam');
-  const gStars = g.querySelector('.stars'), gEdges = g.querySelector('.edges'), gLabels = g.querySelector('.labels'), gRoute = g.querySelector('.route');
-  let W = 0, H = 0;
-  let realmSel = focusRealm ? focusRealm.index : -1;
-  let selected = focusNode ? focusNode.id : -1;
-
-  // ----- Stars -----
-  const route = trail ? trail.path.map(byName).filter(Boolean) : [];
-  const onRoute = new Set(route.map((n) => n.id));
-  const stars = G.nodes.map((n) => {
-    const c = document.createElementNS(NS, 'circle');
-    c.setAttribute('cx', n.x); c.setAttribute('cy', n.y);
-    const state = s.read[n.title] ? 'read' : s.seen[n.title] ? 'seen' : 'dark';
-    c.setAttribute('class', `star ${state}`);
-    c.style.setProperty('--c', G.realms[n.realm].color);
-    if (state === 'read' && !reducedMotion() && (n.id % 5 === 0)) c.style.animationDelay = `${(n.id * 0.37) % 4}s`;
-    gStars.append(c);
-    return { n, c, state };
+export function start(box) {
+  root = box;
+  root.innerHTML = `
+    <header class="bar">
+      <a class="brand" href="#/">${mark(28)}<span>Mindmap</span></a>
+      <button class="chip" id="next"><i class="dot"></i><span></span></button>
+      <a class="tool" href="#/whole" id="to-whole" aria-label="The whole map">${ICON.whole}</a>
+      <a class="tool" href="#/list" id="to-list" aria-label="List and search">${ICON.list}</a>
+    </header>
+    <div id="stream" class="scroll" tabindex="-1"><div class="flow"><canvas role="img" aria-label="A stream of glass pebbles, one for each pearl. The list has the same pearls as text."></canvas><div class="names"></div></div></div>
+    <div id="whole" hidden><canvas role="img" aria-label="The whole stream of pebbles"></canvas><div class="names"></div></div>
+    <div id="list" class="scroll" hidden></div>
+    <a class="dock" href="#/" hidden><canvas width="192" height="192" aria-hidden="true"></canvas><span><b></b><span></span><em></em></span>${ICON.next}</a>`;
+  Object.assign(el, { stream: $('#stream', root), flow: $('.flow', root), cv: $('#stream canvas', root), names: $('#stream .names', root), whole: $('#whole', root), wcv: $('#whole canvas', root), wnames: $('#whole .names', root), list: $('#list', root), dock: $('.dock', root), next: $('#next', root) });
+  picked = pearl(store.last()) || todo()[0] || written()[0] || D.pearls[0];
+  clock = new Clock(paint);
+  const wake = () => clock.wake();
+  el.stream.addEventListener('scroll', wake, { passive: true });
+  root.addEventListener('pointerdown', wake, { passive: true });
+  root.addEventListener('pointermove', wake, { passive: true });
+  el.flow.addEventListener('click', (e) => {
+    const b = el.flow.getBoundingClientRect(), p = glass.hit((e.clientX - b.left - geo.x) / geo.z, (e.clientY - b.top - geo.y) / geo.z);
+    if (!p) return;
+    if (wide() || p === picked) { pick(p); go(`#/p/${p.id}`); } else pick(p);
   });
-  // Glow behind read stars.
-  const glows = stars.filter((x) => x.state === 'read').map((x) => {
-    const c = document.createElementNS(NS, 'circle');
-    c.setAttribute('cx', x.n.x); c.setAttribute('cy', x.n.y); c.setAttribute('fill', 'url(#glow)'); c.setAttribute('class', 'halo');
-    c.style.color = G.realms[x.n.realm].color;
-    gStars.prepend(c);
-    return c;
+  el.wcv.addEventListener('click', (e) => { target = Math.max(0, Math.min(D.h, (e.offsetY - geo.wy) / geo.wz)); go('#/'); });
+  // Steps through the pearls that are written and not collected yet.
+  el.next.addEventListener('click', () => {
+    const t = todo(); if (!t.length) return;
+    const p = t.find((q) => q.i > picked.i) || t[0];
+    if (view !== 'stream') go('#/');
+    pick(p, { follow: true });
+    if (wide()) go(`#/p/${p.id}`);
   });
+  store.onChange(() => { chip(); if (view === 'list') list(); if (view === 'whole') whole(); dock(); clock.wake(); });
+  new ResizeObserver(() => { measure(); clock.wake(); }).observe(root);
+  chip(); measure(); dock();
+}
+const todo = () => written().filter((p) => !store.has(p.id));
+function chip() { const n = todo().length; el.next.hidden = !n; $('span', el.next).textContent = `${n} to read`; }
 
-  // ----- Constellation lines between lit stars -----
-  const isLit = (n) => !!(s.seen[n.title]);
-  let edgeHtml = '';
-  for (const n of G.nodes) {
-    if (!isLit(n)) continue;
-    for (const j of n.out) {
-      const m = G.nodes[j];
-      if (!isLit(m) || (m.out.includes(n.id) && m.id < n.id)) continue;
-      edgeHtml += `<line x1="${n.x}" y1="${n.y}" x2="${m.x}" y2="${m.y}" stroke="${G.realms[n.realm].color}" class="${n.realm === m.realm ? 'in' : 'across'}" data-a="${n.id}" data-b="${m.id}" vector-effect="non-scaling-stroke"/>`;
-    }
-  }
-  gEdges.innerHTML = edgeHtml;
-
-  // ----- A trail's route -----
-  if (route.length) {
-    const to = byName(trail.to), from = byName(trail.from);
-    gRoute.innerHTML = `
-      ${route.length > 1 ? `<polyline points="${route.map((n) => `${n.x},${n.y}`).join(' ')}" class="route-line" vector-effect="non-scaling-stroke"/>` : ''}
-      <circle cx="${from.x}" cy="${from.y}" class="route-end" r="9" vector-effect="non-scaling-stroke"/>
-      <circle cx="${to.x}" cy="${to.y}" class="route-target" r="9" vector-effect="non-scaling-stroke"/>`;
-  }
-
-  // ----- Soft patches of colour behind each realm -----
-  const gPatch = g.querySelector('.patches');
-  gPatch.innerHTML = G.realms.map((r) => {
-    const rad = Math.max(...r.nodes.map((i) => Math.hypot(G.nodes[i].x - r.cx, G.nodes[i].y - r.cy))) + 18;
-    return `<circle cx="${r.cx.toFixed(1)}" cy="${r.cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="url(#patch-${r.index})" data-r="${r.index}"/>`;
-  }).join('');
-  svg.querySelector('defs').insertAdjacentHTML('beforeend', G.realms.map((r) => `<radialGradient id="patch-${r.index}"><stop offset="0" stop-color="${r.color}" stop-opacity=".16"/><stop offset=".7" stop-color="${r.color}" stop-opacity=".07"/><stop offset="1" stop-color="${r.color}" stop-opacity="0"/></radialGradient>`).join(''));
-
-  // ----- Labels -----
-  const realmLabels = G.realms.map((r) => {
-    const t = document.createElementNS(NS, 'text');
-    t.setAttribute('x', r.cx); t.setAttribute('y', r.cy);
-    t.setAttribute('class', 'realm-label');
-    t.textContent = r.name;
-    gLabels.append(t);
-    return t;
-  });
-  let nodeLabels = [];
-
-  // ----- Camera -----
-  const measure = () => { const b = svg.getBoundingClientRect(); W = b.width; H = b.height; };
-  measure();
-  const whole = () => ({ x0: G.box.x0 - 30, y0: G.box.y0 - 30, x1: G.box.x1 + 30, y1: G.box.y1 + 30 });
-  const fitView = (box = whole(), pad = 0.96) => {
-    const k = Math.min(W / (box.x1 - box.x0), (H - 150) / (box.y1 - box.y0)) * pad;
-    return { k, x: W / 2 - ((box.x0 + box.x1) / 2) * k, y: (H + 30) / 2 - ((box.y0 + box.y1) / 2) * k };
-  };
-  const boxOf = (ids) => {
-    const xs = ids.map((i) => G.nodes[i].x), ys = ids.map((i) => G.nodes[i].y);
-    const pad = 40;
-    return { x0: Math.min(...xs) - pad, y0: Math.min(...ys) - pad, x1: Math.max(...xs) + pad, y1: Math.max(...ys) + pad };
-  };
-  let view;
-  if (route.length) view = fitView(boxOf([...route.map((n) => n.id), byName(trail.to).id]), 0.85);
-  else if (focusNode) { const b = boxOf([focusNode.id, ...focusNode.out]); view = fitView(b, 0.8); }
-  else if (focusRealm) view = fitView(boxOf(focusRealm.nodes), 0.9);
-  else view = cam && cam.w === W ? { ...cam } : fitView();
-  const minK = () => fitView().k * 0.6;
-  const maxK = () => fitView().k * 14;
-
-  let raf = 0;
-  const apply = () => {
-    g.setAttribute('transform', `translate(${view.x} ${view.y}) scale(${view.k})`);
-    cam = { ...view, w: W };
-    cancelAnimationFrame(raf);
-    raf = requestAnimationFrame(sizes);
-  };
-  const base = () => fitView().k;
-  function sizes() {
-    const k = view.k, zoom = k / base();
-    const grow = Math.pow(zoom, 0.55);
-    for (const x of stars) {
-      const r = (x.state === 'read' ? 4.6 : x.state === 'seen' ? 3.6 : 2.4) * grow / k * (x.n.id === selected ? 1.6 : 1) * (onRoute.has(x.n.id) ? 1.3 : 1);
-      x.c.setAttribute('r', r.toFixed(2));
-      x.c.classList.toggle('dim', realmSel >= 0 && x.n.realm !== realmSel);
-      x.c.classList.toggle('sel', x.n.id === selected);
-    }
-    glows.forEach((c) => c.setAttribute('r', (18 * grow / k).toFixed(2)));
-    for (const c of gPatch.children) c.style.opacity = realmSel >= 0 && +c.dataset.r !== realmSel ? 0.25 : 1;
-    // Realm names: largest realms first; a name that would overlap one already placed waits
-    // until you zoom in far enough for both to fit.
-    const placed = [];
-    const order = G.realms.map((r, i) => i).sort((a, b) => (a === realmSel ? -1 : b === realmSel ? 1 : G.realms[b].nodes.length - G.realms[a].nodes.length));
-    for (const i of order) {
-      const t = realmLabels[i], r = G.realms[i];
-      t.setAttribute('font-size', (13.5 / k).toFixed(2));
-      const w = r.name.length * 13.5 * 0.56, h = 18;
-      // Keep a name on screen when its realm sits at the edge.
-      const x = Math.max(w / 2 + 8, Math.min(W - w / 2 - 8, r.cx * k + view.x)), y = r.cy * k + view.y;
-      t.setAttribute('x', ((x - view.x) / k).toFixed(1));
-      const box = [x - w / 2, y - h / 2, x + w / 2, y + h / 2];
-      const clash = placed.some((b) => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1]);
-      if (!clash) placed.push(box);
-      t.style.opacity = zoom > 3.2 || clash ? 0 : realmSel >= 0 && i !== realmSel ? 0.25 : 1;
-    }
-    // Edge styles only change with the selection, not with every frame of a pan or zoom.
-    if (edgeKey !== `${selected}/${realmSel}`) {
-      edgeKey = `${selected}/${realmSel}`;
-      // A selected star shows all its links, lit or not.
-      gEdges.querySelectorAll('line.temp').forEach((l) => l.remove());
-      if (selected >= 0) {
-        const n = G.nodes[selected];
-        let h = '';
-        for (const j of n.out) {
-          const m = G.nodes[j];
-          if (isLit(n) && isLit(m)) continue;
-          h += `<line x1="${n.x}" y1="${n.y}" x2="${m.x}" y2="${m.y}" stroke="${G.realms[n.realm].color}" class="temp hot" data-a="${n.id}" data-b="${m.id}" vector-effect="non-scaling-stroke"/>`;
-        }
-        gEdges.insertAdjacentHTML('beforeend', h);
-      }
-      for (const l of gEdges.children) {
-        const a = +l.dataset.a, b = +l.dataset.b;
-        l.classList.toggle('hot', a === selected || b === selected);
-        l.classList.toggle('dim', realmSel >= 0 && G.nodes[a].realm !== realmSel && G.nodes[b].realm !== realmSel);
-      }
-    }
-    clearTimeout(labelTimer);
-    labelTimer = setTimeout(() => drawNodeLabels(zoom), pts.size ? 140 : 0);
-  }
-  let edgeKey = '', labelTimer = 0;
-  function drawNodeLabels(zoom) {
-    nodeLabels.forEach((t) => t.remove());
-    nodeLabels = [];
-    const want = new Set();
-    if (selected >= 0) want.add(selected);
-    route.forEach((n) => want.add(n.id));
-    if (trail) want.add(byName(trail.to).id);
-    if (zoom > 2.2) {
-      const x0 = -view.x / view.k, y0 = -view.y / view.k, x1 = x0 + W / view.k, y1 = y0 + H / view.k;
-      const inView = G.nodes.filter((n) => n.x > x0 && n.x < x1 && n.y > y0 && n.y < y1);
-      if (inView.length < 70) inView.forEach((n) => want.add(n.id));
-      else inView.filter((n) => s.seen[n.title]).slice(0, 70).forEach((n) => want.add(n.id));
-    }
-    for (const id of want) {
-      const n = G.nodes[id];
-      const t = document.createElementNS(NS, 'text');
-      t.setAttribute('x', n.x); t.setAttribute('y', n.y - 7 / view.k * Math.pow(view.k / base(), 0.55));
-      t.setAttribute('font-size', (11.5 / view.k).toFixed(2));
-      t.setAttribute('class', `node-label ${s.seen[n.title] ? '' : 'faint'} ${id === selected ? 'sel' : ''}`);
-      t.textContent = n.title.length > 34 ? n.title.slice(0, 32) + '…' : n.title;
-      gLabels.append(t);
-      nodeLabels.push(t);
-    }
-  }
-  const clampK = (k) => Math.max(minK(), Math.min(maxK(), k));
-  const zoomAt = (px, py, f) => {
-    const k = clampK(view.k * f);
-    view.x = px - ((px - view.x) * k) / view.k;
-    view.y = py - ((py - view.y) * k) / view.k;
-    view.k = k;
-    apply();
-  };
-  let anim = 0;
-  const flyTo = (to) => {
-    cancelAnimationFrame(anim);
-    if (reducedMotion()) { view = to; apply(); return; }
-    const from = { ...view }, t0 = performance.now(), dur = 420;
-    const step = (now) => {
-      const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
-      view = { k: from.k + (to.k - from.k) * e, x: from.x + (to.x - from.x) * e, y: from.y + (to.y - from.y) * e };
-      apply();
-      if (p < 1) anim = requestAnimationFrame(step);
-    };
-    anim = requestAnimationFrame(step);
-  };
-
-  // Background dust: fixed, decorative.
-  const dust = main.querySelector('.dust');
-  let dh = '';
-  for (let i = 0; i < 90; i++) { const x = (i * 73.7) % 100, y = (i * 41.3 + (i % 7) * 13) % 100; dh += `<circle cx="${x}%" cy="${y}%" r="${(i % 3) * 0.35 + 0.4}"/>`; }
-  dust.innerHTML = dh;
-
-  // ----- Input -----
-  const pts = new Map();
-  let moved = 0, pinch = null;
-  const local = (e) => { const b = svg.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
-  svg.addEventListener('pointerdown', (e) => {
-    svg.setPointerCapture(e.pointerId);
-    pts.set(e.pointerId, local(e));
-    moved = 0;
-    cancelAnimationFrame(anim);
-    if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k: view.k, mid: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], x: view.x, y: view.y }; }
-  });
-  svg.addEventListener('pointermove', (e) => {
-    if (!pts.has(e.pointerId)) return;
-    const prev = pts.get(e.pointerId), cur = local(e);
-    pts.set(e.pointerId, cur);
-    if (pts.size === 1) {
-      view.x += cur[0] - prev[0]; view.y += cur[1] - prev[1];
-      moved += Math.abs(cur[0] - prev[0]) + Math.abs(cur[1] - prev[1]);
-      apply();
-    } else if (pts.size === 2 && pinch) {
-      const [a, b] = [...pts.values()];
-      const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-      const mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
-      const k = clampK(pinch.k * (d / pinch.d));
-      view.x = mid[0] - ((pinch.mid[0] - pinch.x) * k) / pinch.k;
-      view.y = mid[1] - ((pinch.mid[1] - pinch.y) * k) / pinch.k;
-      view.k = k;
-      moved += 20;
-      apply();
-    }
-  });
-  const end = (e) => {
-    if (!pts.has(e.pointerId)) return;
-    const p = pts.get(e.pointerId);
-    pts.delete(e.pointerId);
-    if (pts.size < 2) pinch = null;
-    if (pts.size === 0 && moved < 8 && e.type === 'pointerup') tap(p);
-  };
-  svg.addEventListener('pointerup', end);
-  svg.addEventListener('pointercancel', end);
-  svg.addEventListener('wheel', (e) => { e.preventDefault(); const [x, y] = local(e); zoomAt(x, y, Math.exp(-e.deltaY * 0.0015)); }, { passive: false });
-  svg.setAttribute('tabindex', '0');
-  svg.addEventListener('keydown', (e) => {
-    const step = 60;
-    const moves = { ArrowLeft: [step, 0], ArrowRight: [-step, 0], ArrowUp: [0, step], ArrowDown: [0, -step] };
-    if (moves[e.key]) { view.x += moves[e.key][0]; view.y += moves[e.key][1]; apply(); e.preventDefault(); }
-    else if (e.key === '+' || e.key === '=') { zoomAt(W / 2, H / 2, 1.4); e.preventDefault(); }
-    else if (e.key === '-') { zoomAt(W / 2, H / 2, 1 / 1.4); e.preventDefault(); }
-  });
-  svg.addEventListener('dblclick', (e) => { const [x, y] = local(e); zoomAt(x, y, 2); });
-
-  function tap([px, py]) {
-    const mx = (px - view.x) / view.k, my = (py - view.y) / view.k;
-    let best = -1, bd = Infinity;
-    for (const n of G.nodes) {
-      const d = (n.x - mx) ** 2 + (n.y - my) ** 2;
-      if (d < bd) { bd = d; best = n.id; }
-    }
-    const radius = 22 / view.k;
-    if (best < 0 || bd > radius * radius) { selected = -1; sizes(); return; }
-    selected = best;
-    sizes();
-    nodeSheet(G.nodes[best]);
-  }
-
-  main.querySelector('.map-tools').addEventListener('click', (e) => {
-    const z = e.target.closest('[data-z]')?.dataset.z;
-    if (!z) return;
-    if (z === 'fit') { realmSel = -1; markChip(''); flyTo(fitView()); return; }
-    zoomAt(W / 2, H / 2, z === 'in' ? 1.6 : 1 / 1.6);
-  });
-  const markChip = (id) => main.querySelectorAll('.realm-chips .chip').forEach((c) => c.classList.toggle('on', c.dataset.realm === id));
-  main.querySelector('.realm-chips').addEventListener('click', (e) => {
-    const c = e.target.closest('[data-realm]');
-    if (!c) return;
-    const r = G.realms.find((x) => x.id === c.dataset.realm);
-    realmSel = r ? r.index : -1;
-    markChip(c.dataset.realm);
-    flyTo(r ? fitView(boxOf(r.nodes), 0.9) : fitView());
-  });
-  const onResize = () => { const old = W; measure(); if (Math.abs(old - W) > 2) { view = fitView(); } apply(); };
-  addEventListener('resize', onResize);
-
-  apply();
-  if (focusNode) setTimeout(() => nodeSheet(focusNode), 250);
-  return () => { clearTimeout(labelTimer); removeEventListener('resize', onResize); cancelAnimationFrame(anim); cancelAnimationFrame(raf); closeSheet(true); };
+function measure() {
+  const w = root.clientWidth, h = root.clientHeight;
+  if (!w || !h) return;
+  const keep = geo.z && el.stream.scrollTop / geo.z;
+  size = { w, h };
+  const rail = w > 420 ? 116 : 94, z = Math.min(1.5, (w - rail - 6) / D.w);
+  geo = { ...geo, x: rail, y: 12, z };
+  el.flow.style.height = `${D.h * z + 170}px`;
+  fit(el.cv, w, h - HEAD);
+  el.names.innerHTML = D.cats.map((c, i) => { const y = geo.y + c.top * z, end = i < D.cats.length - 1 ? geo.y + D.cats[i + 1].top * z : D.h * z; return `<div style="top:${y}px;height:${Math.max(56, end - y - 8)}px;width:${rail - 6}px"><h2 style="color:${INK[c.k]}">${esc(c.name)}</h2></div>`; }).join('');
+  if (keep) el.stream.scrollTop = keep * z;
+  if (view === 'whole') whole();
 }
 
-function nodeSheet(n) {
-  const s = store.get();
-  const r = G.realms[n.realm];
-  const state = s.read[n.title] ? 'Read' : s.seen[n.title] ? 'Lit' : 'Not visited yet';
-  const el = sheet(`<div class="sheet-body">
-    <div class="row between"><span class="realm-tag">${dot(r.color)}${esc(r.name)}</span><span class="muted small">${state}</span></div>
-    <h2 class="sheet-title mt-s">${esc(n.title)}</h2>
-    ${n.desc ? `<p class="muted">${esc(n.desc)}</p>` : ''}
-    <p class="mt-s clamp-4">${esc(n.lead)}</p>
-    <p class="muted small mt-s">${n.out.length} links out · linked from ${n.in.length}</p>
-    <div class="row gap mt">
-      <a class="btn ghost grow" href="#/c/${slug(n.title)}">Open</a>
-      <a class="btn ghost grow" href="#/read/${slug(n.title)}">${ICON.book}Read</a>
-      <button class="btn primary grow" data-trail>${ICON.trail}Trail here</button>
-    </div></div>`, { label: n.title });
-  el.addEventListener('click', (e) => {
-    if (e.target.closest('[data-trail]')) {
-      const t = T.newFree({ par: 4, to: n.id });
-      closeSheet(true);
-      if (t) navigate(`#/play/${encodeURIComponent(t.id)}`);
-    } else if (e.target.closest('a')) closeSheet(true);
-  });
+export function show(name, rest) {
+  if (name !== view) {
+    view = name;
+    root.dataset.view = name;
+    el.stream.hidden = name !== 'stream'; el.whole.hidden = name !== 'whole'; el.list.hidden = name !== 'list';
+    if (name === 'whole') whole();
+    if (name === 'list') list(true);
+    if (name === 'stream') { if (target === null) centre(picked, false); else { el.stream.scrollTop = target * geo.z - size.h * 0.25; target = null; } }
+  }
+  for (const [id, n] of [['#to-whole', 'whole'], ['#to-list', 'list']]) { const a = $(id, root); a.classList.toggle('on', name === n); a.href = name === n ? '#/' : `#/${n}`; }
+  dock(); clock.wake();
+}
+export const awake = (on) => clock.run(on);
+
+export function pick(p, { follow = false } = {}) {
+  picked = p; store.setLast(p.id);
+  dock();
+  if (follow) centre(p, true);
+  clock.wake();
+}
+function centre(p, smooth) {
+  if (view !== 'stream' || !p) return;
+  const y = geo.y + p.y * geo.z, room = size.h - HEAD - 120, top = el.stream.scrollTop;
+  if (smooth && y > top + 60 && y < top + room - 20) return;
+  el.stream.scrollTo({ top: Math.max(0, y - room * 0.5), behavior: smooth && !still() ? 'smooth' : 'auto' });
+}
+function dock() {
+  if (!picked) return;
+  el.dock.hidden = view !== 'stream';
+  el.dock.href = `#/p/${picked.id}`;
+  $('b', el.dock).textContent = picked.t;
+  $('span span', el.dock).textContent = picked.h;
+  $('em', el.dock).textContent = store.has(picked.id) ? 'Collected' : picked.written ? '' : 'Not written yet';
+  glass.piece($('canvas', el.dock), picked);
+}
+
+function paint(t) {
+  if (view === 'stream') glass.paint(el.cv, { x: -geo.x / geo.z, y: (el.stream.scrollTop - geo.y) / geo.z, z: geo.z }, size.w, size.h - HEAD, t, { pick: picked });
+  else if (view === 'whole') glass.paint(el.wcv, { x: -geo.wx / geo.wz, y: -geo.wy / geo.wz, z: geo.wz }, size.w, size.h - HEAD, t);
+  if (view === 'stream' && glass.burst.has(picked.i)) glass.piece($('canvas', el.dock), picked);
+}
+
+// ---------- The whole map ----------
+function whole() {
+  const h = size.h - HEAD, z = Math.min((h - 28) / D.h, (size.w * 0.42) / D.w);
+  Object.assign(geo, { wx: 20, wy: 8, wz: z });
+  fit(el.wcv, size.w, h);
+  // Names sit level with their section, pushed apart where sections are short.
+  const gap = Math.min(52, (h - 30) / D.cats.length), y = D.cats.map((c) => geo.wy + c.top * z);
+  for (let i = 1; i < y.length; i++) y[i] = Math.max(y[i], y[i - 1] + gap);
+  y[y.length - 1] = Math.min(y[y.length - 1], h - gap);
+  for (let i = y.length - 2; i >= 0; i--) y[i] = Math.min(y[i], y[i + 1] - gap);
+  el.wnames.innerHTML = D.cats.map((c, i) => {
+    const mine = c.pearls.filter((p) => store.has(p.id)).sort((a, b) => store.got()[b.id] - store.got()[a.id]);
+    return `<button data-k="${c.k}" style="top:${y[i]}px;left:${geo.wx + D.w * z + 20}px;height:${gap}px"><b style="color:${INK[c.k]}">${esc(c.name)}</b>${mine.length && gap > 40 ? `<span>${esc(mine[0].t)}</span>` : ''}</button>`;
+  }).join('');
+  el.wnames.onclick = (e) => { const b = e.target.closest('[data-k]'); if (b) { target = cat(b.dataset.k).top + size.h * 0.22 / geo.z; go('#/'); } };
+}
+
+// ---------- The list ----------
+const L = { q: '', show: 'all', open: new Set() };
+const FILTERS = [['all', 'All'], ['read', 'To read'], ['got', 'Collected']];
+function list(fresh) {
+  if (fresh || !el.list.firstChild) {
+    el.list.innerHTML = `<div class="find"><label class="field">${ICON.search}<input type="search" placeholder="Search ${D.pearls.length} pearls" aria-label="Search pearls" value="${esc(L.q)}"></label><div class="chips" role="group" aria-label="Show">${FILTERS.map(([k, n]) => `<button class="chip" data-f="${k}">${n}</button>`).join('')}</div></div><div class="rows"></div><p class="foot"><a href="#/about">About Mindmap</a></p>`;
+    $('input', el.list).addEventListener('input', (e) => { L.q = e.target.value; rows(); });
+    el.list.onclick = (e) => {
+      const f = e.target.closest('[data-f]'), c = e.target.closest('[data-c]');
+      if (f) { L.show = f.dataset.f; rows(); }
+      if (c) { const k = c.dataset.c; if (L.open.has(k)) L.open.delete(k); else L.open.add(k); rows(); $(`[data-c="${k}"]`, el.list)?.focus({ preventScroll: true }); }
+    };
+  }
+  rows();
+}
+const plain = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').toLowerCase();
+function rows() {
+  el.list.querySelectorAll('[data-f]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.f === L.show)));
+  const q = plain(L.q.trim()), keep = (p) => (L.show === 'all' || (L.show === 'got' ? store.has(p.id) : p.written && !store.has(p.id))) && (!q || plain(`${p.t} ${p.h} ${D.groups[p.g]}`).includes(q));
+  const row = (p) => `<li><a class="row${p.written ? '' : ' later'}" href="#/p/${p.id}"><canvas data-p="${p.i}" width="88" height="88" aria-hidden="true"></canvas><span><b>${esc(p.t)}</b><span>${esc(p.h)}</span></span></a></li>`;
+  const box = $('.rows', el.list), flat = q || L.show !== 'all';
+  if (flat) {
+    const hits = D.pearls.filter(keep);
+    box.innerHTML = hits.length ? `<ul class="flat">${hits.slice(0, 80).map(row).join('')}</ul>${hits.length > 80 ? '<p class="foot">Keep typing to narrow it down.</p>' : ''}` : `<p class="none">${q ? 'Nothing matches that.' : L.show === 'got' ? 'Pearls you collect will show up here.' : 'You’ve collected everything that’s ready.'}</p>`;
+  } else {
+    box.innerHTML = D.cats.map((c) => {
+      const open = L.open.has(c.k); let g = -1;
+      return `<section class="sec"><h2><button data-c="${c.k}" aria-expanded="${open}"><canvas data-s="${c.k}" width="176" height="108" aria-hidden="true"></canvas><span>${esc(c.name)}</span>${ICON.next}</button></h2>${open ? c.pearls.map((p) => { const h = p.g !== g ? `${g >= 0 ? '</ul>' : ''}<h3 style="color:${INK[c.k]}">${esc(D.groups[p.g])}</h3><ul>` : ''; g = p.g; return h + row(p); }).join('') + '</ul>' : ''}</section>`;
+    }).join('');
+    box.querySelectorAll('canvas[data-s]').forEach((cv) => { const c = cat(cv.dataset.s), g = cv.getContext('2d'), y = c.pearls.reduce((s, p) => s + p.y, 0) / c.pearls.length, w = 150, h = w * cv.height / cv.width, k = glass.k; g.drawImage(glass.c, 70 * k, (y - h / 2) * k, w * k, h * k, 0, 0, cv.width, cv.height); });
+  }
+  box.querySelectorAll('canvas[data-p]').forEach((cv) => glass.piece(cv, D.pearls[cv.dataset.p]));
 }

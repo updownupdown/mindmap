@@ -1,12 +1,14 @@
-// Reading Wikipedia articles. Each article is fetched at the exact revision the map was built
-// from, so the links you see in it are the links in the graph. The page is pruned to its prose
-// (no infoboxes, tables, navigation boxes, footnotes or pictures, which the graph also leaves
-// out), rebuilt from scratch with only safe tags, and kept on the device for offline reading.
-import { G, byName, slug } from './data.js';
+// Reading Wikipedia articles. The page is pruned to its prose (no infoboxes, tables, navigation boxes,
+// footnotes or pictures), rebuilt from scratch with only safe tags, and kept on the device so it can be
+// read again offline.
+import { INK, pearlFor } from './data.js';
 import { esc } from './ui.js';
 
 const API = 'https://en.wikipedia.org/w/api.php';
-const CACHE = 'mindmap-articles-v1';
+const CACHE = 'mindmap-articles-v2';
+const FRESH = 30 * 24 * 3600 * 1000; // a saved copy is used as it is for a month
+export const slug = (title) => encodeURIComponent(title.replace(/ /g, '_'));
+export const titleOf = (s) => { try { s = decodeURIComponent(s); } catch { /* already plain */ } return s.replace(/_/g, ' '); };
 const memo = new Map();
 
 const DROP = [
@@ -38,7 +40,7 @@ function titleFromHref(href) {
 }
 
 /** Rebuilds one article's HTML from Wikipedia into Mindmap's safe, pruned form. */
-export function prune(html, from) {
+export function prune(html) {
   const doc = new DOMParser().parseFromString(`<div id="r">${html}</div>`, 'text/html');
   const root = doc.getElementById('r').querySelector('.mw-parser-output') || doc.getElementById('r');
   // Maths: keep the formula's plain text.
@@ -57,8 +59,6 @@ export function prune(html, from) {
     if (cut) el.remove();
   }
 
-  const alias = from?.alias || {};
-  let links = 0;
   const out = document.createElement('div');
   const walk = (src, dst) => {
     for (const n of src.childNodes) {
@@ -67,17 +67,11 @@ export function prune(html, from) {
       const tag = n.tagName;
       if (tag === 'A') {
         const t = titleFromHref(n.getAttribute('href'));
-        const target = t && (byName(t) || (alias[t] != null ? G.nodes[alias[t]] : null));
-        if (target && target.id !== from?.id) {
-          const a = document.createElement('a');
-          a.className = 'cl';
-          a.dataset.id = target.id;
-          a.href = `#/c/${slug(target.title)}`;
-          a.style.setProperty('--c', G.realms[target.realm].color);
-          a.textContent = n.textContent;
-          dst.append(a);
-          links++;
-        } else dst.append(document.createTextNode(n.textContent));
+        if (!t) { dst.append(document.createTextNode(n.textContent)); continue; }
+        const p = pearlFor(t), a = document.createElement('a');
+        if (p) { a.className = 'to-pearl'; a.href = `#/p/${p.id}`; a.style.color = INK[p.a]; } else a.href = `#/read/${slug(t)}`;
+        a.textContent = n.textContent;
+        dst.append(a);
         continue;
       }
       if (tag === 'IMG') { const alt = n.getAttribute('alt'); if (alt && n.closest('.mwe-math-element')) dst.append(alt); continue; }
@@ -102,7 +96,6 @@ export function prune(html, from) {
   out.querySelectorAll('p, li, dd, dt, blockquote').forEach((el) => { if (!el.textContent.trim()) el.remove(); });
   out.querySelectorAll('ul, ol, dl').forEach((el) => { if (!el.children.length) el.remove(); });
 
-  const words = (out.textContent.match(/[A-Za-z]+/g) || []).length;
   // Split into a lead and sections at each h2.
   const lead = document.createElement('div');
   const sections = [];
@@ -112,117 +105,37 @@ export function prune(html, from) {
     if (el.nodeName === 'H2') { cur = { h: el.textContent, html: '', n: 0, box: document.createElement('div') }; sections.push(cur); continue; }
     (cur ? cur.box : lead).append(el);
   }
-  return {
-    lead: lead.innerHTML,
-    sections: sections.filter((s) => s.box.textContent.trim()).map((s) => ({ h: s.h, html: s.box.innerHTML, n: s.box.querySelectorAll('a.cl').length })),
-    links,
-    words,
-  };
+  return { lead: lead.innerHTML, sections: sections.filter((x) => x.box.textContent.trim()).map((x) => ({ h: x.h, html: x.box.innerHTML })) };
 }
 
-async function cacheOpen() { try { return await caches.open(CACHE); } catch { return null; } }
-const keyFor = (n) => `${location.origin}${location.pathname.replace(/[^/]*$/, '')}__article/${n.rev || slug(n.title)}`;
+const keyFor = (title) => `${location.origin}${location.pathname.replace(/[^/]*$/, '')}__article/${slug(title)}`;
 
-async function fromWikipedia(n) {
-  // A revision never changes, so Wikipedia's servers may cache the answer for a month.
-  const base = { action: 'parse', prop: 'text', format: 'json', formatversion: '2', origin: '*', disableeditsection: '1', disabletoc: '1', disablelimitreport: '1', maxage: '2592000', smaxage: '2592000' };
-  const tryUrl = async (params) => {
-    const res = await fetch(`${API}?${new URLSearchParams({ ...base, ...params })}`);
-    if (!res.ok) throw new Error(`Wikipedia ${res.status}`);
-    const json = await res.json();
-    if (json.error) throw Object.assign(new Error(json.error.info || json.error.code), { code: json.error.code });
-    return json.parse.text;
-  };
-  let html;
-  try {
-    html = n.rev ? await tryUrl({ oldid: n.rev }) : await tryUrl({ page: n.title, redirects: '1' });
-  } catch (err) {
-    if (!err.code) throw err; // offline or a network failure: no point asking again
-    html = await tryUrl({ page: n.title, redirects: '1' }); // revision gone: read the current one
-  }
-  return prune(html, n);
+async function fromWikipedia(title) {
+  const q = new URLSearchParams({ action: 'parse', prop: 'text', page: title, redirects: '1', format: 'json', formatversion: '2', origin: '*', disableeditsection: '1', disabletoc: '1', disablelimitreport: '1', maxage: '86400', smaxage: '86400' });
+  const res = await fetch(`${API}?${q}`);
+  if (!res.ok) throw new Error(`Wikipedia ${res.status}`);
+  const json = await res.json();
+  if (json.error) throw new Error(json.error.info || json.error.code);
+  return { ...prune(json.parse.text), title: json.parse.title, at: Date.now() };
 }
 
-/** Fetches an article in the background when the device is idle and the connection allows. */
-export function prefetch(n) {
-  if (!n || memo.has(n.id) || !navigator.onLine) return;
-  const c = navigator.connection;
-  if (c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || ''))) return;
-  const go = () => { article(n).catch(() => {}); };
-  if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 4000 }); else setTimeout(go, 1200);
-}
-
-/** The pruned article, from the device if saved, else from Wikipedia (then saved). */
-export function article(n) {
-  if (memo.has(n.id)) return memo.get(n.id);
+/** The pruned article: from this device if it was saved in the last month, else from Wikipedia, else any saved copy. */
+export function article(title) {
+  if (memo.has(title)) return memo.get(title);
   const job = (async () => {
-    const cache = await cacheOpen();
-    const key = keyFor(n);
-    const hit = cache && (await cache.match(key));
-    if (hit) return hit.json();
-    const a = await fromWikipedia(n);
-    a.title = n.title;
-    a.rev = n.rev;
-    a.at = Date.now();
-    if (cache) await cache.put(key, new Response(JSON.stringify(a), { headers: { 'Content-Type': 'application/json' } })).catch(() => {});
-    return a;
+    const cache = await caches.open(CACHE).catch(() => null), key = keyFor(title);
+    const saved = await cache?.match(key).then((r) => r?.json()).catch(() => null);
+    if (saved && Date.now() - saved.at < FRESH) return saved;
+    try {
+      const a = await fromWikipedia(title);
+      await cache?.put(key, new Response(JSON.stringify(a), { headers: { 'Content-Type': 'application/json' } })).catch(() => {});
+      return a;
+    } catch (err) { if (saved) return saved; throw err; }
   })();
-  memo.set(n.id, job);
-  job.catch(() => memo.delete(n.id));
+  memo.set(title, job);
+  job.catch(() => memo.delete(title));
   return job;
 }
 
-export async function isSaved(n) {
-  const cache = await cacheOpen();
-  return !!(cache && (await cache.match(keyFor(n))));
-}
-
-/** How many of the map's articles are saved on this device. */
-export async function savedCount() {
-  const cache = await cacheOpen();
-  if (!cache) return 0;
-  const keys = new Set((await cache.keys()).map((r) => r.url));
-  return G.nodes.filter((n) => keys.has(keyFor(n))).length;
-}
-
-/** Saves every article for offline reading. onProgress(done, total). */
-export async function saveAll(onProgress, signal) {
-  try { await navigator.storage?.persist?.(); } catch { /* fine */ }
-  const cache = await cacheOpen();
-  if (!cache) throw new Error('This browser cannot store articles.');
-  const keys = new Set((await cache.keys()).map((r) => r.url));
-  const todo = G.nodes.filter((n) => !keys.has(keyFor(n)));
-  let done = G.nodes.length - todo.length, failed = 0, i = 0;
-  onProgress(done, G.nodes.length);
-  const worker = async () => {
-    while (i < todo.length && !signal?.aborted) {
-      const n = todo[i++];
-      try { await article(n); } catch { failed++; }
-      done++;
-      onProgress(done, G.nodes.length);
-    }
-  };
-  await Promise.all([worker(), worker(), worker()]);
-  return { failed, aborted: !!signal?.aborted };
-}
-
-/** Bytes the app is using on this device, if the browser says. */
-export async function usage() {
-  try { const e = await navigator.storage.estimate(); return e.usage || 0; } catch { return 0; }
-}
-
-export async function clearSaved() {
-  memo.clear();
-  try { await caches.delete(CACHE); } catch { /* fine */ }
-}
-
-/** Removes saved copies of revisions the map no longer uses (after the map is rebuilt). */
-export async function pruneOld() {
-  const cache = await cacheOpen();
-  if (!cache) return;
-  const keep = new Set(G.nodes.map(keyFor));
-  for (const req of await cache.keys()) if (!keep.has(req.url)) await cache.delete(req);
-}
-
-export const wikiUrl = (title) => `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
+export const wikiUrl = (title) => `https://en.wikipedia.org/wiki/${slug(title)}`;
 export const credit = (title) => `Text from <a href="${esc(wikiUrl(title))}" target="_blank" rel="noopener">Wikipedia</a>, available under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.`;
