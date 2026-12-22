@@ -835,17 +835,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg",
   "about": "Marcel Duchamp , 1917, Fountain , photograph by Alfred Stieglitz at the 291 (Art Gallery) following the 1917 Society of Independent Artists exhibit, with entry tag visible. The backdrop is The Warriors by Marsden Hartley ."
  },
- "theremin.jpg": {
-  "file": "Lev Termen playing - cropped.jpg",
-  "width": 1000,
-  "w": 238,
-  "h": 304,
-  "by": "Bettmann, Corbis",
-  "licence": "Public domain",
-  "licenceUrl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Lev_Termen_playing_-_cropped.jpg",
-  "about": "Lew Termen demonstrating Termenvox - cropped version"
- },
  "face-on-mars.jpg": {
   "file": "Martian face viking cropped.jpg",
   "width": 1000,
@@ -900,17 +889,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Racetrack_Playa_in_Death_Valley_National_Park.jpg",
   "about": "Landscape image; Location: Racetrack Playa in Death Valley National Park; orientation of this view is south-to-north from near the southern edge of the playa. The Grandstand is visible on the horizon a little to the right of the center of the image, about 2 miles distant from the camera. Note the tr"
- },
- "conveyor.jpg": {
-  "file": "Thermohaline Circulation 2.png",
-  "width": 1200,
-  "w": 1100,
-  "h": 690,
-  "by": "Robert Simmon, NASA. Minor modifications by Robert A. Rohde also released to the public domain",
-  "licence": "Public domain",
-  "licenceUrl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Thermohaline_Circulation_2.png",
-  "about": "This map shows the pattern of thermohaline circulation also known as \"meridional overturning circulation\". This collection of currents is responsible for the large-scale exchange of water masses in the ocean, including providing oxygen to the deep ocean . The entire circulation pattern takes ~2000 y"
  },
  "ball-lightning.jpg": {
   "file": "Ball lightning.png",
@@ -1088,17 +1066,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Camara-obscura-image.JPG",
   "about": "Image seen in the camara obscura of Foredown Tower, Portslade, Sussex, England"
  },
- "camera-obscura-b.jpg": {
-  "file": "Marburg Camera obscura picture 1.JPG",
-  "width": 1000,
-  "w": 1000,
-  "h": 688,
-  "by": "Heinrich Stürzl",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Marburg_Camera_obscura_picture_1.JPG",
-  "about": "Picture of the Wilhelmsbau inside the walk-in Camera obscura of the university at the castle in Marburg."
- },
  "long-now.jpg": {
   "file": "Clock of the Long Now.JPG",
   "width": 1000,
@@ -1219,17 +1186,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
   "page": "https://commons.wikimedia.org/wiki/File:Waggle_dance_photo.png",
   "about": "Figure-Eight-Shaped Waggle Dance of the Honeybee ( Apis mellifera ). A waggle run oriented 45° to the right of ‘up’ on the vertical comb (A) indicates a food source 45° to the right of the direction of the sun outside the hive (B). The abdomen of the dancer appears blurred because of the rapid motio"
- },
- "coffee-stain.jpg": {
-  "file": "Coffee Stain P1000065.JPG",
-  "width": 1000,
-  "w": 1000,
-  "h": 750,
-  "by": "Nevit Dilmen",
-  "licence": "CC BY-SA 3.0",
-  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "page": "https://commons.wikimedia.org/wiki/File:Coffee_Stain_P1000065.JPG",
-  "about": "Coffee Stain"
  },
  "garum-vats.jpg": {
   "file": "Factoría de salazones 001.jpg",
