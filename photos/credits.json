@@ -120,17 +120,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:HeLa-III.jpg",
   "about": "Multiphoton fluorescence image of HeLa cells with cytoskeletal microtubules (magenta) and DNA (cyan). Nikon RTS2000MP custom laser scanning microscope."
  },
- "hela-2.jpg": {
-  "file": "HeLa cells stained with Hoechst 33258.jpg",
-  "width": 1000,
-  "w": 459,
-  "h": 350,
-  "by": "TenOfAllTrades at English Wikipedia",
-  "licence": "Public domain",
-  "licenceUrl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:HeLa_cells_stained_with_Hoechst_33258.jpg",
-  "about": "HeLa cells stained with Hoechst 33258 stain."
- },
  "lacks-marker.jpg": {
   "file": "Henrietta Lacks historical marker; Clover, VA; 2013-07-14.JPG",
   "width": 1000,
@@ -208,10 +197,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Kenneth_Snelson_Needle_Tower.JPG",
   "about": "Needle Tower II van Kenneth Snelson in de beeldentuin van het Kröller-Müller Museum in het Nationaal Park De Hoge Veluwe . Gemaakt in 1969 van aluminum en roestvrij staal. 90 x 18 x 18 feet, 30 x 6 x 6m. The Netherlands."
  },
- "kurilpa.jpg": {
-  "file": "Kurilpa Bridge 2.jpg",
-  "missing": true
- },
  "biosphere.jpg": {
   "file": "Mtl. Biosphere in Sept. 2004.jpg",
   "width": 1000,
@@ -233,17 +218,6 @@
   "licenceUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Dome_of_Pantheon_Rome.JPG",
   "about": ""
- },
- "pantheon-b.jpg": {
-  "file": "Pantheon Rom 1 cropped.jpg",
-  "width": 1000,
-  "w": 1000,
-  "h": 738,
-  "by": "Rabax63",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Pantheon_Rom_1_cropped.jpg",
-  "about": "Pantheon in Rome (Italy) - Front view with the Piazza della Rotonda and the Fontana della Rotonda in front of it."
  },
  "antikythera.jpg": {
   "file": "NAMA Machine d'Anticythère 1.jpg",
@@ -300,17 +274,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_3.jpg",
   "about": "From book that tried to explain the illusions behind the Kempelen chess playing automaton (known as The Turk ) after making reconstructions of the device."
  },
- "turk-b.jpg": {
-  "file": "Tuerkischer schachspieler windisch4.jpg",
-  "width": 1000,
-  "w": 600,
-  "h": 523,
-  "by": "Wolfgang von Kempelen",
-  "licence": "Public domain",
-  "licenceUrl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Tuerkischer_schachspieler_windisch4.jpg",
-  "about": "The Turkish Chess Player"
- },
  "pitch-drop.jpg": {
   "file": "Pitch drop experiment with John Mainstone.jpg",
   "width": 1000,
@@ -333,17 +296,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Babbage_Difference_Engine.jpg",
   "about": "A photo of the Difference Engine constructed by the Science Museum based on the plans for Charles Babbage's Difference Engine No. 2"
  },
- "difference-engine-b.jpg": {
-  "file": "LondonScienceMuseumsReplicaDifferenceEngine.jpg",
-  "width": 1000,
-  "w": 1000,
-  "h": 750,
-  "by": "Carsten Ullrich",
-  "licence": "CC BY-SA 2.5",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-  "page": "https://commons.wikimedia.org/wiki/File:LondonScienceMuseumsReplicaDifferenceEngine.jpg",
-  "about": "A closeup of the London Science Museum's replica difference engine, built from Babbage's design"
- },
  "camden-bench.jpg": {
   "file": "Camden bench.jpg",
   "width": 1000,
@@ -355,10 +307,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Camden_bench.jpg",
   "about": "A Camden bench outside Freemasons' Hall on Great Queen Street, London"
  },
- "camden-bench-b.jpg": {
-  "file": "Camden Bench.jpg",
-  "missing": true
- },
  "rubber-duck.jpg": {
   "file": "Rubber duck assisting with debugging.jpg",
   "width": 1000,
@@ -369,21 +317,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Rubber_duck_assisting_with_debugging.jpg",
   "about": "A rubber duck assisting with debugging some Java code in NetBeans."
- },
- "kintsugi.jpg": {
-  "file": "Kintsugi.jpg",
-  "width": 1000,
-  "w": 1000,
-  "h": 641,
-  "by": "Guggger",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Kintsugi.jpg",
-  "about": "A cooking pot from 19th century Georgia, repaired with the Kintsugi technique."
- },
- "kintsugi-b.jpg": {
-  "file": "Tea bowl fixed in the Kintsugi method.jpg",
-  "missing": true
  },
  "ambassadors.jpg": {
   "file": "Hans Holbein the Younger - The Ambassadors - Google Art Project.jpg",
@@ -451,21 +384,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Desire_path.jpg",
   "about": "At the Ohio State University, Columbus, Ohio."
  },
- "desire-path-b.jpg": {
-  "file": "Desire path - 52849400711.jpg",
-  "width": 1000,
-  "w": 1000,
-  "h": 562,
-  "by": "dankeck",
-  "licence": "CC0",
-  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "page": "https://commons.wikimedia.org/wiki/File:Desire_path_-_52849400711.jpg",
-  "about": "At the Ohio State University, Columbus, Ohio."
- },
- "desire-path-c.jpg": {
-  "file": "Beal Park Desire Path.jpg",
-  "missing": true
- },
  "chesterton.jpg": {
   "file": "Gilbert Chesterton.jpg",
   "width": 1000,
@@ -487,10 +405,6 @@
   "licenceUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Kikunae_Ikeda.jpg",
   "about": "Picture of Kikunae Ikeda"
- },
- "miracle-berry.jpg": {
-  "file": "Miracle Berry.jpg",
-  "missing": true
  },
  "luwak.jpg": {
   "file": "Luwak (civet cat) in cage.jpg",
@@ -557,10 +471,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Hawaiian_pizza_1.jpg",
   "about": "Close-up view of a Hawaiian pan pizza"
- },
- "puffer-skin.jpg": {
-  "file": "Giant Puffer fish skin pattern detail.jpg",
-  "missing": true
  },
  "crown-shyness.jpg": {
   "file": "Dryobalanops Aromatica canopy.jpg",
@@ -705,17 +615,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(32).jpg",
   "about": "A page from the mysterious Voynich manuscript , which is undeciphered to this day."
  },
- "voynich-b.jpg": {
-  "file": "Voynich Manuscript (66).jpg",
-  "width": 1000,
-  "w": 1000,
-  "h": 1298,
-  "by": "Unknown author Unknown author",
-  "licence": "Public domain",
-  "licenceUrl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(66).jpg",
-  "about": "A page from the mysterious Voynich manuscript , which is undeciphered to this day."
- },
  "enigma.jpg": {
   "file": "Enigma (crittografia) - Museo scienza e tecnologia Milano.jpg",
   "width": 1000,
@@ -793,10 +692,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:M%C3%B6bius_strip.jpg",
   "about": "A photograph of a green paper Möbius strip . David Benbennick took this photograph on March 14, 2005. For scale, the strip of paper is 11 inches long, the long edge of a U.S. standard piece of \"letter size\" paper. The background is a piece of white paper. The strip is held together by a piece of cle"
  },
- "gomboc.jpg": {
-  "file": "Gomboc.jpg",
-  "missing": true
- },
  "galton.jpg": {
   "file": "Galton's correlation diagram 1875.jpg",
   "width": 1000,
@@ -818,14 +713,6 @@
   "licenceUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Vortex-street-1.jpg",
   "about": "This Landsat 7 image of clouds off the Chilean coast near the Juan Fernández Islands (also known as the Robinson Crusoe Islands) on September 15, 1999, shows a unique pattern called a \" von Kármán vortex street .\" This pattern has long been studied in the laboratory, where the vortices are created b"
- },
- "rupert-drops.jpg": {
-  "file": "Prince Rupert's drops.jpg",
-  "missing": true
- },
- "camera-obscura.jpg": {
-  "file": "Camera obscura box18thCentury.jpg",
-  "missing": true
  },
  "golden-record.jpg": {
   "file": "The Sounds of Earth Record Cover - GPN-2000-001978.jpg",
@@ -959,17 +846,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lev_Termen_playing_-_cropped.jpg",
   "about": "Lew Termen demonstrating Termenvox - cropped version"
  },
- "theremin-b.jpg": {
-  "file": "Leon Theremin.jpg",
-  "width": 1000,
-  "w": 841,
-  "h": 1152,
-  "by": "",
-  "licence": "Public domain",
-  "licenceUrl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Leon_Theremin.jpg",
-  "about": "DETAIL of Leon Theremin performing a trio for theremin, voice and piano, c. 1924."
- },
  "face-on-mars.jpg": {
   "file": "Martian face viking cropped.jpg",
   "width": 1000,
@@ -1013,10 +889,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Catatumbo_Lightning_(141677107).jpeg",
   "about": "500px provided description: The Catatumbo Lightning is an atmospheric phenomenon in Venezuela. It occurs only over the mouth of the Catatumbo River where it empties into Lake Maracaibo. The frequent, powerful flashes of lightning over this relatively small area are considered to be the world's large"
- },
- "sailing-stone.jpg": {
-  "file": "Runningrock2.JPG",
-  "missing": true
  },
  "sailing-stone-b.jpg": {
   "file": "Racetrack Playa in Death Valley National Park.jpg",
@@ -1072,10 +944,6 @@
   "licenceUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Tree.ring.arp.jpg",
   "about": "The growth rings of an unknown tree species, at Bristol Zoo, Bristol, England. This trunk is three feet (1 metre) across. Notice that a ring is not of uniform width i.e. it cannot be assumed that a wide ring represents a good growing season since the opposite conclusion could be made elsewhere on th"
- },
- "long-now.jpg": {
-  "file": "Clock of the Long Now.jpg",
-  "missing": true
  },
  "gobekli-tepe.jpg": {
   "file": "Göbekli Tepe, Urfa.jpg",
@@ -1143,17 +1011,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Black-band_ironstone_(aka).jpg",
   "about": "This image shows a 2.1 billion year old rock containing black-banded ironstone. The rock weighs about 8.5 tons, and is approximately two meters high, three meters wide, and one meter thick. It was found in North America and belongs to the National Museum of Mineralogy and Geology, Dresden, Germany. "
  },
- "morpho-b.jpg": {
-  "file": "Blue morpho butterfly.jpg",
-  "width": 1000,
-  "w": 807,
-  "h": 730,
-  "by": "Gregory Phillips",
-  "licence": "CC BY-SA 3.0",
-  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "page": "https://commons.wikimedia.org/wiki/File:Blue_morpho_butterfly.jpg",
-  "about": "Photograph of a Blue Morpho butterfly ( Morpho menelaus ). Prepared specimen wingspan is approx. 10 cm (4 inches). Abdomen has been removed to prevent staining."
- },
  "starter.jpg": {
   "file": "Sourdough starter.jpg",
   "width": 1000,
@@ -1164,5 +1021,236 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Sourdough_starter.jpg",
   "about": "Sourdough starter"
+ },
+ "kintsugi.jpg": {
+  "file": "Kintugi.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 773,
+  "by": "Haragayato",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kintugi.jpg",
+  "about": "肥田菁圃氏作のぐい呑を、投稿者自身により金継ぎした習作。 （金粉のつけ方が上手くない部分あり）"
+ },
+ "pozzo-dome.jpg": {
+  "file": "Sant-Ignazio Roma falsa-cupola Andrea-Pozzo 1685.JPG",
+  "width": 1000,
+  "w": 1000,
+  "h": 666,
+  "by": "Piero",
+  "licence": "FAL",
+  "licenceUrl": "http://artlibre.org/licence/lal/en",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant-Ignazio_Roma_falsa-cupola_Andrea-Pozzo_1685.JPG",
+  "about": "Painted dome by Andrea Pozzo , in the church of Sant'Ignazio , Rome . View from the east marble disk set into the nave floor."
+ },
+ "urinal-fly.jpg": {
+  "file": "Urinal Fly.JPG",
+  "width": 800,
+  "w": 800,
+  "h": 600,
+  "by": "Gustav Broennimann",
+  "licence": "CC BY 3.0 ch",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/ch/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Urinal_Fly.JPG",
+  "about": "Urinal with Fly (not a real one) to aim at."
+ },
+ "gomboc.jpg": {
+  "file": "Gömböc.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 750,
+  "by": "Gábor Hanák/Hanák Gábor ( Cassandro )",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6mb%C3%B6c.jpg",
+  "about": "The so-called Gömböc (Nr. 1825), designed by Gábor Domokos and Péter Várkonyi, is the first known homogenous object with one stable and one unstable equilibrium point. Picture made at the Presidential Office at the HAS."
+ },
+ "rupert-drops.jpg": {
+  "file": "Prince Ruperts drops.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 750,
+  "by": "Mg3kc at English Wikipedia",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Prince_Ruperts_drops.jpg",
+  "about": "Michael Grogan, 1/27/06. University of Virginia."
+ },
+ "camera-obscura.jpg": {
+  "file": "Camara-obscura-image.JPG",
+  "width": 1000,
+  "w": 830,
+  "h": 690,
+  "by": "Code6840",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Camara-obscura-image.JPG",
+  "about": "Image seen in the camara obscura of Foredown Tower, Portslade, Sussex, England"
+ },
+ "camera-obscura-b.jpg": {
+  "file": "Marburg Camera obscura picture 1.JPG",
+  "width": 1000,
+  "w": 1000,
+  "h": 688,
+  "by": "Heinrich Stürzl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Marburg_Camera_obscura_picture_1.JPG",
+  "about": "Picture of the Wilhelmsbau inside the walk-in Camera obscura of the university at the castle in Marburg."
+ },
+ "long-now.jpg": {
+  "file": "Clock of the Long Now.JPG",
+  "width": 1000,
+  "w": 1000,
+  "h": 1334,
+  "by": "Pkirlin at en.wikipedia",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Clock_of_the_Long_Now.JPG",
+  "about": "Clock of the Long Now Prototype, Science Museum, London."
+ },
+ "bristol-clock.jpg": {
+  "file": "Corn Exchange clock in Bristol.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 750,
+  "by": "Chris Mitchell",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Corn_Exchange_clock_in_Bristol.jpg",
+  "about": "This is the clock on the Corn Exchange, in Corn Street, Bristol, UK. It has an extra minute hand, displaced from the main one by 10 minutes. This was added when the Great Western Railway came to Bristol in the 19th century. Trains ran on London time, while clocks elsewhere in the UK followed local t"
+ },
+ "white-sands.jpg": {
+  "file": "Human fossil tracks at White Sands New Mexico.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 750,
+  "by": "US Geological Service",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Human_fossil_tracks_at_White_Sands_New_Mexico.jpg",
+  "about": "Human fossil tracks at White Sands New Mexico"
+ },
+ "swimmers.jpg": {
+  "file": "WadiSuraSwimmers.jpg",
+  "width": 1000,
+  "w": 800,
+  "h": 533,
+  "by": "Roland Unger",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:WadiSuraSwimmers.jpg",
+  "about": "Painting of swimmers in the Cave of the Swimmers, Wadi Sura, Western Desert, Egypt"
+ },
+ "kpg-boundary.jpg": {
+  "file": "K-T-boundary.JPG",
+  "width": 1000,
+  "w": 1000,
+  "h": 841,
+  "by": "Zimbres - Attribute it to Eurico Zimbres",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:K-T-boundary.JPG",
+  "about": "The intermediate claystone layer contains 1000 times more iridium than the upper and lower layers. It is the boundary between Cretaceous and Tertiary Periods. Picture taken by the author at San Diego Natural History Museum. The rock is from Wyoming, USA."
+ },
+ "miracle-fruit.jpg": {
+  "file": "Synsepalum dulcificum fruits by Scott Zona.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 750,
+  "by": "scott.zona from Miami, Florida, USA",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Synsepalum_dulcificum_fruits_by_Scott_Zona.jpg",
+  "about": "cultivated, Biological Sciences Greenhouse, Florida International University, Miami, Florida, USA. This is Miracle Fruit. After eating this fruit, sour things taste sweet. The effect wears off (the tongue) in about an hour."
+ },
+ "porcelain-crab.jpg": {
+  "file": "Porcelain crab 600.jpg",
+  "width": 1000,
+  "w": 400,
+  "h": 300,
+  "by": "",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Porcelain_crab_600.jpg",
+  "about": ""
+ },
+ "halberstadt.jpg": {
+  "file": "John Cage Orgel Kloster St. Burchardi Halberstadt.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 655,
+  "by": "Clemensfranz",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Cage_Orgel_Kloster_St._Burchardi_Halberstadt.jpg",
+  "about": "Halberstadt in Sachsen Anhalt. Die Orgel in der : für das Projekt ORGAN²/ASLSP von John Cage."
+ },
+ "chladni-photo.jpg": {
+  "file": "Chladni plate 10.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 523,
+  "by": "Exhibit made by Estes Objethos Atelier, photo by Rodrigo Tetsuo Argenton",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chladni_plate_10.jpg",
+  "about": "Mathematical exhibit to illustrate Chladni figures, available on the collection of Matemateca IME-USP"
+ },
+ "silbo.jpg": {
+  "file": "Demostración de silbo gomero, La Gomera, España, 2012-12-14, DD 01.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 1639,
+  "by": "Diego Delso",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Demostraci%C3%B3n_de_silbo_gomero,_La_Gomera,_Espa%C3%B1a,_2012-12-14,_DD_01.jpg",
+  "about": "Demostration of gomero whistle, La Gomera, Spain"
+ },
+ "waggle-photo.jpg": {
+  "file": "Waggle dance photo.png",
+  "width": 1000,
+  "w": 645,
+  "h": 632,
+  "by": "(Figure design: J. Tautz and M. Kleinhenz, Beegroup Würzburg.)",
+  "licence": "CC BY 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Waggle_dance_photo.png",
+  "about": "Figure-Eight-Shaped Waggle Dance of the Honeybee ( Apis mellifera ). A waggle run oriented 45° to the right of ‘up’ on the vertical comb (A) indicates a food source 45° to the right of the direction of the sun outside the hive (B). The abdomen of the dancer appears blurred because of the rapid motio"
+ },
+ "coffee-stain.jpg": {
+  "file": "Coffee Stain P1000065.JPG",
+  "width": 1000,
+  "w": 1000,
+  "h": 750,
+  "by": "Nevit Dilmen",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Coffee_Stain_P1000065.JPG",
+  "about": "Coffee Stain"
+ },
+ "garum-vats.jpg": {
+  "file": "Factoría de salazones 001.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 670,
+  "by": "Anual",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Factor%C3%ADa_de_salazones_001.jpg",
+  "about": "Salozone & Garum Factory in the Roman city of Baelo Claudio, Tarifa, province of Cádiz, in Spain"
+ },
+ "vulture-stone.jpg": {
+  "file": "Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey (cropped).jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 1159,
+  "by": "Sue Fleckney",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vulture_Stone,_Gobekli_Tepe,_Sanliurfa,_South-east_Anatolia,_Turkey_(cropped).jpg",
+  "about": "Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey The Vulture Stone is thought to be the world's first pictograph. It depicts a human head in the wing of a vulture and a headless human body under the stela. There are various figures like cranes and scorpions around this figure."
  }
 }
