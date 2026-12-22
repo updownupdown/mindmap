@@ -3,6 +3,7 @@ import { D, INK, cat, written, pearl } from './data.js';
 import { glass, Clock, fit } from './glass.js';
 import * as store from './store.js';
 import { $, ICON, esc, mark, still, wide } from './ui.js';
+import { LOOKS } from './looks.js';
 import { go } from './main.js';
 
 let root, view = '', picked = null, clock, size = { w: 0, h: 0 }, geo = {}, target = null;
@@ -21,8 +22,9 @@ export function start(box) {
     <div id="stream" class="scroll" tabindex="-1"><div class="flow"><canvas role="img" aria-label="A stream of glass pebbles, one for each pearl. The list has the same pearls as text."></canvas><div class="names"></div></div></div>
     <div id="whole" hidden><canvas role="img" aria-label="The whole stream of pebbles"></canvas><div class="names"></div></div>
     <div id="list" class="scroll" hidden></div>
-    <a class="dock" href="#/" hidden><canvas width="192" height="192" aria-hidden="true"></canvas><span><b></b><span></span><em></em></span>${ICON.next}</a>`;
-  Object.assign(el, { stream: $('#stream', root), flow: $('.flow', root), cv: $('#stream canvas', root), names: $('#stream .names', root), whole: $('#whole', root), wcv: $('#whole canvas', root), wnames: $('#whole .names', root), list: $('#list', root), dock: $('.dock', root), next: $('#next', root) });
+    <a class="dock" href="#/" hidden><canvas width="192" height="192" aria-hidden="true"></canvas><span><b></b><span></span><em></em></span>${ICON.next}</a>
+    <div class="looks" hidden></div>`;
+  Object.assign(el, { stream: $('#stream', root), flow: $('.flow', root), cv: $('#stream canvas', root), names: $('#stream .names', root), whole: $('#whole', root), wcv: $('#whole canvas', root), wnames: $('#whole .names', root), list: $('#list', root), dock: $('.dock', root), looks: $('.looks', root), next: $('#next', root) });
   picked = pearl(store.last()) || todo()[0] || written()[0] || D.pearls[0];
   clock = new Clock(paint);
   const wake = () => clock.wake();
@@ -34,6 +36,7 @@ export function start(box) {
     if (!p) return;
     if (wide() || p === picked) { pick(p); go(`#/p/${p.id}`); } else pick(p);
   });
+  glass.follow(el.cv, el.stream);
   el.wcv.addEventListener('click', (e) => { target = Math.max(0, Math.min(D.h, (e.offsetY - geo.wy) / geo.wz)); go('#/'); });
   // Steps through the pearls that are written and not collected yet.
   el.next.addEventListener('click', () => {
@@ -64,7 +67,9 @@ function measure() {
   if (view === 'whole') whole();
 }
 
-export function show(name, rest) {
+export function show(name) {
+  const trying = name === 'looks'; if (trying) name = 'stream';
+  if (trying !== !el.looks.hidden) { el.looks.hidden = !trying; if (trying) looks(); else if (glass.all) { glass.all = false; glass.fill(); } }
   if (name !== view) {
     view = name;
     root.dataset.view = name;
@@ -92,12 +97,24 @@ function centre(p, smooth) {
 }
 function dock() {
   if (!picked) return;
-  el.dock.hidden = view !== 'stream';
+  el.dock.hidden = view !== 'stream' || !el.looks.hidden;
   el.dock.href = `#/p/${picked.id}`;
   $('b', el.dock).textContent = picked.t;
   $('span span', el.dock).textContent = picked.h;
   $('em', el.dock).textContent = store.has(picked.id) ? 'Collected' : picked.written ? '' : 'Not written yet';
   glass.piece($('canvas', el.dock), picked);
+}
+
+// ---------- Trying the looks ----------
+function looks() {
+  const l = LOOKS.find((k) => k.id === glass.look);
+  el.looks.innerHTML = `<p><b>${LOOKS.indexOf(l) + 1}. ${esc(l.name)}</b><span>${esc(l.about)}</span></p>
+    <div class="chips" role="group" aria-label="Look">${LOOKS.map((k, i) => `<button class="chip" data-l="${k.id}" aria-label="${i + 1}. ${esc(k.name)}" aria-pressed="${k === l}">${i + 1}</button>`).join('')}<button class="chip" data-all aria-pressed="${glass.all}" aria-label="Light every pebble">All lit</button></div>`;
+  el.looks.onclick = (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.l) { glass.look = b.dataset.l; store.setLook(b.dataset.l); } else { glass.all = !glass.all; glass.fill(); }
+    looks(); clock.wake(); $(b.dataset.l ? `[data-l="${b.dataset.l}"]` : '[data-all]', el.looks).focus({ preventScroll: true });
+  };
 }
 
 function paint(t) {
@@ -152,7 +169,7 @@ function rows() {
       const open = L.open.has(c.k); let g = -1;
       return `<section class="sec"><h2><button data-c="${c.k}" aria-expanded="${open}"><canvas data-s="${c.k}" width="176" height="108" aria-hidden="true"></canvas><span>${esc(c.name)}</span>${ICON.next}</button></h2>${open ? c.pearls.map((p) => { const h = p.g !== g ? `${g >= 0 ? '</ul>' : ''}<h3 style="color:${INK[c.k]}">${esc(D.groups[p.g])}</h3><ul>` : ''; g = p.g; return h + row(p); }).join('') + '</ul>' : ''}</section>`;
     }).join('');
-    box.querySelectorAll('canvas[data-s]').forEach((cv) => { const c = cat(cv.dataset.s), g = cv.getContext('2d'), y = c.pearls.reduce((s, p) => s + p.y, 0) / c.pearls.length, w = 150, h = w * cv.height / cv.width, k = glass.k; g.drawImage(glass.c, 70 * k, (y - h / 2) * k, w * k, h * k, 0, 0, cv.width, cv.height); });
+    box.querySelectorAll('canvas[data-s]').forEach((cv) => { const c = cat(cv.dataset.s), y = c.pearls.reduce((s, p) => s + p.y, 0) / c.pearls.length, w = 150, h = w * cv.height / cv.width; glass.render(cv, { x: 70, y: y - h / 2, z: cv.width / w }, cv.width, cv.height, 3); });
   }
   box.querySelectorAll('canvas[data-p]').forEach((cv) => glass.piece(cv, D.pearls[cv.dataset.p]));
 }

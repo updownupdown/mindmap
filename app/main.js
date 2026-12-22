@@ -26,7 +26,7 @@ function route() {
   const reading = !!p || (kind === 'read' && rest) || kind === 'about';
   document.body.classList.toggle('reading', !!reading);
   if (!reading) {
-    if (!['', 'whole', 'list'].includes(kind)) { location.replace('#/'); return; }
+    if (!['', 'whole', 'list', 'looks'].includes(kind)) { location.replace('#/'); return; }
     map.show(kind || 'stream', rest);
     if (wide()) welcome(); else page.innerHTML = '';
     document.title = 'Mindmap';

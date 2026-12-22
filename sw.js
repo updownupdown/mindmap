@@ -1,14 +1,12 @@
 // Mindmap's offline worker. The app, the map and the written pearls are kept so they work offline.
 // Wikipedia articles are saved by the app itself once they've been opened.
 // - Fonts, icons and photos: cache first.
-// - The two pictures of the glass carry a version in their address, so a saved copy is only used
-//   when it's exactly the one the map asks for.
 // - Everything else: network first, but if the network takes longer than
 //   2.5 seconds the cached copy answers, so a weak signal never holds the app up.
 const VERSION = 'mindmap-__VERSION__';
 const FILES = [
   './', './index.html', './manifest.webmanifest', './data/pearls.json', './photos/credits.json',
-  './app/styles.css', './app/main.js', './app/data.js', './app/store.js', './app/ui.js', './app/glass.js', './app/map.js', './app/pearl.js', './app/reader.js', './app/about.js', './app/wiki.js',
+  './app/styles.css', './app/main.js', './app/data.js', './app/store.js', './app/ui.js', './app/glass.js', './app/looks.js', './app/map.js', './app/pearl.js', './app/reader.js', './app/about.js', './app/wiki.js',
   './icons/mark.png', './icons/icon-192.png', './icons/favicon-64.png',
   './fonts/outfit-latin-wght-normal.woff2', './fonts/outfit-latin-ext-wght-normal.woff2',
 ];
@@ -17,9 +15,8 @@ self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(VERSION), fresh = (f) => new Request(f, { cache: 'reload' });
     await cache.addAll(FILES.map(fresh));
-    // The map's own data says which pictures and pearls go with it.
+    // The map's own data says which pearls are written.
     const map = await (await cache.match('./data/pearls.json')).json();
-    await cache.addAll(['lit', 'dark'].map((n) => fresh(`./glass/${n}.webp?v=${map.pic}`)));
     const demos = new Set();
     await Promise.allSettled(map.pearls.filter((p) => p[7]).map(async ([id]) => {
       const res = await fetch(fresh(`./pearls/${id}.html`)); if (!res.ok) return;
@@ -52,18 +49,13 @@ self.addEventListener('fetch', (event) => {
       const hit = await cache.match(req, { ignoreSearch: true });
       if (hit) return hit;
     }
-    const glass = url.pathname.includes('/glass/');
-    if (glass) {
-      const hit = await cache.match(req);
-      if (hit) return hit;
-    }
     const network = (async () => {
       const res = (req.mode === 'navigate' && (await event.preloadResponse)) || (await fetch(req, { cache: 'no-cache' }));
       if (res.ok && res.type === 'basic') { const copy = res.clone(); cache.put(req, copy).catch(() => {}); }
       return res;
     })();
     const fallback = async () => {
-      const hit = await cache.match(req, { ignoreSearch: !glass });
+      const hit = await cache.match(req, { ignoreSearch: true });
       if (hit) return hit;
       if (req.mode === 'navigate') { const page = await cache.match('./index.html'); if (page) return page; }
       return null;

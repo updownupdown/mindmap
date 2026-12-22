@@ -9,6 +9,7 @@ export function showAbout(page) {
     <p>Neat ideas from every corner, one pebble each. There are ${D.pearls.length} on the map, and ${written().length} are written so far.</p>
     <p>Glowing pebbles are ready to read. When you’ve read one, collect it, and it lights up for good.</p>
     <p>What you’ve collected is kept in this browser, on this device only.</p>
+    <p><a class="btn" href="#/looks">Try other glass</a></p>
     <p><button class="btn" id="reset">Put out all the lights</button></p>
     <p class="wait">Articles come from Wikipedia, under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Photos are credited where they appear. The typeface is Outfit.</p>
     <p class="wait">Version ${VERSION.startsWith('__') ? 'for testing' : VERSION}</p></div></article>`;

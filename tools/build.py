@@ -2,18 +2,16 @@
 
 Reads the catalog and the pearls written so far, lays out one pebble for each pearl, and writes
   data/pearls.json   the pearls, their categories and the shape of every pebble
-  glass/lit.webp     the whole stream with every pebble lit
-  glass/dark.webp    the same stream unlit
+The glass itself is drawn live, by app/glass.js and app/looks.js.
 Add --copies 2 to try the layout with twice as many pearls, writing to /tmp/mindmap instead.
 """
-import hashlib, json, re, sys, unicodedata
+import json, re, sys, unicodedata
 from pathlib import Path
-from glass import W, layout, outline, render, HUE
+from glass import W, layout, outline, HUE
 
 ROOT = Path(__file__).resolve().parent.parent
 copies = int(sys.argv[sys.argv.index('--copies') + 1]) if '--copies' in sys.argv else 1
 OUT = ROOT if copies == 1 else Path('/tmp/mindmap')
-SCALE = 3
 
 
 def slug(title):
@@ -43,10 +41,7 @@ if problems: sys.exit('\n'.join(problems))
 
 H, cells, Z, S = layout(len(pearls))
 for p, c, z, s in zip(pearls, cells, Z, S): p.update(cell=c, z=z, s=float(s))
-lit, dark, _ = render(pearls, (0, 0, W, H), SCALE)
-(OUT / 'glass').mkdir(parents=True, exist_ok=True); (OUT / 'data').mkdir(exist_ok=True)
-lit.save(OUT / 'glass/lit.webp', quality=82, method=5); dark.save(OUT / 'glass/dark.webp', quality=80, method=5)
-pic = hashlib.sha256(b''.join((OUT / f'glass/{n}.webp').read_bytes() for n in ('lit', 'dark'))).hexdigest()[:10]
+(OUT / 'data').mkdir(parents=True, exist_ok=True)
 rows = [[p['id'], p['t'], p['w'], p['a'], p['b'], p['g'], p['h'], int(p['id'] in written), [round(float(v), 1) for q in p['cell'] for v in q], [round(float(p['z'][0]), 1), round(float(p['z'][1]), 1), round(p['s'] ** .5, 1)], [round(float(v), 1) for v in outline(p)]] for p in pearls]
-(OUT / 'data/pearls.json').write_text(json.dumps(dict(w=W, h=H, pic=pic, cats=cats, groups=groups, pearls=rows), ensure_ascii=False, separators=(',', ':')) + '\n', 'utf8')
-print(f'{len(pearls)} pearls in {len(cats)} categories, {len(written)} written; the stream is {W} by {H}; pictures {sum((OUT / f"glass/{n}.webp").stat().st_size for n in ("lit", "dark")) // 1024} KB')
+(OUT / 'data/pearls.json').write_text(json.dumps(dict(w=W, h=H, cats=cats, groups=groups, pearls=rows), ensure_ascii=False, separators=(',', ':')) + '\n', 'utf8')
+print(f'{len(pearls)} pearls in {len(cats)} categories, {len(written)} written; the stream is {W} by {H}')
