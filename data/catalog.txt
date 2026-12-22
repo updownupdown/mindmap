@@ -1,0 +1,330 @@
+# The catalog: every pearl on the map, in the order it appears.
+#
+#   = K Name            a category, with its one-letter key
+#   - Name              a group inside it; pearls in a group sit near each other
+#   Title | Wikipedia article | second category | one-line hook
+#
+# A pearl's id comes from its title (Braess's paradox -> braesss-paradox). Its text lives in pearls/<id>.html;
+# until that file exists the pearl shows on the map as not written yet. After editing, run: python3 tools/build.py
+
+= L Living things
+- Shape and pattern
+Turing pattern | Turing pattern | N | Two chemicals chasing each other can paint a leopard.
+Carcinisation | Carcinisation | D | Evolution keeps turning things into crabs.
+Phyllotaxis | Phyllotaxis | N | Sunflowers pack their seeds by one stubborn angle.
+Allometry | Allometry | N | Why no ant could ever be the size of a horse.
+Structural coloration | Structural coloration | C | A morpho butterfly’s wing has no blue pigment in it.
+Crown shyness | Crown shyness | E | Some treetops refuse to touch each other.
+- Living together
+Stigmergy | Stigmergy | P | Termites raise towers with no plan and no boss.
+Mycorrhizal network | Mycorrhizal network | E | Tree roots are wired together by fungus.
+Trophic cascade | Trophic cascade | E | Bring back a predator and even the plants change.
+Waggle dance | Waggle dance | N | A bee can dance you a map to the flowers.
+- Strange lives
+Slime mould | Slime mold | N | It has no brain, and it redrew Tokyo’s railway map.
+Tardigrade | Tardigrade | C | Dry it out for years, add water, and it walks off.
+Immortal jellyfish | Turritopsis dohrnii | E | One jellyfish can grow young again.
+Umwelt | Umwelt | M | Every animal lives in a different world, in the same place.
+Pando | Pando (tree) | E | A forest of 40,000 trees that is one tree.
+Zombie-ant fungus | Ophiocordyceps unilateralis | M | A fungus that steers ants to a good place to die.
+Magnetoreception | Magnetoreception | E | Some birds may be able to see north.
+Periodical cicadas | Periodical cicadas | N | They count to 17 underground, then all come up at once.
+- Inside the machine
+Endosymbiosis | Endosymbiont | E | Your cells run on bacteria that moved in and stayed.
+Chimerism | Chimera (genetics) | M | One person can carry two sets of DNA.
+CRISPR | CRISPR | W | Bacteria keep a scrapbook of viruses that attacked them.
+Red Queen hypothesis | Red Queen hypothesis | P | You have to keep evolving just to stay where you are.
+
+= M Mind and senses
+- Tricks of the senses
+Pareidolia | Pareidolia | L | You can’t not see a face in a power socket.
+McGurk effect | McGurk effect | W | What you see changes what you hear.
+Shepard tone | Shepard tone | C | A note that rises forever and never gets any higher.
+Phantom limb | Phantom limb | L | A missing hand can still itch.
+Change blindness | Change blindness | D | You can miss a whole building changing in front of you.
+Synesthesia | Synesthesia | W | For some people, Tuesday is orange.
+The blind spot | Blind spot (vision) | L | There’s a hole in your sight, and your brain fills it in.
+Rubber hand illusion | Rubber hand illusion | L | It takes about a minute to adopt a fake hand.
+Inattentional blindness | Inattentional blindness | A | You can watch a gorilla walk past and not see it.
+Blindsight | Blindsight | B | Some blind people can dodge things they can’t see.
+- Memory
+Zeigarnik effect | Zeigarnik effect | D | Unfinished things have a way of following you home.
+Method of loci | Method of loci | D | Memorise anything by walking through an imaginary house.
+Peak–end rule | Peak–end rule | P | You remember the best bit and the last bit.
+Doorway effect | Doorway effect | D | Why you forget what you came into the room for.
+Frequency illusion | Frequency illusion | N | Learn a new word and suddenly it’s everywhere.
+- Crooked thinking
+Survivorship bias | Survivorship bias | N | Put the armour where the returning planes have no holes.
+Sunk cost fallacy | Sunk cost | P | The money’s gone. So why are you still in the queue?
+IKEA effect | IKEA effect | D | We love the wobbly shelf because we built it.
+Anchoring effect | Anchoring effect | N | The first number you hear does the haggling for you.
+Curse of knowledge | Curse of knowledge | W | Once you know it, you can’t remember not knowing it.
+- Being someone
+Flow | Flow (psychology) | D | The hours vanish when it’s just hard enough.
+Split-brain | Split-brain | L | Cut one cable and a brain can disagree with itself.
+Sonder | The Dictionary of Obscure Sorrows | W | Every passer-by has a life as full as yours.
+Phineas Gage | Phineas Gage | B | An iron rod went through his head. He talked on the way to the doctor.
+
+= N Number and chance
+- Odds that feel wrong
+Birthday problem | Birthday problem | P | In a room of 23 people, two probably share a birthday.
+Monty Hall problem | Monty Hall problem | M | Always switch doors. Yes, really.
+Simpson’s paradox | Simpson’s paradox | P | Every group improves. The total gets worse.
+Benford’s law | Benford’s law | P | Real-world numbers start with 1 far too often.
+Regression toward the mean | Regression toward the mean | M | Why the follow-up is usually worse.
+Base rate fallacy | Base rate fallacy | L | A good test can still be wrong most of the time.
+Secretary problem | Secretary problem | P | Look at the first 37%, then take the next one that beats them.
+- Shapes
+Coastline paradox | Coastline paradox | E | Nobody can say how long the coast of Britain is.
+The einstein tile | Einstein problem | D | A hobbyist found the tile whose pattern never repeats.
+Möbius strip | Möbius strip | D | A piece of paper with only one side.
+Gömböc | Gömböc | D | A shape that always gets back up, with nothing inside.
+Hairy ball theorem | Hairy ball theorem | E | You can’t comb a coconut flat.
+Four color theorem | Four color theorem | E | Four colours are enough for any map.
+Gabriel’s horn | Gabriel’s horn | C | You can fill it with paint, but you can’t paint it.
+String around the Earth | String girdling Earth | E | Add six metres of rope and the whole planet has a gap.
+- Infinity and proof
+Hilbert’s hotel | Hilbert’s paradox of the Grand Hotel | P | The hotel is full, and there’s always another room.
+Sizes of infinity | Cantor’s diagonal argument | W | Some infinities are bigger than others.
+Gödel’s incompleteness | Gödel’s incompleteness theorems | W | Some true things can never be proved.
+Banach–Tarski paradox | Banach–Tarski paradox | C | Cut up one ball and rebuild it as two.
+Collatz conjecture | Collatz conjecture | W | A child can state it. Nobody can prove it.
+0.999… equals 1 | 0.999... | W | It isn’t nearly one. It is one.
+- Order from rules
+Conway’s Game of Life | Conway’s Game of Life | L | Four rules, and things start to crawl.
+Six degrees of separation | Six degrees of separation | P | You’re a few handshakes from almost everyone.
+Zipf’s law | Zipf’s law | W | The top word appears about twice as often as the next.
+
+= P People and systems
+- Good plans gone wrong
+Braess’s paradox | Braess’s paradox | N | Close a road, and everyone gets home sooner.
+Goodhart’s law | Goodhart’s law | N | Turn a measure into a target and it stops measuring.
+Jevons paradox | Jevons paradox | E | Better engines made Britain burn more coal, not less.
+Cobra effect | Perverse incentive | L | Pay for dead cobras and people start breeding them.
+Streisand effect | Streisand effect | W | Try to hide it and everybody looks.
+Tragedy of the commons | Tragedy of the commons | E | Everyone acts sensibly, and the field turns to mud.
+- Games people play
+Prisoner’s dilemma | Prisoner’s dilemma | N | Two sensible people choose the worse outcome.
+Focal points | Focal point (game theory) | M | Meet a stranger in New York tomorrow. Where?
+The Market for Lemons | The Market for Lemons | N | Why used cars are worse than they need to be.
+Veil of ignorance | Veil of ignorance | M | Design a society before you know who you’ll be in it.
+Arrow’s theorem | Arrow’s impossibility theorem | N | No way of voting is fair in every way we’d like.
+Hawk–dove game | Hawk–dove game | L | Why most fights are mostly shouting.
+Dollar auction | Dollar auction | M | How to sell a dollar for far more than a dollar.
+Comparative advantage | Comparative advantage | N | Trade helps you even if you’re worse at everything.
+- Crowds
+Desire path | Desire path | D | Worn grass shows where the path should have gone.
+Dunbar’s number | Dunbar’s number | M | You may only have room for about 150 people.
+Wisdom of the crowd | Wisdom of the crowd | N | Eight hundred guesses found the weight of an ox.
+Pluralistic ignorance | Pluralistic ignorance | M | Everyone’s confused, and everyone thinks it’s just them.
+Schelling’s neighbourhoods | Schelling’s model of segregation | N | Mild tastes can split a whole town in two.
+Friendship paradox | Friendship paradox | N | Your friends have more friends than you do.
+- Rules of thumb
+Chesterton’s fence | G. K. Chesterton | E | Don’t pull down a fence until you know why it’s there.
+Lindy effect | Lindy effect | E | The longer it has lasted, the longer it will.
+Potemkin village | Potemkin village | D | A fake town, built to be looked at from a boat.
+
+= C Matter and cosmos
+- Close to home
+Chladni figures | Ernst Chladni | M | Sand on a plate can show you the shape of a sound.
+Leidenfrost effect | Leidenfrost effect | E | A drop of water can float on its own steam.
+Kármán vortex street | Kármán vortex street | E | Why wires sing, and clouds curl behind islands.
+Coffee ring effect | Coffee ring effect | D | A spill dries darkest at its edge.
+Oobleck | Non-Newtonian fluid | D | Walk on it and it holds. Stand still and you sink.
+Tea leaf paradox | Tea leaf paradox | E | Stir the cup and the leaves go to the wrong place.
+Prince Rupert’s drop | Prince Rupert’s drop | D | Hit it with a hammer: fine. Nick its tail: dust.
+- Light
+Olbers’ paradox | Olbers’s paradox | N | Why is the night sky dark?
+Why the sky is blue | Rayleigh scattering | M | The sky is blue for the same reason sunsets are red.
+Double-slit experiment | Double-slit experiment | M | One particle, two doors, and it uses both.
+Camera obscura | Camera obscura | D | A dark room with a hole in it is already a camera.
+- Deep space
+Fermi paradox | Fermi paradox | L | So where is everybody?
+Star stuff | Stellar nucleosynthesis | L | The iron in your blood was made in a star.
+Time dilation | Time dilation | E | Your head is a little older than your feet.
+The oldest light | Cosmic microwave background | E | Some of the static on an old TV was the Big Bang.
+Golden Record | Voyager Golden Record | W | We posted a mixtape to the stars in 1977.
+- The rulebook
+Noether’s theorem | Noether’s theorem | N | Behind every law of conservation hides a symmetry.
+Entropy | Entropy | E | There are so many more ways to be a mess.
+Maxwell’s demon | Maxwell’s demon | W | A tiny doorman who could break physics.
+Quantum entanglement | Quantum entanglement | W | Two coins that always agree, however far apart.
+Boltzmann brain | Boltzmann brain | M | You might be a lonely accident that thinks it’s you.
+Schrödinger’s cat | Schrödinger’s cat | M | It was meant to show how silly the idea was.
+
+= D Making and design
+- Clever structures
+Tensegrity | Tensegrity | C | Solid rods, floating in mid-air, held up by string.
+Hanging-chain arches | Catenary arch | N | Hang a chain, flip it over, and you have an arch.
+Geodesic dome | Geodesic dome | N | The bigger it gets, the stronger it gets.
+Miura fold | Miura fold | N | One pull opens it. One push folds a solar panel.
+Roman concrete | Self-healing material | E | Its cracks can seal themselves with sea water.
+- Machines ahead of time
+Antikythera mechanism | Antikythera mechanism | C | A geared computer, two thousand years early.
+Jacquard machine | Jacquard machine | W | Weavers were running punch cards in 1804.
+Mechanical Turk | Mechanical Turk | M | A chess robot with a man folded up inside it.
+Pitch drop experiment | Pitch drop experiment | E | The slowest experiment drips about once a decade.
+Pendulum clock | Pendulum clock | C | Two clocks on one wall end up ticking together.
+Difference engine | Difference engine | N | A Victorian computer that was only built in 1991.
+- Good and bad design
+Affordance | Affordance | M | If the door needs a sign, blame the door.
+Hostile architecture | Hostile architecture | P | The bench has an armrest so that nobody lies down.
+Nudge | Nudge theory | P | A painted fly keeps the washroom floor clean.
+Rubber duck debugging | Rubber duck debugging | W | Explain it to a duck and you’ll see the bug.
+- Beautiful ideas
+Kintsugi | Kintsugi | M | A bowl can be worth more for having been broken.
+Anamorphosis | Anamorphosis | M | A smear that turns into a skull from one side.
+Ship of Theseus | Ship of Theseus | E | Replace every plank. Is it the same ship?
+Trompe-l’œil | Trompe-l’œil | M | A painted fly that people try to brush away.
+Vantablack | Vantablack | C | A coating so black that objects look like holes.
+Oulipo | Oulipo | W | A whole novel without the letter e.
+
+= W Words and codes
+- Sound and sense
+Bouba and kiki | Bouba/kiki effect | M | You already know which shape is called kiki.
+Semantic satiation | Semantic satiation | M | Say a word thirty times and it turns into noise.
+Garden-path sentence | Garden-path sentence | M | The horse raced past the barn fell.
+Why gleam glows | Phonestheme | M | Glow, glitter, glint, glare. What is gl- up to?
+Buffalo buffalo | Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo | N | Eight buffalos in a row make a proper sentence.
+- How language lives
+Nicaraguan Sign Language | Nicaraguan Sign Language | P | Deaf children invented a whole language, from nothing.
+Linguistic relativity | Linguistic relativity | M | Does your language change what you see?
+The mother tongue | Proto-Indo-European language | E | Hindi, Greek and English had the same grandmother.
+Shibboleth | Shibboleth | P | One word at the river decided who lived.
+Whistled language | Whistled language | E | On La Gomera, you can whistle across a valley.
+- Codes and secrets
+Public-key cryptography | Public-key cryptography | N | Strangers can agree a secret while everyone listens.
+Steganography | Steganography | D | The best secret message doesn’t look like one.
+Rosetta Stone | Rosetta Stone | E | A tax notice that unlocked a lost civilisation.
+Voynich manuscript | Voynich manuscript | E | A book nobody has ever been able to read.
+Enigma machine | Enigma machine | D | It could never turn a letter into itself. That was enough.
+- Strange loops
+Quines | Quine (computing) | N | A program whose only output is itself.
+Liar paradox | Liar paradox | N | This sentence is false.
+Library of Babel | The Library of Babel | N | Every book that could exist, and you can’t find any.
+Chinese room | Chinese room | M | Following the rules perfectly, understanding nothing.
+Halting problem | Halting problem | N | No program can tell if every program will stop.
+
+= E Earth and time
+- Restless planet
+Catatumbo lightning | Catatumbo lightning | C | One lake gets a thunderstorm most nights of the year.
+Sailing stones | Sailing stones | C | Rocks that cross the desert when no one’s looking.
+Geomagnetic reversal | Geomagnetic reversal | C | North has been south, many times.
+The great ocean conveyor | Thermohaline circulation | C | A slow river in the sea takes centuries to go round.
+When the Sahara was green | African humid period | L | Hippos once swam where the Sahara is now.
+Ball lightning | Ball lightning | C | People have seen it for centuries. Nobody can explain it.
+- Deep time
+Deep time | Deep time | N | All of history is the last second of the day.
+Great Oxidation Event | Great Oxidation Event | L | Oxygen was once a catastrophe.
+The day the dinosaurs died | Cretaceous–Paleogene extinction event | C | It happened on one very bad day, probably in spring.
+The White Sands footprints | White Sands footprints | P | Someone carried a child across the mud in the Ice Age.
+Doggerland | Doggerland | P | There’s a drowned country under the North Sea.
+- Calendars and clocks
+The missing eleven days | Adoption of the Gregorian calendar | P | Britain went to bed on the 2nd and woke on the 14th.
+Dendrochronology | Dendrochronology | L | Tree rings can date a beam to the exact year.
+Clock of the Long Now | Clock of the Long Now | D | A clock built to tick for ten thousand years.
+Railway time | Railway time | P | Before trains, every town had its own noon.
+International Date Line | International Date Line | P | You can sail into yesterday.
+- Echoes of the past
+Göbekli Tepe | Göbekli Tepe | P | A temple older than farming.
+Columbian exchange | Columbian exchange | L | Italy had no tomatoes until the 1500s.
+Dancing plague of 1518 | Dancing plague of 1518 | M | A whole town started dancing and couldn’t stop.
+Year Without a Summer | Year Without a Summer | C | A volcano cancelled summer and gave us Frankenstein.
+Palimpsest | Palimpsest | W | Scrape off the prayer and there’s Archimedes.
+
+= B Body and health
+- Odd equipment
+Goose bumps | Goose bumps | E | You still fluff up fur you no longer have.
+Hiccup | Hiccup | L | One theory traces hiccups back to tadpoles.
+Photic sneeze reflex | Photic sneeze reflex | C | For some people, sunlight is a sneeze button.
+Proprioception | Proprioception | M | Close your eyes and touch your nose. That’s an extra sense.
+- Mind over body
+Placebo | Placebo | M | A sugar pill can help even when you know it’s one.
+Nocebo | Nocebo | M | Read the side effects and you may start to feel them.
+Broken heart syndrome | Takotsubo cardiomyopathy | M | Grief can change the shape of your heart for a while.
+Capgras delusion | Capgras delusion | M | She looks exactly like your mother. You’re sure she isn’t.
+- Hidden passengers
+Human microbiome | Human microbiome | L | About half the cells in your body aren’t yours.
+Blaschko’s lines | Blaschko’s lines | N | Your skin has stripes that you’ll probably never see.
+Microchimerism | Microchimerism | L | A mother can carry her child’s cells for decades.
+HeLa cells | HeLa | T | One woman’s cells have been growing in labs since 1951.
+Hayflick limit | Hayflick limit | N | Most of your cells can divide only about fifty times.
+Diving reflex | Diving reflex | E | Cold water on your face slows your heart.
+- Turning points
+The Broad Street pump | 1854 Broad Street cholera outbreak | P | A doctor’s map helped pin an outbreak on one pump.
+Scurvy | Scurvy | F | Navies found the cure, then managed to lose it.
+Semmelweis reflex | Semmelweis reflex | P | He asked doctors to wash their hands. They were offended.
+Penicillin’s lucky mould | Discovery of penicillin | C | It began with a dish somebody forgot to clean.
+Phage therapy | Phage therapy | L | Some viruses can be hired to kill bacteria.
+
+= F Food and drink
+- Kitchen chemistry
+Maillard reaction | Maillard reaction | C | Toast, steak and coffee owe their flavour to one reaction.
+Umami | Umami | M | The fifth taste was named over a bowl of broth.
+Capsaicin | Capsaicin | B | Chilli isn’t hot. It just presses the heat button.
+Miraculin | Miraculin | M | One berry makes lemons taste sweet.
+Nixtamalization | Nixtamalization | B | Soaking maize in limewater keeps people healthy.
+- Old recipes
+Sourdough | Sourdough | L | Bread raised by a pet that you have to feed.
+Garum | Garum | E | Ancient Rome was mad for fermented fish sauce.
+Kopi luwak | Kopi luwak | L | The coffee that goes through a civet first.
+- Well travelled
+Fortune cookie | Fortune cookie | P | The Chinese restaurant classic that comes from Japan.
+Hawaiian pizza | Hawaiian pizza | P | A Greek immigrant invented it in Canada.
+Cavendish banana | Cavendish banana | L | Nearly every banana in the shop is a clone.
+Spaghetti-tree hoax | Spaghetti-tree hoax | W | In 1957 the BBC showed viewers a spaghetti harvest.
+- Food for thought
+Potato paradox | Potato paradox | N | Dry your potatoes by one percent and lose half the weight.
+Paradox of choice | The Paradox of Choice | M | More kinds of jam can mean fewer jars sold.
+Delboeuf illusion | Delboeuf illusion | M | The same supper looks smaller on a big plate.
+Egg of Columbus | Egg of Columbus | D | Anyone can stand an egg on end, once they’ve seen how.
+
+= A Art and music
+- Tricks of the eye
+Contrast effect | Contrast effect | M | The same grey can look like two different greys.
+Wagon-wheel effect | Wagon-wheel effect | T | On film, a wheel can roll forwards and spin backwards.
+Checker shadow illusion | Checker shadow illusion | M | The dark square and the light square are the same.
+Penrose triangle | Penrose triangle | N | Every corner makes sense. The triangle doesn’t.
+Moiré pattern | Moiré pattern | N | Two dull grids can make one wild pattern.
+Pointillism | Pointillism | M | The dots are on the canvas. The colour is in your eye.
+- Making pictures
+Hockney–Knight thesis | Hockney–Knight thesis | C | Did the old masters trace?
+Ultramarine | Ultramarine | E | A blue ground from stone and once prized like gold.
+Kuleshov effect | Kuleshov effect | M | The next shot decides what the face was feeling.
+Fountain | Fountain (Duchamp) | P | A urinal, signed and sent in as sculpture.
+- How music works
+Pythagorean comma | Pythagorean comma | N | Stack twelve perfect fifths and you miss by a hair.
+Missing fundamental | Missing fundamental | M | Your ear adds a bass note that isn’t there.
+Earworm | Earworm | M | Finishing the song can help to get rid of it.
+Auto-Tune | Auto-Tune | T | It was made by someone who used sound to find oil.
+- Strange scores
+4′33″ | 4′33″ | P | Four and a half minutes of everything except the piano.
+As Slow as Possible | As Slow as Possible | E | One performance is due to end in the year 2640.
+Musical dice game | Musikalisches Würfelspiel | N | Roll the dice and you’ve written a waltz.
+Theremin | Theremin | T | You play it by not touching it.
+Overtone singing | Overtone singing | B | One singer, two notes at once.
+
+= T Thinking machines
+- Clever tricks
+Bloom filter | Bloom filter | N | Its yes means maybe. Its no means no.
+Hamming code | Hamming code | N | A message that can fix its own typos.
+PageRank | PageRank | P | A page matters if pages that matter point to it.
+Zero-knowledge proof | Zero-knowledge proof | W | Prove that you know the secret without telling it.
+Ant colony optimisation | Ant colony optimization algorithms | L | Imaginary ants are good at finding real shortcuts.
+Simulated annealing | Simulated annealing | C | Shake the problem hard, then let it cool.
+- When machines learn
+Moravec’s paradox | Moravec’s paradox | M | Chess is easy for a machine. Folding a towel is hard.
+Reward hacking | Reward hacking | P | Ask a robot for points and it will find the loophole.
+Clever Hans | Clever Hans | L | The horse that could count was reading faces.
+Adversarial example | Adversarial machine learning | M | Change a few pixels and the panda becomes a gibbon.
+ELIZA effect | ELIZA effect | M | People poured their hearts out to a chatbot in the 1960s.
+Uncanny valley | Uncanny valley | M | Almost human can feel worse than not human at all.
+Move 37 | AlphaGo versus Lee Sedol | P | The move looked like a mistake. It wasn’t.
+- Odd histories
+Year 2038 problem | Year 2038 problem | E | Some clocks run out of numbers in January 2038.
+Trojan Room coffee pot | Trojan Room coffee pot | F | The first webcam watched a coffee pot.
+Core rope memory | Core rope memory | D | The code that flew to the Moon was woven by hand.
+Internet by pigeon | IP over Avian Carriers | L | There’s an official standard for it.
+- Rules of scale
+Conway’s law | Conway’s law | D | Software ends up shaped like the team that made it.
+Brooks’s law | Brooks’s law | P | Add people to a late project and it gets later.

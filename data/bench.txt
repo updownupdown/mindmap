@@ -1,0 +1,96 @@
+# Pearls in reserve: good ideas that missed the first 250. Move a line into catalog.txt to use it.
+# category | title | Wikipedia article | second category | hook
+L | Convergent evolution | Convergent evolution | D | Eyes like ours turned up separately in the octopus.
+L | Countershading | Countershading | M | A shark is dark on top so that it looks flat.
+L | Quorum sensing | Quorum sensing | P | Bacteria take a head count before they act.
+L | Eusociality | Eusociality | P | A whole colony can behave like one animal.
+L | Mimicry | Mimicry | M | Harmless flies survive by dressing as wasps.
+L | Keystone species | Keystone species | E | Take out one starfish and the shore falls apart.
+L | Cleaning symbiosis | Cleaning symbiosis | P | Big fish queue politely to have their teeth picked.
+L | Telomere | Telomere | E | Every chromosome wears a cap that shortens with age.
+L | Handicap principle | Handicap principle | P | A peacock’s tail works because it’s a terrible idea.
+L | Junk DNA | Junk DNA | W | Only a small slice of your DNA spells out proteins.
+M | Reminiscence bump | Reminiscence bump | E | Your late teens take up more room than they should.
+M | Testing effect | Testing effect | D | Trying to remember beats reading it again.
+M | Cryptomnesia | Cryptomnesia | W | Your brilliant new idea may be somebody else’s.
+M | Déjà vu | Déjà vu | E | A memory of something that never happened before.
+M | Dunning–Kruger effect | Dunning–Kruger effect | P | It takes skill to notice that you have none.
+M | Hindsight bias | Hindsight bias | E | It was obvious all along, once you knew.
+M | Overview effect | Overview effect | C | Seeing Earth from orbit changes the people who see it.
+M | Hedonic treadmill | Hedonic treadmill | P | Win the lottery, and before long you’re you again.
+M | Theory of mind | Theory of mind | L | At about four, you find out other people can be wrong.
+M | Cocktail party effect | Cocktail party effect | P | Your name cuts through a room full of noise.
+N | Gambler’s fallacy | Gambler’s fallacy | M | The coin has no idea what it did last time.
+N | St. Petersburg paradox | St. Petersburg paradox | P | A game worth infinite money that nobody will pay to play.
+N | Reuleaux triangle | Reuleaux triangle | D | A wheel that isn’t round and still rolls smoothly.
+N | Zeno’s paradoxes | Zeno’s paradoxes | C | To cross the room, first go halfway.
+N | Strange attractor | Strange attractor | E | Chaos has a shape, and it looks like a butterfly.
+N | Percolation theory | Percolation theory | E | One more hole, and suddenly water gets through.
+N | Pigeonhole principle | Pigeonhole principle | P | Two people in London have the same number of hairs.
+N | Buffon’s needle | Buffon’s needle problem | D | Drop needles on the floor and out comes pi.
+P | Parkinson’s law | Parkinson’s law | E | Work swells to fill the time you give it.
+P | Peter principle | Peter principle | N | People get promoted until they’re bad at the job.
+P | Winner’s curse | Winner’s curse | N | If you won the auction, you probably overpaid.
+P | Free-rider problem | Free-rider problem | N | Everyone wants the lighthouse. Who’s paying?
+P | Bystander effect | Bystander effect | M | More witnesses, less help.
+P | Overton window | Overton window | W | The unthinkable moves to normal, a step at a time.
+P | Hanlon’s razor | Hanlon’s razor | M | Don’t blame malice when carelessness will do.
+P | Pareto principle | Pareto principle | N | A small part of the work does most of the good.
+P | Broken windows theory | Broken windows theory | D | One smashed pane is an invitation.
+P | Gift economy | Gift economy | L | The way to get rich is to give it all away.
+C | Mpemba effect | Mpemba effect | N | Hot water sometimes seems to freeze first.
+C | Cherenkov radiation | Cherenkov radiation | N | The blue glow of something outrunning light in water.
+C | Gravitational lens | Gravitational lens | N | A galaxy can be a magnifying glass.
+C | Triboluminescence | Triboluminescence | L | Crunch a mint in the dark and it sparks.
+C | Green flash | Green flash | E | For one second, the setting sun turns green.
+C | Black hole | Black hole | N | Nothing gets out, not even the news.
+C | Rogue planet | Rogue planet | E | Some worlds drift in the dark with no sun at all.
+C | Emergence | Emergence | L | No water molecule is wet.
+D | Corbel arch | Corbel arch | E | Build an arch with no glue and no curve.
+D | Flying buttress | Flying buttress | E | Put the skeleton outside and the walls can be glass.
+D | Auxetics | Auxetics | N | Pull it and it gets fatter.
+D | Pneumatic tube | Pneumatic tube | P | Paris once posted its letters by air pressure.
+D | Automaton | Automaton | L | An 18th-century duck that seemed to eat and digest.
+D | Skeuomorph | Skeuomorph | E | Why the camera on your phone still clicks.
+D | Dark pattern | Dark pattern | P | The unsubscribe button is hard to find on purpose.
+D | Poka-yoke | Poka-yoke | P | Make the wrong way impossible, not forbidden.
+D | Wabi-sabi | Wabi-sabi | E | Beauty that’s worn, crooked and not quite finished.
+W | Mondegreen | Mondegreen | M | The best lyrics are the ones you misheard.
+W | Contronyms | Auto-antonym | N | Dust a cake or dust a shelf: one word, two opposites.
+W | Tip of the tongue | Tip of the tongue | M | You know its first letter and how long it is.
+W | Eggcorn | Eggcorn | M | For all intensive purposes, a very good mistake.
+W | Words with no twin | Untranslatability | P | Some feelings only have a name in one language.
+W | Emoji | Emoji | P | The first popular set was drawn 12 pixels wide.
+W | Huffman coding | Huffman coding | N | Common letters get short codes, and files shrink.
+W | Linear B | Linear B | E | An amateur cracked it, and it was Greek.
+W | Turing test | Turing test | M | Could you tell, if it were good enough?
+W | All links lead to Philosophy | Wikipedia:Getting to Philosophy | N | Click the first link, and again. You’ll get there.
+E | Milankovitch cycles | Milankovitch cycles | C | Ice ages keep time with a wobble in Earth’s orbit.
+E | Supercontinent | Supercontinent | C | The continents get back together, now and then.
+E | Living fossil | Living fossil | L | The fish that was extinct until someone caught one.
+E | Lazarus taxon | Lazarus taxon | L | Species that come back from the dead.
+E | Permafrost | Permafrost | L | A 32,000-year-old seed has flowered.
+E | Leap second | Leap second | C | Some minutes have had 61 seconds.
+E | Circadian rhythm | Circadian rhythm | L | You run on a day that isn’t quite 24 hours.
+E | Library of Alexandria | Library of Alexandria | W | It didn’t burn down in one night.
+E | Nazca Lines | Nazca Lines | D | Drawings so big you need the sky to see them.
+B | Palmar grasp reflex | Palmar grasp reflex | L | A newborn’s grip can hold its own weight for a moment.
+B | Fingerprint | Fingerprint | L | Koalas have them too, and they look like ours.
+B | Phantom vibration syndrome | Phantom vibration syndrome | T | Your pocket buzzed. Your phone is in the kitchen.
+B | Alien hand syndrome | Alien hand syndrome | M | One hand buttons the shirt. The other undoes it.
+B | Number needed to treat | Number needed to treat | N | How many people take the pill for one to benefit?
+F | Fugu | Fugu | B | Dinner, cooked by someone licensed not to poison you.
+F | Baker’s dozen | Baker’s dozen | N | Thirteen loaves kept the baker out of trouble.
+F | Stone soup | Stone Soup | P | A soup made from nothing, as long as everyone helps.
+F | Supercooling | Supercooling | C | Water can sit below freezing, waiting for a nudge.
+A | Droste effect | Droste effect | N | A picture that holds itself, that holds itself.
+A | Sfumato | Sfumato | D | The Mona Lisa’s smile has no outline.
+A | Lost-wax casting | Lost-wax casting | D | To keep the sculpture, melt it.
+A | Negative space | Negative space | M | Draw the gaps, and the chair draws itself.
+A | Syncopation | Syncopation | M | The beat that moves you is the one that’s missing.
+A | Polyrhythm | Polyrhythm | N | Three against two, and both are right.
+A | Tritone paradox | Tritone paradox | M | Two notes that rise for you may fall for your friend.
+A | Aeolian harp | Aeolian harp | E | An instrument that only the wind can play.
+T | Heisenbug | Heisenbug | C | The bug that goes away when you look for it.
+T | Moore’s law | Moore’s law | C | A guess from 1965 set the pace for half a century.
+T | Metcalfe’s law | Metcalfe’s law | N | One phone is useless. Two are a start.
