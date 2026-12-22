@@ -29,7 +29,7 @@ for (const [name, size, room, gap, ground] of ICONS) {
     D.pearls = list.map((p, i) => ({ ...p, i })); D.w = D.h = 1;
     await glass.load(); glass.level.fill(1); glass.fine = 4;
     const big = document.createElement('canvas'); big.width = big.height = Math.max(1024, size * 2);
-    glass.render(big, { x: -room, y: -room, z: big.width / 2 / room }, big.width, big.width, time);
+    glass.render(big, { x: -room, y: -room, z: big.width / 2 / room }, big.width, big.width, time, { bare: true });
     if (!ground) glass.cutOut(big, { x: -room, y: -room, z: big.width / 2 / room });
     let from = big; // halve until close, so small sizes stay smooth
     while (from.width / 2 >= size) { const c = document.createElement('canvas'); c.width = c.height = from.width / 2; const g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(from, 0, 0, c.width, c.width); from = c; }

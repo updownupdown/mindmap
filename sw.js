@@ -6,7 +6,7 @@
 const VERSION = 'mindmap-__VERSION__';
 const FILES = [
   './', './index.html', './manifest.webmanifest', './data/pearls.json', './photos/credits.json',
-  './app/styles.css', './app/main.js', './app/data.js', './app/store.js', './app/ui.js', './app/glass.js', './app/shader.js', './app/prefs.js', './app/map.js', './app/pearl.js', './app/reader.js', './app/settings.js', './app/wiki.js',
+  './app/styles.css', './app/main.js', './app/data.js', './app/store.js', './app/ui.js', './app/glass.js', './app/shader.js', './app/aura.js', './app/prefs.js', './app/map.js', './app/pearl.js', './app/reader.js', './app/settings.js', './app/wiki.js',
   './demos/kit.js',
   './icons/mark.png', './icons/icon-192.png', './icons/favicon-64.png',
   './fonts/outfit-latin-wght-normal.woff2', './fonts/outfit-latin-ext-wght-normal.woff2',

@@ -1,5 +1,5 @@
 // The map in its three forms: the stream of pebbles, the whole of it at once, and a list.
-import { D, INK, cat, written, pearl } from './data.js';
+import { D, HUE, INK, cat, written, pearl } from './data.js';
 import { glass, Clock, fit } from './glass.js';
 import * as store from './store.js';
 import { $, CAT, ICON, esc, mark, still, wide } from './ui.js';
@@ -92,6 +92,7 @@ function centre(p, smooth) {
 function dock() {
   if (!picked) return;
   el.dock.hidden = view !== 'stream';
+  el.dock.style.setProperty('--c', HUE[picked.a]);
   el.dock.href = `#/p/${picked.id}`;
   $('b', el.dock).textContent = picked.t;
   $('span span', el.dock).textContent = picked.h;
@@ -155,7 +156,7 @@ function rows() {
   } else {
     box.innerHTML = D.cats.map((c) => {
       const open = L.open.has(c.k); let g = -1;
-      return `<section class="sec"><h2><button data-c="${c.k}" aria-expanded="${open}"><canvas data-s="${c.k}" width="176" height="108" aria-hidden="true"></canvas><span class="cat" style="color:${INK[c.k]}">${CAT[c.k]}</span><span>${esc(c.name)}</span>${ICON.next}</button></h2>${open ? c.pearls.map((p) => { const h = p.g !== g ? `${g >= 0 ? '</ul>' : ''}<h3 style="color:${INK[c.k]}">${esc(D.groups[p.g])}</h3><ul>` : ''; g = p.g; return h + row(p); }).join('') + '</ul>' : ''}</section>`;
+      return `<section class="sec${open ? ' open' : ''}" style="--c:${HUE[c.k]}"><h2><button data-c="${c.k}" aria-expanded="${open}"><canvas data-s="${c.k}" width="176" height="108" aria-hidden="true"></canvas><span class="cat" style="color:${INK[c.k]}">${CAT[c.k]}</span><span>${esc(c.name)}</span>${ICON.next}</button></h2>${open ? c.pearls.map((p) => { const h = p.g !== g ? `${g >= 0 ? '</ul>' : ''}<h3 style="color:${INK[c.k]}">${esc(D.groups[p.g])}</h3><ul>` : ''; g = p.g; return h + row(p); }).join('') + '</ul>' : ''}</section>`;
     }).join('');
     box.querySelectorAll('canvas[data-s]').forEach((cv) => { const c = cat(cv.dataset.s), y = c.pearls.reduce((s, p) => s + p.y, 0) / c.pearls.length, w = 150, h = w * cv.height / cv.width; glass.render(cv, { x: 70, y: y - h / 2, z: cv.width / w }, cv.width, cv.height, 3); });
   }

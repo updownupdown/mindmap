@@ -2,6 +2,8 @@
 // thing being read in another. On a phone the reading pane covers the map; on a wide screen they sit side by side.
 import { D, load, pearl, written } from './data.js';
 import { glass } from './glass.js';
+import { aura } from './aura.js';
+import * as store from './store.js';
 import { $, mark, toast, wide } from './ui.js';
 import * as map from './map.js';
 import { showPearl } from './pearl.js';
@@ -37,12 +39,14 @@ function route() {
     else { document.title = `${rest.replace(/_/g, ' ')} | Mindmap`; cleanup = showReader(page, rest); }
     if (!first) page.focus({ preventScroll: true });
   }
+  if (!reading) aura.set(pearl(store.last()), false);
+  aura.run(!!reading || wide());
   map.awake(!reading || wide());
   first = false;
 }
 
 function welcome() {
-  page.innerHTML = `<div class="welcome">${mark(72)}<h1>Pick a pebble</h1><p>Each one is an idea worth knowing. ${written().length < D.pearls.length ? `The ${written().length} brighter ones are ready to read.` : 'Read one, collect it, and it lights up.'}</p></div>`;
+  page.innerHTML = `<div class="welcome">${mark(72)}<h1>Pick a pebble</h1><p>Each one is an idea worth knowing. ${written().length < D.pearls.length ? `${written().length} are ready to read so far.` : 'Read one, collect it, and it lights up.'}</p></div>`;
 }
 
 addEventListener('hashchange', route);
@@ -52,7 +56,7 @@ $('#map').addEventListener('click', (e) => { const a = e.target.closest('[data-v
 let from = 0;
 page.addEventListener('scroll', () => { const y = page.scrollTop, end = y + page.clientHeight > page.scrollHeight - 160; if (Math.abs(y - from) < 8 && !end) return; page.classList.toggle('down', y > from && y > 120 && !end); from = y; }, { passive: true });
 let was = wide();
-addEventListener('resize', () => { if (wide() !== was) { was = wide(); if (!document.body.classList.contains('reading')) { if (was) welcome(); else page.innerHTML = ''; } map.awake(!document.body.classList.contains('reading') || was); } });
+addEventListener('resize', () => { if (wide() !== was) { was = wide(); if (!document.body.classList.contains('reading')) { if (was) welcome(); else page.innerHTML = ''; } map.awake(!document.body.classList.contains('reading') || was); aura.run(document.body.classList.contains('reading') || was); } });
 
 // ---------- Updates ----------
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.search === '?offline')) {
@@ -70,6 +74,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
 
 // ---------- Start ----------
 load().then(() => glass.load()).then(() => {
+  aura.start($('#aura'), page);
   map.start($('#map'));
   route();
 }).catch((err) => {
