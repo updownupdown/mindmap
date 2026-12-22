@@ -1,0 +1,105 @@
+{
+ "sunflower.jpg": {
+  "file": "Helianthus whorl.jpg",
+  "width": 1100,
+  "w": 1100,
+  "h": 825,
+  "by": "L. Shyamal",
+  "licence": "CC BY-SA 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Helianthus_whorl.jpg",
+  "about": "Helianthus flower, Bannerghatta Bangalore"
+ },
+ "snow-map.jpg": {
+  "file": "Snow-cholera-map-1.jpg",
+  "width": 1600,
+  "w": 1600,
+  "h": 1501,
+  "by": "John Snow",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg",
+  "about": "Original map made by John Snow in 1854. Cholera cases are highlighted in black, showing the clusters of cholera cases (indicated by stacked rectangles) in the London epidemic of 1854. The map was created in order to better understand the pattern of cholera spread in the 1854 Broad Street cholera out"
+ },
+ "broad-street-pump.jpg": {
+  "file": "John Snow memorial and pub.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 1333,
+  "by": "Justinc",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Snow_memorial_and_pub.jpg",
+  "about": "John Snow memorial and pub on Broadwick Street , Soho , London. The replica pump has since been moved next to the pub."
+ },
+ "clever-hans.jpg": {
+  "file": "CleverHans.jpg",
+  "width": 1100,
+  "w": 1100,
+  "h": 738,
+  "by": "Karl Krall",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:CleverHans.jpg",
+  "about": "Schillings is presenting Clever Hans to the audience"
+ },
+ "clever-hans-2.jpg": {
+  "file": "Osten und Hans.jpg",
+  "width": 1100,
+  "w": 1100,
+  "h": 658,
+  "by": "Unknown author Unknown author",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Osten_und_Hans.jpg",
+  "about": "Wilhelm von Osten and Clever Hans"
+ },
+ "gateway-arch.jpg": {
+  "file": "Gateway Arch - St. Louis - Missouri.jpg",
+  "missing": true
+ },
+ "casa-mila.jpg": {
+  "file": "LaPedreraParabola.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 1500,
+  "by": "Diseño de Antoni Gaudí i Cornet . Foto de Error .",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:LaPedreraParabola.jpg",
+  "about": "Casa Milà , Barcelona ."
+ },
+ "hanging-chain.jpg": {
+  "file": "Kette Kettenkurve Catenary 2008 PD.JPG",
+  "width": 1000,
+  "w": 1000,
+  "h": 750,
+  "by": "Kamel15",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kette_Kettenkurve_Catenary_2008_PD.JPG",
+  "about": "Kette Kettenkurve Catenary"
+ },
+ "gaudi-model.jpg": {
+  "file": "Maqueta funicular.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 1333,
+  "by": "Canaan",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maqueta_funicular.jpg",
+  "about": "Maqueta polifunicular, Antoni Gaudí, Museo de la Sagrada Familia"
+ },
+ "deep-field.jpg": {
+  "file": "Hubble ultra deep field high rez edit1.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 1000,
+  "by": "NASA and the European Space Agency. Edited by Noodle snacks",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field_high_rez_edit1.jpg",
+  "about": "The Hubble Ultra Deep Field , is an image of a small region of space in the constellation Fornax, composited from Hubble Space Telescope data accumulated over a period from September 3, 2003 through January 16, 2004. The patch of sky in which the galaxies reside was chosen because it had a low densi"
+ }
+}
