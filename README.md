@@ -17,7 +17,7 @@ There's no build step for the app: plain HTML, CSS and JavaScript modules.
 | `data/bench.txt` | Spare ideas that didn't make the first 250 |
 | `tools/build.py` | Cuts the pebbles to fit, and writes `data/pearls.json` |
 | `tools/icons.mjs` | Draws the logo and the app icons with the app's own glass (needs Playwright) |
-| `app/` | The app itself. `app/shader.js` holds the program that lights the glass |
+| `app/` | The app itself. `app/shader.js` holds the programs that light the glass, and `app/aura.js` the faint light behind whatever is being read |
 
 ## Add or write a pearl
 

@@ -8,6 +8,7 @@
 //   <div data-near="id, id, id">     the pearls to suggest at the end
 import { D, INK, HUE, cat, near, pearl } from './data.js';
 import { glass, Clock, fit } from './glass.js';
+import { aura } from './aura.js';
 import * as store from './store.js';
 import { $, CAT, ICON, esc } from './ui.js';
 import { prefs } from './prefs.js';
@@ -16,6 +17,23 @@ import { slug } from './wiki.js';
 
 let credits = null;
 const getCredits = () => (credits ||= fetch('./photos/credits.json').then((r) => r.json()).catch(() => ({})));
+
+/** Living windows onto the glass around a pearl. panes: [canvas, zoom] pairs, each filling its parent. */
+export function scene(page, p, panes) {
+  const seen = new Set();
+  const draw = (cv, t, zoom) => {
+    const w = cv.parentNode.clientWidth, h = cv.parentNode.clientHeight; if (!w) return;
+    fit(cv, w, h);
+    const z = Math.max(zoom, w / (D.w * 1.02)), x = Math.min(Math.max(p.x - w / 2 / z, -6), Math.max(-6, D.w + 6 - w / z));
+    glass.paint(cv, { x, y: p.y - h / 2 / z, z }, w, h, t, { pick: store.has(p.id) ? null : p });
+  };
+  const clock = new Clock((t) => panes.forEach(([cv, zoom]) => { if (seen.has(cv)) draw(cv, t, zoom); })), wake = () => { if (seen.size) clock.wake(); };
+  const eye = new IntersectionObserver((es) => { es.forEach((e) => (e.isIntersecting ? seen.add(e.target.firstChild) : seen.delete(e.target.firstChild))); wake(); }, { root: page });
+  panes.forEach(([cv]) => eye.observe(cv.parentNode));
+  const ro = new ResizeObserver(wake); ro.observe(page);
+  page.addEventListener('scroll', wake, { passive: true });
+  return { wake, end() { clock.end(); eye.disconnect(); ro.disconnect(); page.removeEventListener('scroll', wake); } };
+}
 
 export function showPearl(page, p) {
   const c = cat(p.a), ends = []; let gone = false;
@@ -36,20 +54,14 @@ export function showPearl(page, p) {
   $('.back', page).onclick = () => back('#/');
 
   // The pebble among its neighbours, large at the top and again at the end where it is collected.
-  const hero = $('.hero canvas', page), pane = $('.window canvas', page), seen = new Set();
-  const draw = (cv, box, t, zoom) => { const w = box.clientWidth, h = box.clientHeight; if (!w) return; fit(cv, w, h); const z = Math.max(zoom, w / (D.w * 1.02)); const x = Math.min(Math.max(p.x - w / 2 / z, -6), Math.max(-6, D.w + 6 - w / z)); glass.paint(cv, { x, y: p.y - h / 2 / z, z }, w, h, t, { pick: store.has(p.id) ? null : p }); };
-  const clock = new Clock((t) => { if (seen.has(hero)) draw(hero, hero.parentNode, t, 1.9); if (seen.has(pane)) draw(pane, pane.parentNode, t, 1.7); });
-  const eye = new IntersectionObserver((es) => { es.forEach((e) => (e.isIntersecting ? seen.add(e.target.firstChild) : seen.delete(e.target.firstChild))); if (seen.size) clock.wake(); }, { root: page });
-  eye.observe(hero.parentNode); eye.observe(pane.parentNode);
-  const wake = () => { if (seen.size) clock.wake(); };
-  page.addEventListener('scroll', wake, { passive: true });
-  const ro = new ResizeObserver(wake); ro.observe(page);
+  const view = scene(page, p, [[$('.hero canvas', page), 1.9], [$('.window canvas', page), 1.7]]), wake = view.wake;
+  aura.set(p, store.has(p.id));
 
   const btn = $('[data-collect]', page);
   const label = () => { if (!btn) return; const on = store.has(p.id); btn.innerHTML = on ? `${ICON.check}Collected` : 'Collect'; btn.setAttribute('aria-pressed', String(on)); };
   label();
-  if (btn) btn.onclick = () => { const on = !store.has(p.id); store.collect(p.id, on); if (on && prefs.buzz) navigator.vibrate?.(18); label(); clock.wake(); };
-  ends.push(() => clock.end(), () => eye.disconnect(), () => ro.disconnect(), () => page.removeEventListener('scroll', wake), store.onChange(() => { label(); wake(); }));
+  if (btn) btn.onclick = () => { const on = !store.has(p.id); store.collect(p.id, on); if (on && prefs.buzz) navigator.vibrate?.(18); label(); wake(); };
+  ends.push(view.end, store.onChange(() => { label(); aura.set(p, store.has(p.id)); wake(); }));
 
   const finish = (ids) => {
     const list = (ids?.length ? ids : near(p));
@@ -65,6 +77,7 @@ export function showPearl(page, p) {
     text.innerHTML = html;
     text.querySelectorAll('[data-wiki]').forEach((a) => { a.href = `#/read/${slug(a.dataset.wiki)}`; });
     text.querySelectorAll('[data-pearl]').forEach((a) => { const q = pearl(a.dataset.pearl); if (q) { a.href = `#/p/${q.id}`; a.style.color = INK[q.a]; } });
+    text.querySelectorAll('figure > img').forEach((im) => { const pane = document.createElement('span'); pane.className = 'pane'; im.replaceWith(pane); pane.append(im); });
     text.querySelectorAll('.guess').forEach(guess);
     text.querySelectorAll('.window-pan').forEach(pan);
     text.querySelectorAll('[data-demo]').forEach((box) => {

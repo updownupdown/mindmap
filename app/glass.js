@@ -4,7 +4,7 @@
 import { D, HUE } from './data.js';
 import * as store from './store.js';
 import { still } from './ui.js';
-import { VERT, FRAG } from './shader.js';
+import { VERT, FRAG, GROUND_VERT, GROUND_FRAG, AURA_FRAG } from './shader.js';
 import { prefs } from './prefs.js';
 
 const SEC = { B: '#FF8A3D', D: '#FFC23A', P: '#FF6E3A', F: '#4FB84A', L: '#1FA7A0', W: '#2D7BE8', T: '#7FC4C9', N: '#25B4E6', C: '#C04BE0', A: '#7A46F0', M: '#FF7A5C', E: '#8E6A8F' };
@@ -37,9 +37,9 @@ function noise(n = 256, cells = 32) {
   return px;
 }
 
-const DARK = 0, READY = 0.45, LIT = 1;
+const DARK = 0, READY = 0.2, LIT = 1;
 const PACE = { still: 0.5, slow: 0.5, lively: 1 }; // how fast the light drifts
-const DIM = { dim: 0.04, soft: 0.075, bright: 0.17 }; // how much light an unlit pebble lets through
+const DIM = { dim: 0.045, soft: 0.085, bright: 0.17 }; // how much light an unlit pebble lets through
 const levelOf = (p) => (store.has(p.id) ? LIT : p.written ? READY : DARK);
 
 export const glass = {
@@ -85,30 +85,60 @@ export const glass = {
     this.levels = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, this.levels); gl.bufferData(gl.ARRAY_BUFFER, n * 4, gl.DYNAMIC_DRAW);
     gl.enableVertexAttribArray(6); gl.vertexAttribPointer(6, 1, gl.FLOAT, false, 0, 0); gl.vertexAttribDivisor(6, 1);
     gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.enable(gl.SCISSOR_TEST);
-    const p = gl.createProgram();
-    for (const [type, src] of [[gl.VERTEX_SHADER, VERT], [gl.FRAGMENT_SHADER, FRAG(m)]]) { const h = gl.createShader(type); gl.shaderSource(h, src); gl.compileShader(h); gl.attachShader(p, h); if (!gl.getShaderParameter(h, gl.COMPILE_STATUS) && !gl.isContextLost()) throw new Error(gl.getShaderInfoLog(h)); }
+    // One column of colour for the ground: each height takes the colours of the pebbles around it.
+    const column = new Uint8Array(256 * 4), tones = D.pearls.map((p) => [p.y, num(HUE[p.a])]);
+    for (let k = 0; k < 256; k++) {
+      const y = (k + 0.5) / 256 * D.h, sum = [0, 0, 0]; let all = 1e-9;
+      for (const [at, c] of tones) { const f = Math.exp(-(((y - at) / 34) ** 2)); all += f; c.forEach((v, i) => { sum[i] += v * f; }); }
+      column.set([...sum.map((v) => 255 * v / all), 255], k * 4);
+    }
+    tex(2, 1, 256, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, column, gl.CLAMP_TO_EDGE, gl.LINEAR);
+    this.ground = this.program(GROUND_VERT, GROUND_FRAG, ['view', 'size', 'time', 'noise', 'hues', 'tall', 'from']);
+    gl.uniform1i(this.ground.u.noise, 1); gl.uniform1i(this.ground.u.hues, 2); gl.uniform1f(this.ground.u.tall, D.h);
+    this.back = this.program(GROUND_VERT, AURA_FRAG, ['view', 'size', 'time', 'noise', 'from', 'warm', 'one', 'two']);
+    gl.uniform1i(this.back.u.noise, 1);
+    this.stone = this.program(VERT, FRAG(m), ['view', 'size', 'time', 'edges', 'noise', 'only', 'px', 'from', 'dim', 'halo']);
+    gl.uniform1i(this.stone.u.edges, 0); gl.uniform1i(this.stone.u.noise, 1);
+  },
+  program(vert, frag, names) {
+    const gl = this.gl, p = gl.createProgram();
+    for (const [type, src] of [[gl.VERTEX_SHADER, vert], [gl.FRAGMENT_SHADER, frag]]) { const h = gl.createShader(type); gl.shaderSource(h, src); gl.compileShader(h); gl.attachShader(p, h); if (!gl.getShaderParameter(h, gl.COMPILE_STATUS) && !gl.isContextLost()) throw new Error(gl.getShaderInfoLog(h)); }
     gl.linkProgram(p); gl.useProgram(p);
-    this.u = {}; for (const k of ['view', 'size', 'time', 'edges', 'noise', 'only', 'px', 'from', 'dim']) this.u[k] = gl.getUniformLocation(p, k);
-    gl.uniform1i(this.u.edges, 0); gl.uniform1i(this.u.noise, 1);
+    return { p, u: Object.fromEntries(names.map((k) => [k, gl.getUniformLocation(p, k)])) };
   },
   /** Draws pebbles into a canvas's pixels. v: { x, y, z }, the stream point at the top left and the zoom.
    *  o.only: draw just this pebble. o.from: how far the page has scrolled, for the light's own slower drift.
-   *  o.strip: [top, bottom], the only part to redraw. */
+   *  o.strip: [top, bottom], the only part to redraw. o.bare: leave the ground plain. */
   render(cv, v, W, H, t, o = {}) {
-    const gl = this.gl, u = this.u, only = o.only ?? -1, dpr = Math.min(cv.width / W, only < 0 ? this.fine : 4), w = Math.round(W * dpr), h = Math.round(H * dpr), g = cv.getContext('2d');
+    const gl = this.gl, only = o.only ?? -1, dpr = Math.min(cv.width / W, only < 0 ? this.fine : 4), w = Math.round(W * dpr), h = Math.round(H * dpr), g = cv.getContext('2d');
     if (!gl || gl.isContextLost()) { this.plain(g, v, cv.width / W, only); return; }
-    if (this.cv.width < w || this.cv.height < h) { this.cv.width = Math.max(this.cv.width, w); this.cv.height = Math.max(this.cv.height, h); }
+    this.room(w, h);
     const y0 = o.strip ? Math.max(0, Math.floor(o.strip[0] * dpr)) : 0, y1 = o.strip ? Math.min(h, Math.ceil(o.strip[1] * dpr)) : h;
     gl.viewport(0, 0, w, h); gl.scissor(0, h - y1, w, y1 - y0); gl.clearColor(...num('#060708'), 1); gl.clear(gl.COLOR_BUFFER_BIT);
     gl.bindBuffer(gl.ARRAY_BUFFER, this.levels); gl.bufferSubData(gl.ARRAY_BUFFER, 0, this.level);
-    gl.uniform1i(u.only, only); gl.uniform1f(u.time, t * PACE[prefs.light]); gl.uniform3f(u.view, v.x, v.y, v.z); gl.uniform2f(u.size, W, H); gl.uniform1f(u.px, 1 / (v.z * dpr));
-    gl.uniform2f(u.from, v.x, o.from ?? v.y); gl.uniform1f(u.dim, DIM[prefs.unlit]);
-    gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, D.pearls.length);
+    const use = ({ p, u }) => { gl.useProgram(p); gl.uniform1f(u.time, t * PACE[prefs.light]); gl.uniform3f(u.view, v.x, v.y, v.z); gl.uniform2f(u.size, W, H); gl.uniform2f(u.from, v.x, o.from ?? v.y); return u; };
+    if (only < 0 && !o.bare) { use(this.ground); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); }
+    const u = use(this.stone);
+    gl.uniform1i(u.only, only); gl.uniform1f(u.px, 1 / (v.z * dpr)); gl.uniform1f(u.dim, DIM[prefs.unlit]);
+    for (const halo of only < 0 ? [1, 0] : [0]) { gl.uniform1i(u.halo, halo); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, D.pearls.length); }
     const k = cv.height / h;
     g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = o.strip ? 'source-over' : 'copy';
     g.drawImage(this.cv, 0, this.cv.height - h + y0, w, y1 - y0, 0, y0 * k, cv.width, (y1 - y0) * k);
     g.globalCompositeOperation = 'source-over';
   },
+  /** The light behind a page. two: its colours. */
+  aura(cv, two, { t, warm, scroll, unit }) {
+    const gl = this.gl, w = cv.width, h = cv.height, g = cv.getContext('2d');
+    if (!gl || gl.isContextLost()) { g.fillStyle = '#060708'; g.fillRect(0, 0, w, h); return; }
+    this.room(w, h);
+    const { p, u } = this.back;
+    gl.useProgram(p); gl.viewport(0, 0, w, h); gl.scissor(0, 0, w, h);
+    gl.uniform1f(u.time, t * PACE[prefs.light]); gl.uniform1f(u.warm, warm); gl.uniform3f(u.view, 0, scroll * 0.1, 1 / unit); gl.uniform2f(u.size, w, h); gl.uniform2f(u.from, 0, 0);
+    gl.uniform3f(u.one, ...num(two[0])); gl.uniform3f(u.two, ...num(two[1]));
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    g.drawImage(this.cv, 0, this.cv.height - h, w, h, 0, 0, w, h);
+  },
+  room(w, h) { if (this.cv.width < w || this.cv.height < h) { this.cv.width = Math.max(this.cv.width, w); this.cv.height = Math.max(this.cv.height, h); } },
   /** Without WebGL: plain coloured pebbles that hold still. */
   plain(g, v, dpr, only) {
     g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#060708'; g.fillRect(0, 0, g.canvas.width, g.canvas.height);
