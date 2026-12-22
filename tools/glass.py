@@ -103,13 +103,15 @@ def shape(poly, s, gap=GAP):
     return q, rr
 
 
-def outline(e, n=24):
+def outline(e, n=36):
     """How far the pebble's edge is from its centre, in n directions."""
     q, rr = shape(e['cell'], e['s']); t = np.arange(n) * 2 * np.pi / n; lo, hi = np.zeros(n), np.full(n, 80.)
     for _ in range(14):
         m = (lo + hi) / 2; out = distance(q, e['z'][0] + m * np.cos(t), e['z'][1] + m * np.sin(t)) > rr
         hi = np.where(out, m, hi); lo = np.where(out, lo, m)
-    return lo
+    # No edge is ever quite straight.
+    u = np.random.default_rng(seed(e['id'])).random(6) * 2 * np.pi; r = lo.mean()
+    return lo + r * (.026 * np.sin(2 * t + u[0]) + .022 * np.sin(3 * t + u[1]) + .016 * np.sin(5 * t + u[2]))
 
 
 def render(pieces, box, sc, ground=GROUND, bloom=(.13, .10), gap=GAP):
