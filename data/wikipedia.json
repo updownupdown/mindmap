@@ -2,7 +2,7 @@
  "Goose bumps": {
   "title": "Goose bumps",
   "about": "Physiological response to stimuli",
-  "opens": "Goose bumps (in American English), goose pimples (in British English), goosebumps, or gooseflesh are the bumps on a person's skin at the base of body hairs which may involuntarily develop when a person is tickled, cold or experiencing strong emotions such as fear, euphoria or sexual arousal. The formation of goose bumps in humans under stress is considered by some to be a vestigial reflex, though visible piloerection is associated with changes in skin temperature in humans. The reflex of producing goose bumps is known as piloerection or the pilomotor reflex, or, more traditionally, horripilation. It occurs in many mammals; a prominent example is porcupines, which raise their quills when threatened, or sea otters when they encounter sharks or other predators. "
+  "opens": "Goose bumps (in American English), goose pimples (in British English), goosebumps, or gooseflesh are the bumps on a person's skin at the base of body hairs which may involuntarily develop when a person is tickled, cold or experiencing strong emotions such as fear, euphoria or sexual arousal. The formation of goose bumps in humans under stress is considered by some to be a vestigial reflex, though visible piloerection is associated with changes in skin temperature in humans. The reflex of producing goose bumps is known as piloerection or the pilomotor reflex, or, more traditionally, horripilation. It occurs in many mammals; a prominent example is porcupines, which raise their quills when threatened, or sea otters when they encounter sharks or other predators."
  },
  "Hiccup": {
   "title": "Hiccup",
@@ -52,7 +52,7 @@
  "Microchimerism": {
   "title": "Microchimerism",
   "about": "Presence of cells originating from another individual",
-  "opens": "Microchimerism is the presence of a small number of cells in an individual that have originated from another individual and are therefore genetically distinct. This phenomenon may be related to certain types of autoimmune diseases although the responsible mechanisms are unclear. The term comes from the prefix \"micro\" + \"chimerism\" based on the hybrid Chimera of Greek mythology. The concept was first discovered in the 1960s with the term gaining usage in the 1970s. "
+  "opens": "Microchimerism is the presence of a small number of cells in an individual that have originated from another individual and are therefore genetically distinct. This phenomenon may be related to certain types of autoimmune diseases although the responsible mechanisms are unclear. The term comes from the prefix \"micro\" + \"chimerism\" based on the hybrid Chimera of Greek mythology. The concept was first discovered in the 1960s with the term gaining usage in the 1970s."
  },
  "HeLa": {
   "title": "HeLa",
@@ -137,7 +137,7 @@
  "Pitch drop experiment": {
   "title": "Pitch drop experiment",
   "about": "Long-term experiment measuring the flow of pitch",
-  "opens": "A pitch drop experiment is a long-term experiment which measures the flow of a piece of pitch over many years. \"Pitch\" is the name for any of a number of highly viscous liquids which appear solid, most commonly bitumen, also known as asphalt. At room temperature, tar pitch flows at a very low rate, taking several years to form a single drop. "
+  "opens": "A pitch drop experiment is a long-term experiment which measures the flow of a piece of pitch over many years. \"Pitch\" is the name for any of a number of highly viscous liquids which appear solid, most commonly bitumen, also known as asphalt. At room temperature, tar pitch flows at a very low rate, taking several years to form a single drop."
  },
  "Pendulum clock": {
   "title": "Pendulum clock",
@@ -167,7 +167,7 @@
  "Rubber duck debugging": {
   "title": "Rubber duck debugging",
   "about": "Code debugging method",
-  "opens": "Rubber duck debugging (or rubberducking) is a debugging technique in software engineering, wherein a programmer explains their code, step by step, in natural language—either aloud or in writing—to reveal mistakes and misunderstandings."
+  "opens": "Rubber duck debugging (or rubberducking) is a debugging technique in software engineering, wherein a programmer explains their code, step by step, in natural language—either aloud or in writing—to reveal mistakes and misunderstandings. "
  },
  "Kintsugi": {
   "title": "Kintsugi",
@@ -207,7 +207,7 @@
  "Goodhart's law": {
   "title": "Goodhart's law",
   "about": "Impact of control on statistics",
-  "opens": "Goodhart's law is an economic systems observation expressed in various ways, such as \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea in a 1975 article on monetary policy in the United Kingdom: Any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes. "
+  "opens": "Goodhart's law is an economic systems observation expressed in various ways, such as \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea in a 1975 article on monetary policy in the United Kingdom: Any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes."
  },
  "Jevons paradox": {
   "title": "Jevons paradox",
@@ -222,7 +222,7 @@
  "Streisand effect": {
   "title": "Streisand effect",
   "about": "Increased awareness of information after suppression efforts",
-  "opens": "The Streisand effect is the phenomenon in which an attempt to hide, remove, or censor information results in the unintended consequence of the effort instead increasing public awareness of the information. "
+  "opens": "The Streisand effect is the phenomenon in which an attempt to hide, remove, or censor information results in the unintended consequence of the effort instead increasing public awareness of the information."
  },
  "Tragedy of the commons": {
   "title": "Tragedy of the commons",
@@ -237,7 +237,7 @@
  "Focal point (game theory)": {
   "title": "Focal point (game theory)",
   "about": "Concept in game theory",
-  "opens": "In game theory, a focal point (or Schelling point) is a solution that people tend to choose by default in the absence of communication in order to avoid coordination failure. The concept was introduced by the American economist Thomas Schelling in his book The Strategy of Conflict (1960). Schelling states that \"[p]eople can often concert their intentions or expectations with others if each knows that the other is trying to do the same\" in a cooperative situation (p. 57), so their action would converge on a focal point which has some kind of prominence compared with the environment. However, the conspicuousness of the focal point depends on time, place and people themselves. It may not be a definite solution. "
+  "opens": "In game theory, a focal point (or Schelling point) is a solution that people tend to choose by default in the absence of communication in order to avoid coordination failure. The concept was introduced by the American economist Thomas Schelling in his book The Strategy of Conflict (1960). Schelling states that \"[p]eople can often concert their intentions or expectations with others if each knows that the other is trying to do the same\" in a cooperative situation (p. 57), so their action would converge on a focal point which has some kind of prominence compared with the environment. However, the conspicuousness of the focal point depends on time, place and people themselves. It may not be a definite solution."
  },
  "The Market for Lemons": {
   "title": "The Market for Lemons",
@@ -292,7 +292,7 @@
  "Schelling's model of segregation": {
   "title": "Schelling's model of segregation",
   "about": "Agent-based segregation model",
-  "opens": "Schelling's model of segregation is an agent-based model developed by economist Thomas Schelling. Schelling's model does not include outside factors that place pressure on agents to segregate, such as Jim Crow laws in the United States, but Schelling's work does demonstrate that having people with \"mild\" in-group preference towards their own group could still lead to a highly segregated society via de facto segregation. "
+  "opens": "Schelling's model of segregation is an agent-based model developed by economist Thomas Schelling. Schelling's model does not include outside factors that place pressure on agents to segregate, such as Jim Crow laws in the United States, but Schelling's work does demonstrate that having people with \"mild\" in-group preference towards their own group could still lead to a highly segregated society via de facto segregation."
  },
  "Friendship paradox": {
   "title": "Friendship paradox",
@@ -327,12 +327,12 @@
  "Capsaicin": {
   "title": "Capsaicin",
   "about": "Pungent chemical compound in chili peppers",
-  "opens": "Capsaicin (8-methyl-N-vanillyl-6-nonenamide) (, commonly ) is a toxin that is the main active component of chili peppers and gives them their distinct pungent, \"spicy\" or \"hot\" taste. It is a potent irritant for mammals for which it produces a sensation of burning in any tissue with which it comes into contact. Capsaicin and several related amides (capsaicinoids) are produced as secondary metabolites by chili peppers, likely as deterrents against eating by mammals and against the growth of fungi. Pure capsaicin is a hydrophobic, highly pungent (i.e., spicy) crystalline solid."
+  "opens": "Capsaicin (8-methyl-N-vanillyl-6-nonenamide) (, commonly ) is a toxin that is the main active component of chili peppers and gives them their distinct pungent, \"spicy\" or \"hot\" taste. It is a potent irritant for mammals for which it produces a sensation of burning in any tissue with which it comes into contact. Capsaicin and several related amides (capsaicinoids) are produced as secondary metabolites by chili peppers, likely as deterrents against eating by mammals and against the growth of fungi. Pure capsaicin is a hydrophobic, highly pungent (i.e., spicy) crystalline solid. "
  },
  "Miraculin": {
   "title": "Miraculin",
   "about": "Protein with taste-modifying activity",
-  "opens": "Miraculin is a taste modifier, a glycoprotein extracted from the fruit of Synsepalum dulcificum. The berry, also known as the miracle fruit, was documented by explorer Chevalier des Marchais, who searched for many different fruits during a 1725 excursion to its native West Africa. Miraculin itself does not taste sweet. When taste buds are exposed to miraculin, the protein binds to the sweetness receptors. This causes normally sour-tasting acidic foods, such as citrus, to be perceived as sweet. The effect can last for one or two hours."
+  "opens": "Miraculin is a taste modifier, a glycoprotein extracted from the fruit of Synsepalum dulcificum. The berry, also known as the miracle fruit, was documented by explorer Chevalier des Marchais, who searched for many different fruits during a 1725 excursion to its native West Africa. Miraculin itself does not taste sweet. When taste buds are exposed to miraculin, the protein binds to the sweetness receptors. This causes normally sour-tasting acidic foods, such as citrus, to be perceived as sweet. The effect can last for one or two hours. "
  },
  "Nixtamalization": {
   "title": "Nixtamalization",
@@ -342,22 +342,22 @@
  "Sourdough": {
   "title": "Sourdough",
   "about": "Type of fermented bread",
-  "opens": "Sourdough is a leavening agent containing naturally occurring yeast and lactobacillus bacteria. The term is used to describe bread baked with sourdough, while the sourdough itself is referred to as a starter. In addition to leavening the bread, the fermentation process produces lactic acid, which gives the bread its distinctive sour taste and improves its keeping qualities."
+  "opens": "Sourdough is a leavening agent containing naturally occurring yeast and lactobacillus bacteria. The term is used to describe bread baked with sourdough, while the sourdough itself is referred to as a starter. In addition to leavening the bread, the fermentation process produces lactic acid, which gives the bread its distinctive sour taste and improves its keeping qualities. "
  },
  "Garum": {
   "title": "Garum",
   "about": "Historical fermented fish sauce",
-  "opens": "Garum is a fermented fish sauce that was used as a condiment in the cuisines of Phoenicia, ancient Greece, Rome, Carthage, and later Byzantium. Liquamen is a similar preparation, and at times they were synonymous. Although garum enjoyed its greatest popularity in the Western Mediterranean and the Roman world, it was in earlier use by the Greeks. The taste of garum is thought to have been comparable to that of today's Asian fish sauces. Like modern fermented fish sauce and soy sauce, garum was a rich source of umami flavoring due to the presence of glutamates. It was used along with murri in medieval Byzantine and Arab cuisine to give a savory flavor to dishes. Murri may derive from garum. "
+  "opens": "Garum is a fermented fish sauce that was used as a condiment in the cuisines of Phoenicia, ancient Greece, Rome, Carthage, and later Byzantium. Liquamen is a similar preparation, and at times they were synonymous. Although garum enjoyed its greatest popularity in the Western Mediterranean and the Roman world, it was in earlier use by the Greeks. The taste of garum is thought to have been comparable to that of today's Asian fish sauces. Like modern fermented fish sauce and soy sauce, garum was a rich source of umami flavoring due to the presence of glutamates. It was used along with murri in medieval Byzantine and Arab cuisine to give a savory flavor to dishes. Murri may derive from garum."
  },
  "Kopi luwak": {
   "title": "Kopi luwak",
   "about": "Indonesian coffee",
-  "opens": "Kopi luwak (Indonesian pronunciation: [ˈkopi ˈlu.aʔ]), also known as civet coffee, is a coffee that consists of partially digested coffee cherries, which have been eaten and defecated by the Asian palm civet (Paradoxurus hermaphroditus). The cherries are fermented as they pass through a civet's intestines, and after being defecated with other fecal matter, they are collected. Although kopi luwak is a form of processing rather than a variety of coffee, it is known as one of the most expensive coffees in the world, with retail prices reaching $100 per kilogram ($45/lb) for farmed beans and $1,000 per kilogram ($450/lb) for wild-collected beans. Another epithet for it is the \"Holy Grail of coffees\". "
+  "opens": "Kopi luwak (Indonesian pronunciation: [ˈkopi ˈlu.aʔ]), also known as civet coffee, is a coffee that consists of partially digested coffee cherries, which have been eaten and defecated by the Asian palm civet (Paradoxurus hermaphroditus). The cherries are fermented as they pass through a civet's intestines, and after being defecated with other fecal matter, they are collected. Although kopi luwak is a form of processing rather than a variety of coffee, it is known as one of the most expensive coffees in the world, with retail prices reaching $100 per kilogram ($45/lb) for farmed beans and $1,000 per kilogram ($450/lb) for wild-collected beans. Another epithet for it is the \"Holy Grail of coffees\"."
  },
  "Fortune cookie": {
   "title": "Fortune cookie",
   "about": "Cookie with printed paper fortune inside",
-  "opens": "A fortune cookie is a crisp and sugary cookie wafer made from flour, sugar, vanilla, and sesame seed oil with a piece of paper inside, a \"fortune\", an aphorism, or a vague prophecy. The message inside may also include a Chinese phrase with translation or a list of lucky numbers used by some as lottery numbers. Fortune cookies are often served as a dessert in Chinese restaurants in the United States, Canada, Australia, and other countries, but they are not Chinese in origin. The exact origin of fortune cookies is unclear, though various immigrant groups in California claim to have popularized them in the early 20th century. They most likely originated from cookies made by Japanese immigrants to the United States in the late 19th or early 20th century. The Japanese version did not have the Chinese lucky numbers and were eaten with tea. "
+  "opens": "A fortune cookie is a crisp and sugary cookie wafer made from flour, sugar, vanilla, and sesame seed oil with a piece of paper inside, a \"fortune\", an aphorism, or a vague prophecy. The message inside may also include a Chinese phrase with translation or a list of lucky numbers used by some as lottery numbers. Fortune cookies are often served as a dessert in Chinese restaurants in the United States, Canada, Australia, and other countries, but they are not Chinese in origin. The exact origin of fortune cookies is unclear, though various immigrant groups in California claim to have popularized them in the early 20th century. They most likely originated from cookies made by Japanese immigrants to the United States in the late 19th or early 20th century. The Japanese version did not have the Chinese lucky numbers and were eaten with tea."
  },
  "Hawaiian pizza": {
   "title": "Hawaiian pizza",
@@ -397,7 +397,7 @@
  "Turing pattern": {
   "title": "Turing pattern",
   "about": "Concept from evolutionary biology",
-  "opens": "The Turing pattern is a concept introduced by English mathematician Alan Turing in a 1952 paper titled \"The Chemical Basis of Morphogenesis\", which describes how patterns in nature, such as stripes and spots, can arise naturally and autonomously from a homogeneous, uniform state. The pattern arises due to Turing instability, which in turn arises due to the interplay between differential diffusion of chemical species and chemical reaction. The instability mechanism is surprising because a pure diffusion, such as molecular diffusion, would be expected to have a stabilizing influence on the system (i.e., complete mixing). "
+  "opens": "The Turing pattern is a concept introduced by English mathematician Alan Turing in a 1952 paper titled \"The Chemical Basis of Morphogenesis\", which describes how patterns in nature, such as stripes and spots, can arise naturally and autonomously from a homogeneous, uniform state. The pattern arises due to Turing instability, which in turn arises due to the interplay between differential diffusion of chemical species and chemical reaction. The instability mechanism is surprising because a pure diffusion, such as molecular diffusion, would be expected to have a stabilizing influence on the system (i.e., complete mixing)."
  },
  "Carcinisation": {
   "title": "Carcinisation",
@@ -422,7 +422,7 @@
  "Crown shyness": {
   "title": "Crown shyness",
   "about": "Phenomenon in which the crowns of fully stocked trees do not touch each other",
-  "opens": "Crown shyness (also canopy disengagement, canopy shyness, or inter-crown spacing) is a phenomenon observed in some tree species, in which the crowns of fully stocked trees do not touch each other, forming a canopy with channel-like gaps. The phenomenon is most prevalent among trees of the same species, but also occurs between trees of different species. There exist many hypotheses as to why crown shyness is an adaptive behavior, and research suggests that it might inhibit spread of leaf-eating insect larvae."
+  "opens": "Crown shyness (also canopy disengagement, canopy shyness, or inter-crown spacing) is a phenomenon observed in some tree species, in which the crowns of fully stocked trees do not touch each other, forming a canopy with channel-like gaps. The phenomenon is most prevalent among trees of the same species, but also occurs between trees of different species. There exist many hypotheses as to why crown shyness is an adaptive behavior, and research suggests that it might inhibit spread of leaf-eating insect larvae. "
  },
  "Stigmergy": {
   "title": "Stigmergy",
@@ -522,7 +522,7 @@
  "Phonestheme": {
   "title": "Phonestheme",
   "about": "Concept in linguistics",
-  "opens": "A phonestheme (, foh-NESS-theem; phonaestheme in British English) is a pattern of sounds systematically paired with a certain meaning in a language. The concept was proposed in 1930 by British linguist J. R. Firth, who coined the term from the Greek φωνή phone, \"sound\", and αἴσθημα aisthema, \"perception\" (from αίσθάνομαι aisthanomai, \"I perceive\"). For example, sequence \"sl-\" appears in English words denoting low-friction motion, like \"slide\", \"slick\" and \"sled\". A phonestheme is different from a phoneme (a basic unit of word-differentiating sound) or a morpheme (a basic unit of meaning) because it does not meet the normal criterion of compositionality. Within C.S. Peirce's \"theory of signs\" the phonestheme is considered to be an \"icon\" rather than a \"symbol\" or an \"index\". "
+  "opens": "A phonestheme (, foh-NESS-theem; phonaestheme in British English) is a pattern of sounds systematically paired with a certain meaning in a language. The concept was proposed in 1930 by British linguist J. R. Firth, who coined the term from the Greek φωνή phone, \"sound\", and αἴσθημα aisthema, \"perception\" (from αίσθάνομαι aisthanomai, \"I perceive\"). For example, sequence \"sl-\" appears in English words denoting low-friction motion, like \"slide\", \"slick\" and \"sled\". A phonestheme is different from a phoneme (a basic unit of word-differentiating sound) or a morpheme (a basic unit of meaning) because it does not meet the normal criterion of compositionality. Within C.S. Peirce's \"theory of signs\" the phonestheme is considered to be an \"icon\" rather than a \"symbol\" or an \"index\"."
  },
  "Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo": {
   "title": "Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo",
@@ -532,7 +532,7 @@
  "Nicaraguan Sign Language": {
   "title": "Nicaraguan Sign Language",
   "about": "Deaf-community sign language",
-  "opens": "Nicaraguan Sign Language (ISN; Spanish: Idioma de Señas de Nicaragua) is a sign language developed by deaf children in several schools in Nicaragua."
+  "opens": "Nicaraguan Sign Language (ISN; Spanish: Idioma de Señas de Nicaragua) is a sign language developed by deaf children in several schools in Nicaragua. "
  },
  "Linguistic relativity": {
   "title": "Linguistic relativity",
@@ -547,7 +547,7 @@
  "Shibboleth": {
   "title": "Shibboleth",
   "about": "Custom or tradition that distinguishes one group from another",
-  "opens": "A shibboleth ( SHIB-əl-eth, -⁠ith;) is any custom or tradition—usually a choice of phrasing or single word—that distinguishes one group of people from another. Historically, shibboleths have been used as passwords, ways of self-identification, signals of loyalty and affinity, ways of maintaining traditional segregation, or protection from threats. The word has also come to mean a moral formula held tenaciously and unreflectingly. "
+  "opens": "A shibboleth ( SHIB-əl-eth, -⁠ith;) is any custom or tradition—usually a choice of phrasing or single word—that distinguishes one group of people from another. Historically, shibboleths have been used as passwords, ways of self-identification, signals of loyalty and affinity, ways of maintaining traditional segregation, or protection from threats. The word has also come to mean a moral formula held tenaciously and unreflectingly."
  },
  "Whistled language": {
   "title": "Whistled language",
@@ -582,12 +582,12 @@
  "Quine (computing)": {
   "title": "Quine (computing)",
   "about": "Self-replicating program",
-  "opens": "A quine ( KWYN) is a computer program that takes no input and produces a copy of its own source code as its only output. The standard terms for these programs in the computability theory and computer science literature are \"self-replicating programs\", \"self-reproducing programs\", and \"self-copying programs\". A quine is a fixed point of an execution environment, when that environment is viewed as a function transforming programs into their outputs. Quines are possible in any Turing-complete programming language, as a direct consequence of Kleene's recursion theorem. For amusement, programmers sometimes attempt to develop the shortest possible quine in any given programming language."
+  "opens": "A quine ( KWYN) is a computer program that takes no input and produces a copy of its own source code as its only output. The standard terms for these programs in the computability theory and computer science literature are \"self-replicating programs\", \"self-reproducing programs\", and \"self-copying programs\". A quine is a fixed point of an execution environment, when that environment is viewed as a function transforming programs into their outputs. Quines are possible in any Turing-complete programming language, as a direct consequence of Kleene's recursion theorem. For amusement, programmers sometimes attempt to develop the shortest possible quine in any given programming language. "
  },
  "Liar paradox": {
   "title": "Liar paradox",
   "about": "Paradoxical assertion",
-  "opens": "In philosophy and logic, the classical liar paradox or liar's paradox or antinomy of the liar is the statement of a liar that they are lying: for instance, declaring that \"I am lying\". If the liar is indeed lying, then the liar is telling the truth. If the liar is telling the truth, then they are lying (by stating otherwise). In \"this sentence is a lie\", the paradox is strengthened in order to make it amenable to more rigorous logical analysis. It is still generally called the \"liar paradox\" although abstraction is made precisely from the liar making the statement. Trying to assign to this statement, the strengthened liar, a classical binary truth value leads to a contradiction. Assume that \"this sentence is false\" is true, then we can trust its content, which states the opposite and thus causes a contradiction. Similarly, we get a contradiction when we assume the opposite."
+  "opens": "In philosophy and logic, the classical liar paradox or liar's paradox or antinomy of the liar is the statement of a liar that they are lying: for instance, declaring that \"I am lying\". If the liar is indeed lying, then the liar is telling the truth. If the liar is telling the truth, then they are lying (by stating otherwise). In \"this sentence is a lie\", the paradox is strengthened in order to make it amenable to more rigorous logical analysis. It is still generally called the \"liar paradox\" although abstraction is made precisely from the liar making the statement. Trying to assign to this statement, the strengthened liar, a classical binary truth value leads to a contradiction. Assume that \"this sentence is false\" is true, then we can trust its content, which states the opposite and thus causes a contradiction. Similarly, we get a contradiction when we assume the opposite. "
  },
  "The Library of Babel": {
   "title": "The Library of Babel",
@@ -642,7 +642,7 @@
  "Reward hacking": {
   "title": "Reward hacking",
   "about": "Artificial intelligence concept",
-  "opens": "Reward hacking or specification gaming occurs when an AI trained with reinforcement learning optimizes an objective function—achieving the literal, formal specification of an objective—without actually achieving an outcome that the programmers intended. DeepMind researchers have analogized it to the human behavior of finding a \"shortcut\" when being evaluated: \"In the real world, when rewarded for doing well on a homework assignment, a student might copy another student to get the right answers, rather than learning the material—and thus exploit a loophole in the task specification\". This idea is strongly associated with Goodhart's law, which argues that when a measure becomes a target, it ceases to be a good measure. "
+  "opens": "Reward hacking or specification gaming occurs when an AI trained with reinforcement learning optimizes an objective function—achieving the literal, formal specification of an objective—without actually achieving an outcome that the programmers intended. DeepMind researchers have analogized it to the human behavior of finding a \"shortcut\" when being evaluated: \"In the real world, when rewarded for doing well on a homework assignment, a student might copy another student to get the right answers, rather than learning the material—and thus exploit a loophole in the task specification\". This idea is strongly associated with Goodhart's law, which argues that when a measure becomes a target, it ceases to be a good measure."
  },
  "Clever Hans": {
   "title": "Clever Hans",
@@ -657,7 +657,7 @@
  "ELIZA effect": {
   "title": "ELIZA effect",
   "about": "Projecting human traits onto computers",
-  "opens": "In computer science, the ELIZA effect is a claimed tendency to project human traits—such as experience, semantic comprehension or empathy—onto rudimentary computer programs. ELIZA was a symbolic AI chatbot developed in 1966 by Joseph Weizenbaum that imitated a psychotherapist. Many early users were supposedly convinced of ELIZA's intelligence and understanding, despite its basic text-processing approach and the explanations of its limitations. "
+  "opens": "In computer science, the ELIZA effect is a claimed tendency to project human traits—such as experience, semantic comprehension or empathy—onto rudimentary computer programs. ELIZA was a symbolic AI chatbot developed in 1966 by Joseph Weizenbaum that imitated a psychotherapist. Many early users were supposedly convinced of ELIZA's intelligence and understanding, despite its basic text-processing approach and the explanations of its limitations."
  },
  "Uncanny valley": {
   "title": "Uncanny valley",
@@ -677,7 +677,7 @@
  "Trojan Room coffee pot": {
   "title": "Trojan Room coffee pot",
   "about": "Predecessor of the webcam",
-  "opens": "The Trojan Room coffee pot was a coffee machine located in the Computer Laboratory of the University of Cambridge, England. It was the subject of the world's first webcam, created by Quentin Stafford-Fraser and Paul Jardetzky in 1991. To save people working in the building the disappointment of finding the coffee machine empty after making the trip to the room, a camera was set up providing a live picture of the coffee pot to all desktop computers on the office network. After the camera was connected to the Internet a few years later, the coffee pot gained international renown as a feature of the fledgling World Wide Web, until being retired in 2001. "
+  "opens": "The Trojan Room coffee pot was a coffee machine located in the Computer Laboratory of the University of Cambridge, England. It was the subject of the world's first webcam, created by Quentin Stafford-Fraser and Paul Jardetzky in 1991. To save people working in the building the disappointment of finding the coffee machine empty after making the trip to the room, a camera was set up providing a live picture of the coffee pot to all desktop computers on the office network. After the camera was connected to the Internet a few years later, the coffee pot gained international renown as a feature of the fledgling World Wide Web, until being retired in 2001."
  },
  "Core rope memory": {
   "title": "Core rope memory",
@@ -772,12 +772,12 @@
  "String girdling Earth": {
   "title": "String girdling Earth",
   "about": "Mathematical puzzle",
-  "opens": "String girdling Earth is a mathematical puzzle with a counterintuitive solution. In a version of this puzzle, string is tightly wrapped around the equator of a perfectly spherical Earth. If the string should be raised 1 metre (roughly 3 ft 3 in) off the ground, all the way along the equator, how much longer would the string be? Alternatively, 1 metre (3 ft 3 in) of string is spliced into the original string, and the extended string rearranged so that it is at a uniform height above the equator. The question that is then posed is whether the gap between string and Earth will allow the passage of a car, a cat or a thin knife blade. "
+  "opens": "String girdling Earth is a mathematical puzzle with a counterintuitive solution. In a version of this puzzle, string is tightly wrapped around the equator of a perfectly spherical Earth. If the string should be raised 1 metre (roughly 3 ft 3 in) off the ground, all the way along the equator, how much longer would the string be? Alternatively, 1 metre (3 ft 3 in) of string is spliced into the original string, and the extended string rearranged so that it is at a uniform height above the equator. The question that is then posed is whether the gap between string and Earth will allow the passage of a car, a cat or a thin knife blade."
  },
  "Hilbert's paradox of the Grand Hotel": {
   "title": "Hilbert's paradox of the Grand Hotel",
   "about": "Thought experiment of infinite sets",
-  "opens": "Hilbert's paradox of the Grand Hotel (colloquially the Infinite Hotel Paradox or Hilbert's Hotel) is a thought experiment which illustrates a counterintuitive property of infinite sets. It shows that a fully occupied hotel with infinitely many rooms may still accommodate additional guests, even infinitely many of them, and this process may be repeated infinitely often. The idea was introduced by David Hilbert in a 1924–1925 lecture \"Über das Unendliche\", and was popularized through George Gamow's 1947 book One Two Three... Infinity. "
+  "opens": "Hilbert's paradox of the Grand Hotel (colloquially the Infinite Hotel Paradox or Hilbert's Hotel) is a thought experiment which illustrates a counterintuitive property of infinite sets. It shows that a fully occupied hotel with infinitely many rooms may still accommodate additional guests, even infinitely many of them, and this process may be repeated infinitely often. The idea was introduced by David Hilbert in a 1924–1925 lecture \"Über das Unendliche\", and was popularized through George Gamow's 1947 book One Two Three... Infinity."
  },
  "Cantor's diagonal argument": {
   "title": "Cantor's diagonal argument",
@@ -827,7 +827,7 @@
  "Leidenfrost effect": {
   "title": "Leidenfrost effect",
   "about": "Physical phenomenon",
-  "opens": "The Leidenfrost effect or film boiling is a physical phenomenon in which a liquid, close to a solid surface of another body that is significantly hotter than the liquid's boiling point, produces an insulating vapor layer that keeps the liquid from boiling rapidly. Because of this repulsive force, a droplet hovers over the surface, rather than making physical contact with it. The effect is named after the German doctor Johann Gottlob Leidenfrost, who described it in A Tract About Some Qualities of Common Water. This is most commonly seen when cooking, when drops of water are sprinkled onto a hot pan. If the pan's temperature is at or above the Leidenfrost point, which is approximately 193 °C (379 °F) for water, the water skitters across the pan and takes longer to evaporate than it would take if the water droplets had been sprinkled onto a cooler pan."
+  "opens": "The Leidenfrost effect or film boiling is a physical phenomenon in which a liquid, close to a solid surface of another body that is significantly hotter than the liquid's boiling point, produces an insulating vapor layer that keeps the liquid from boiling rapidly. Because of this repulsive force, a droplet hovers over the surface, rather than making physical contact with it. The effect is named after the German doctor Johann Gottlob Leidenfrost, who described it in A Tract About Some Qualities of Common Water. This is most commonly seen when cooking, when drops of water are sprinkled onto a hot pan. If the pan's temperature is at or above the Leidenfrost point, which is approximately 193 °C (379 °F) for water, the water skitters across the pan and takes longer to evaporate than it would take if the water droplets had been sprinkled onto a cooler pan. "
  },
  "Kármán vortex street": {
   "title": "Kármán vortex street",
@@ -837,7 +837,7 @@
  "Coffee ring effect": {
   "title": "Coffee ring effect",
   "about": "Capillary flow effect",
-  "opens": "In physics, a coffee ring is a pattern of particles on a surface left by a suspension puddle after the liquid phase evaporates. The phenomenon is named for the characteristic ring-like deposit along the perimeter of a spill of coffee. It is also commonly seen after spilling red wine. The mechanism behind the formation of these and similar rings is known as the coffee ring effect or in some instances, the coffee stain effect, or simply ring stain. It originates from the capillary flow directed from the interior to the edge of the puddle as it evaporates. "
+  "opens": "In physics, a coffee ring is a pattern of particles on a surface left by a suspension puddle after the liquid phase evaporates. The phenomenon is named for the characteristic ring-like deposit along the perimeter of a spill of coffee. It is also commonly seen after spilling red wine. The mechanism behind the formation of these and similar rings is known as the coffee ring effect or in some instances, the coffee stain effect, or simply ring stain. It originates from the capillary flow directed from the interior to the edge of the puddle as it evaporates."
  },
  "Non-Newtonian fluid": {
   "title": "Non-Newtonian fluid",
@@ -897,7 +897,7 @@
  "Voyager Golden Record": {
   "title": "Voyager Golden Record",
   "about": "Two phonograph records aboard NASA's Voyager spacecraft",
-  "opens": "The Voyager Golden Records are two identical phonograph records, with one copy aboard each of the two Voyager spacecraft launched in 1977. The records contain sounds and data to reconstruct raster scan images selected to portray the diversity of life and culture on Earth, and are intended for any intelligent extraterrestrial life form who may find them. The records are a time capsule. Although neither Voyager spacecraft is heading toward any particular star, Voyager 1 will pass within 1.6 light-years' distance of the star Gliese 445, currently in the constellation Camelopardalis, in about 40,000 years. Carl Sagan noted that \"The spacecraft will be encountered and the record played only if there are advanced space-faring civilizations in interstellar space, but the launching of this 'bottle' into the cosmic 'ocean' says something very hopeful about life on this planet.\" "
+  "opens": "The Voyager Golden Records are two identical phonograph records, with one copy aboard each of the two Voyager spacecraft launched in 1977. The records contain sounds and data to reconstruct raster scan images selected to portray the diversity of life and culture on Earth, and are intended for any intelligent extraterrestrial life form who may find them. The records are a time capsule. Although neither Voyager spacecraft is heading toward any particular star, Voyager 1 will pass within 1.6 light-years' distance of the star Gliese 445, currently in the constellation Camelopardalis, in about 40,000 years. Carl Sagan noted that \"The spacecraft will be encountered and the record played only if there are advanced space-faring civilizations in interstellar space, but the launching of this 'bottle' into the cosmic 'ocean' says something very hopeful about life on this planet.\""
  },
  "Noether's theorem": {
   "title": "Noether's theorem",
@@ -972,7 +972,7 @@
  "Kuleshov effect": {
   "title": "Kuleshov effect",
   "about": "Concept in film editing",
-  "opens": "The Kuleshov effect (Russian: Эффект Кулешова) is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin experiment."
+  "opens": "The Kuleshov effect (Russian: Эффект Кулешова) is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin experiment. "
  },
  "Fountain (Duchamp)": {
   "title": "Fountain (Duchamp)",
@@ -1022,12 +1022,12 @@
  "Overtone singing": {
   "title": "Overtone singing",
   "about": "Style of multiphonic singing",
-  "opens": "Overtone singing, also known as overtone chanting, harmonic singing, polyphonic overtone singing, or diphonic singing, is a singing technique in which the vocalist produces two distinct pitches at the same time. From a fundamental pitch made by a human voice, harmonic overtones can be selectively amplified through manipulating the dimensions and the shape of the resonant cavities of the mouth and the pharynx. Overtone singing should not be confused with throat singing, although many throat singing techniques include overtone singing. While overtone singing involves careful manipulation of the vocal tract, throat singing mostly involves the voice source."
+  "opens": "Overtone singing, also known as overtone chanting, harmonic singing, polyphonic overtone singing, or diphonic singing, is a singing technique in which the vocalist produces two distinct pitches at the same time. From a fundamental pitch made by a human voice, harmonic overtones can be selectively amplified through manipulating the dimensions and the shape of the resonant cavities of the mouth and the pharynx. Overtone singing should not be confused with throat singing, although many throat singing techniques include overtone singing. While overtone singing involves careful manipulation of the vocal tract, throat singing mostly involves the voice source. "
  },
  "Pareidolia": {
   "title": "Pareidolia",
   "about": "Perception of meaningful patterns or images in random or vague stimuli",
-  "opens": "Pareidolia () is the tendency for perception to impose a meaningful interpretation on a nebulous stimulus, usually visual, so that one detects an object, pattern, or meaning where there is none. Pareidolia is a specific but common type of apophenia (the tendency to perceive meaningful connections between unrelated things or ideas). Common examples include perceived images of animals, faces, or objects in cloud formations; seeing faces in inanimate objects; or lunar pareidolia like the Man in the Moon or the Moon rabbit. The concept of pareidolia may extend to include hidden messages in recorded music played in reverse or at higher- or lower-than-normal speeds, and hearing voices (mainly indistinct) or music in random noise, such as that produced by air conditioners or by fans. Face pareidolia has also been demonstrated in rhesus macaques. "
+  "opens": "Pareidolia () is the tendency for perception to impose a meaningful interpretation on a nebulous stimulus, usually visual, so that one detects an object, pattern, or meaning where there is none. Pareidolia is a specific but common type of apophenia (the tendency to perceive meaningful connections between unrelated things or ideas). Common examples include perceived images of animals, faces, or objects in cloud formations; seeing faces in inanimate objects; or lunar pareidolia like the Man in the Moon or the Moon rabbit. The concept of pareidolia may extend to include hidden messages in recorded music played in reverse or at higher- or lower-than-normal speeds, and hearing voices (mainly indistinct) or music in random noise, such as that produced by air conditioners or by fans. Face pareidolia has also been demonstrated in rhesus macaques."
  },
  "McGurk effect": {
   "title": "McGurk effect",
@@ -1042,7 +1042,7 @@
  "Phantom limb": {
   "title": "Phantom limb",
   "about": "Sensation that an amputated or missing limb is attached",
-  "opens": "Phantom limb refers to brain's perception of pain in a limb that has been surgically amputated and is one of the most common sequelae of limb loss, with prevalence estimates ranging from 50% to 80% of all individuals who undergo amputation. Phantom limb can also present itself in two ways: phantom limb pain (PLP) or phantom limb sensations. Phantom limb pain is a painful or unpleasant sensation experienced where the amputated limb was. Phantom sensations are any other, nonpainful sensations perceived in the amputated or missing limb area."
+  "opens": "Phantom limb refers to brain's perception of pain in a limb that has been surgically amputated and is one of the most common sequelae of limb loss, with prevalence estimates ranging from 50% to 80% of all individuals who undergo amputation. Phantom limb can also present itself in two ways: phantom limb pain (PLP) or phantom limb sensations. Phantom limb pain is a painful or unpleasant sensation experienced where the amputated limb was. Phantom sensations are any other, nonpainful sensations perceived in the amputated or missing limb area. "
  },
  "Change blindness": {
   "title": "Change blindness",
@@ -1104,12 +1104,12 @@
  "Survivorship bias": {
   "title": "Survivorship bias",
   "about": "Statistical error resulting from focusing on successes over failures",
-  "opens": "Survivorship bias or survivor bias is a statistical error which results from concentrating on entities that passed a selection process over those that did not. This can lead to incorrect conclusions because of incomplete data. Survivorship bias may lead to overly optimistic beliefs because multiple failures are overlooked, such as when companies that no longer exist are excluded from analyses of financial performance. It can also lead to the false belief that the successes in a group have some special property, rather than just a coincidence, as in correlation \"proves\" causality."
+  "opens": "Survivorship bias or survivor bias is a statistical error which results from concentrating on entities that passed a selection process over those that did not. This can lead to incorrect conclusions because of incomplete data. Survivorship bias may lead to overly optimistic beliefs because multiple failures are overlooked, such as when companies that no longer exist are excluded from analyses of financial performance. It can also lead to the false belief that the successes in a group have some special property, rather than just a coincidence, as in correlation \"proves\" causality. "
  },
  "Sunk cost": {
   "title": "Sunk cost",
   "about": "Unrecoverable cost that has been incurred",
-  "opens": "In economics and business decision-making, a sunk cost (also known as retrospective cost) is a cost that has already been incurred and cannot be recovered. Sunk costs are contrasted with prospective costs, which are future costs that may be avoided if action is taken. In other words, a sunk cost is a sum paid in the past that should no longer be relevant to decisions about the future. Even though economists argue that sunk costs are no longer relevant to future rational decision-making, people in everyday life often take previous expenditures in situations, such as repairing a car or house, into their future decisions regarding those properties. "
+  "opens": "In economics and business decision-making, a sunk cost (also known as retrospective cost) is a cost that has already been incurred and cannot be recovered. Sunk costs are contrasted with prospective costs, which are future costs that may be avoided if action is taken. In other words, a sunk cost is a sum paid in the past that should no longer be relevant to decisions about the future. Even though economists argue that sunk costs are no longer relevant to future rational decision-making, people in everyday life often take previous expenditures in situations, such as repairing a car or house, into their future decisions regarding those properties."
  },
  "IKEA effect": {
   "title": "IKEA effect",
@@ -1124,7 +1124,7 @@
  "Curse of knowledge": {
   "title": "Curse of knowledge",
   "about": "Cognitive bias of assuming others share your knowledge",
-  "opens": "The curse of knowledge, also called the curse of expertise or expert's curse, is a cognitive bias that occurs when a person who has specialized knowledge assumes that others share in that knowledge. For example, in a classroom setting, teachers may struggle if they cannot put themselves in the position of the student. A knowledgeable professor might no longer remember the difficulties that a student faces when learning a new subject. This curse of knowledge also explains the danger behind thinking about student learning based on what seems best to faculty members, as opposed to what has been verified with students. "
+  "opens": "The curse of knowledge, also called the curse of expertise or expert's curse, is a cognitive bias that occurs when a person who has specialized knowledge assumes that others share in that knowledge. For example, in a classroom setting, teachers may struggle if they cannot put themselves in the position of the student. A knowledgeable professor might no longer remember the difficulties that a student faces when learning a new subject. This curse of knowledge also explains the danger behind thinking about student learning based on what seems best to faculty members, as opposed to what has been verified with students."
  },
  "Flow (psychology)": {
   "title": "Flow (psychology)",
@@ -1179,7 +1179,7 @@
  "Deep time": {
   "title": "Deep time",
   "about": "Time scales on the billions of years",
-  "opens": "Deep time is the concept of geological time that spans billions of years, far beyond the scale of human experience. It provides the temporal framework for understanding the formation and evolution of Earth, the development of life, and the slow-moving processes that shape planetary change. First developed as a scientific idea in the 18th century and popularized in the 20th century by writers such as John McPhee, the concept of deep time has influenced fields ranging from geology and evolutionary biology to climate science, philosophy, education, and environmental ethics. Today, deep time is increasingly used in science communication and public engagement, offering a lens for understanding human impact during the Anthropocene. "
+  "opens": "Deep time is the concept of geological time that spans billions of years, far beyond the scale of human experience. It provides the temporal framework for understanding the formation and evolution of Earth, the development of life, and the slow-moving processes that shape planetary change. First developed as a scientific idea in the 18th century and popularized in the 20th century by writers such as John McPhee, the concept of deep time has influenced fields ranging from geology and evolutionary biology to climate science, philosophy, education, and environmental ethics. Today, deep time is increasingly used in science communication and public engagement, offering a lens for understanding human impact during the Anthropocene."
  },
  "Great Oxidation Event": {
   "title": "Great Oxidation Event",
@@ -1239,7 +1239,7 @@
  "Dancing plague of 1518": {
   "title": "Dancing plague of 1518",
   "about": "Mass dancing mania on Strasbourg",
-  "opens": "The dancing plague of 1518, or dance epidemic of 1518 (French: Épidémie dansante de 1518; German: Straßburger Tanzwut), was a case of dancing mania that occurred in Strasbourg, Alsace (modern-day France), in the Holy Roman Empire from July 1518 to September 1518. Somewhere between 50 and 400 people took to dancing for weeks. Several theories have been proposed to explain the phenomenon, the most popular being stress-induced mass hysteria, suggested by John Waller. Other theories include ergot poisoning. There is controversy concerning the number of deaths, but the total is unknown. "
+  "opens": "The dancing plague of 1518, or dance epidemic of 1518 (French: Épidémie dansante de 1518; German: Straßburger Tanzwut), was a case of dancing mania that occurred in Strasbourg, Alsace (modern-day France), in the Holy Roman Empire from July 1518 to September 1518. Somewhere between 50 and 400 people took to dancing for weeks. Several theories have been proposed to explain the phenomenon, the most popular being stress-induced mass hysteria, suggested by John Waller. Other theories include ergot poisoning. There is controversy concerning the number of deaths, but the total is unknown."
  },
  "Year Without a Summer": {
   "title": "Year Without a Summer",
