@@ -1,0 +1,24 @@
+<p>In the late 1940s, Richard Hamming had the use of a huge computer at the weekends. He’d set it going on a Friday and go home. If it found an error while nobody was there, it simply dropped his job and went on to the next one.</p>
+<p>Two weekends in a row, he came in on Monday and found nothing. He was furious. “If the machine can detect an error,” he said, “why can’t it locate the position of the error and correct it?”</p>
+<h2>The old way</h2>
+<p>There was already a way to notice that something was wrong. Count the ones in a message. If there’s an odd number, add another one at the end, so that the total is always even. When it arrives, count again. If it’s odd, something got changed on the way.</p>
+<p>But <em>what</em>? You know that there’s a wrong digit, and you don’t know which. You have to ask for the whole thing again.</p>
+<p>You could send everything three times and take a vote. That works, but it costs three times as much.</p>
+<h2>Twenty questions</h2>
+<p>Hamming’s idea was to use several counts at once, each over a <em>different half</em> of the message. It’s like a game of twenty questions.</p>
+<div data-demo="hamming"></div>
+<p>Each square belongs to its own special mixture of groups. So if a square goes wrong, it upsets exactly those groups, and no others. The pattern of answers is its address.</p>
+<p>And look at how cheap that is. Four checks look after a block of 15. With seven, you can look after 127. Each extra check <em>doubles</em> what you can protect.</p>
+<div class="guess"><p>What if it’s one of the checks itself that gets spoiled?</p><button>Then it’s all lost</button><button data-right>It’s found in just the same way</button><button>That can’t happen</button><p class="reveal">Try it in the demo above. A check is in only one group, its own. If just one count is off, then it was the check that went wrong, and the message is fine.</p></div>
+<h2>If two go wrong</h2>
+<p>Then it fails, and in a nasty way. It’ll point at some innocent third square, “correct” that, and be sure that all’s well.</p>
+<p>So people add one more check, over everything. If two are wrong, it still can’t mend them, but it can tell that it’s out of its depth, and say so.</p>
+<p>That’s how the memory in big computers works. There, a stray particle from space really can flip a bit now and then. In 2003, in an election in Belgium, one candidate got 4,096 more votes than was possible. That’s a round number to a computer: exactly one switch. The best guess is a cosmic ray.</p>
+<h2>The company wouldn’t let him tell</h2>
+<p>Hamming worked at Bell Labs, and the lawyers wanted a patent first. He had to wait until 1950 to publish. By then his colleague Claude Shannon had mentioned it in his own great paper, the one that started information theory.</p>
+<p>Shannon had shown something that sounded impossible. Over any noisy line, however bad, you can send messages with almost no mistakes, as long as you don’t go faster than a certain speed. He didn’t say how. Hamming’s was the first practical step. It took until the 1990s for people to get close to Shannon’s limit.</p>
+<h2>Everywhere, silently</h2>
+<p>Scratch a CD, and it plays on. Tear the corner off a QR code, and it still works. The Voyager probes are more than twenty billion kilometres away, and their signal is far weaker than the static. We can still read it. None of these use Hamming’s code as such, but all of them are its grandchildren.</p>
+<p>And language had got there first. Yu cn rd ths wtht mch trbl. English has far more letters in it than it needs. That isn’t waste. It’s what lets you hold a conversation in a noisy bar.</p>
+<p>A perfect message, with nothing in it to spare, is one that a single speck of dust can ruin.</p>
+<div data-near="enigma-machine, zipfs-law, bloom-filter"></div>

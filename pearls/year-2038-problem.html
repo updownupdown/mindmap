@@ -1,0 +1,27 @@
+<p>At 14 minutes and 7 seconds past three in the morning, universal time, on 19 January 2038, a great many clocks will run out of numbers. One second later, they’ll believe that it’s a Friday evening in December 1901.</p>
+<p>The clocks aren’t on the wall. They’re inside things.</p>
+<h2>Counting seconds</h2>
+<p>Most computers don’t really know what day it is. They only count. Somebody at Bell Labs, in the early 1970s, had to pick a moment to start from, and chose the first second of 1970. Your phone, right now, holds a number a bit under two billion. Everything else, like Tuesday, half past four, or your birthday, is worked out from that.</p>
+<p>In those days, memory was very expensive. So the number was given 32 switches, and one of these was used for “plus or minus”. That leaves room for 2,147,483,647 seconds. It was a bit more than 68 years. Nobody expected the thing to be around that long.</p>
+<div data-demo="lastsecond"></div>
+<p>It’s just like the counter on an old car, going from 999,999 back to zero. Only this one doesn’t go to zero. The next switch along happens to be the one for “minus”.</p>
+<div class="guess"><p>Has it already caused any trouble?</p><button>No, it’s still years away</button><button data-right>Yes, wherever a program looks far ahead</button><button>Only in Japan</button><p class="reveal">In May 2006, some web servers crashed for no visible reason. They’d been told to let something expire in a billion seconds, which was somebody’s way of saying “never”. On that day, now plus a billion passed the limit. Anything that works out a 20-year mortgage or a pension got there long ago.</p></div>
+<h2>Didn’t we do this already?</h2>
+<p>You may remember the year 2000, or have heard about it. Old programs had kept only the last two digits of the year, so 2000 would look like 1900. The world spent something like 300 billion dollars on fixing it. On the night, hardly anything went wrong, and people have said ever since that it was all a fuss about nothing.</p>
+<p>It was a fuss that worked. That’s the trouble with preventing things. If you do it well, it looks as if you needn’t have bothered.</p>
+<h2>The mend</h2>
+<p>The cure’s simple: use 64 switches. That gives you 292 billion years, or some twenty times the age of the universe. Your phone and laptop have it already. So does nearly any computer that gets updated.</p>
+<p>What worries people is everything that <em>doesn’t</em> get updated: a lift, a pump in a waterworks, a heart monitor, a router in a cupboard, the box that runs the heating in a school. They were built to be left alone for thirty years, and some of the ones that are being sold today will still be going. Nobody has a list of them.</p>
+<p>There are also files and databases that hold dates in the old, short form. You can fix the program, and there are still fifty years of records to go through.</p>
+<p>Most of them won’t care what year it is. A few will. No one can say which.</p>
+<h2>Other cliffs</h2>
+<p>There’s always a limit somewhere, and somebody who thought that it would never be reached.</p>
+<ul>
+<li>In 2014, “Gangnam Style” was closing in on the most views that YouTube’s counter could hold. It was the same number, 2,147,483,647. They had to make it bigger.</li>
+<li>GPS counts weeks, and starts again after 1,024 of them. It’s happened twice.</li>
+<li>In 2015, it was found that if you left a Boeing 787 switched on for 248 days, a counter would fill up and all of its generators would cut out. The advice was to turn it off and on again.</li>
+</ul>
+<h2>Dear future</h2>
+<p>There’s something touching about it. A few people in New Jersey made a small, sensible choice, for a machine that no one else would ever use. It got copied, and copied again, until it was under nearly everything. By the time that anybody thought about 2038, it was holding up the world.</p>
+<p>We’re doing the same today. Somewhere, somebody is picking a number and thinking: that ought to be plenty.</p>
+<div data-near="clock-of-the-long-now, the-missing-eleven-days, chestertons-fence"></div>

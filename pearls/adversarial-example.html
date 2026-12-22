@@ -1,0 +1,27 @@
+<p>Here’s a photo of a panda. The computer says “panda”, and it’s fairly sure. Now change every dot in the picture by a hair, far too little for you to see. To you, it’s the same photo.</p>
+<p>The computer says “gibbon”. And now it’s <em>very</em> sure.</p>
+<h2>Not noise</h2>
+<p>You might think that it’s just confused by a bit of dirt. It isn’t. If you add random speckles, even plenty of them, it still says “panda”. This was a very particular pattern, worked out for that picture and that program.</p>
+<p>In 2013, Christian Szegedy and some colleagues at Google were trying to find out what goes on inside these networks. They thought they’d slowly change a picture of one thing into another and watch the moment when the machine changed its mind. They were expecting the car to turn gradually into a plane. The machine changed its mind long before there was anything to see.</p>
+<figure class="art"><svg viewBox="0 0 320 178" role="img" aria-label="A wavy border divides an area called panda from one called gibbon. A point near the border needs only a tiny push to cross it."><rect x="4" y="4" width="312" height="170" rx="14" fill="#1E2C36"/><path d="M4 18 C60 60 70 120 130 92 C176 70 180 30 226 60 C262 84 250 140 316 150 V160 Q316 174 302 174 H18 Q4 174 4 160Z" fill="#3A2A3E"/><text x="262" y="34" font-size="15" fill="#8EC9F0" text-anchor="middle">“gibbon”</text><text x="60" y="160" font-size="15" fill="#E7A9D8" text-anchor="middle">“panda”</text><circle cx="152" cy="98" r="6" fill="#F3F1EC"/><path d="M152 98 L144 76" stroke="#FFB057" stroke-width="3.5" stroke-linecap="round"/><circle cx="143" cy="72" r="6" fill="#FFB057"/><path d="M152 98 L196 150" stroke="#7C8790" stroke-width="2" stroke-dasharray="3 6"/><text x="204" y="158" font-size="12.5" fill="#A9AFB3">random nudge</text><text x="128" y="58" font-size="12.5" fill="#FFB057" text-anchor="end">the exact nudge</text></svg><figcaption>Nearly every direction is harmless. But there’s one that leads straight over the border, and you can work out which.</figcaption></figure>
+<h2>How to find it</h2>
+<p>When you teach a network, you ask: how should I change the <em>network</em>, so that it does better on this picture? To fool it, you turn that round. How should I change the <em>picture</em>, so that the network does worse?</p>
+<p>The answer comes out as a tiny push for each dot, up or down. No single one matters. But there are hundreds of thousands of them, and they all lean the same way.</p>
+<div class="guess"><p>You’ve made a picture that fools one network. You try it on another one, built by somebody else. What happens?</p><button>Nothing, they’re all different</button><button data-right>Quite often, it’s fooled too</button><button>It fixes the first one</button><p class="reveal">That’s what worries people. You don’t need to break into the system that you want to fool. You can practise at home on one of your own.</p></div>
+<h2>Out in the world</h2>
+<p>It isn’t only on screens.</p>
+<ul>
+<li><b>The turtle.</b> In 2017, students at MIT printed a plastic turtle with an odd pattern on its shell. From nearly every angle, a good image program took it for a rifle.</li>
+<li><b>The sign.</b> A few stickers on a stop sign made a system read it as a speed limit.</li>
+<li><b>The tape.</b> In 2020, a security firm put a five-centimetre strip of black tape on a 35 sign. An older Tesla read it as 85 and sped up.</li>
+<li><b>One dot.</b> Some networks could be fooled by changing a single pixel.</li>
+</ul>
+<p>A researcher at Google made a sensible point about the stop sign. If you want to cause an accident, it’s a lot easier to knock the thing down.</p>
+<h2>What is it looking at?</h2>
+<p>We’d assumed that the computer saw what we see: ears, eyes, black patches. It turns out that it had found something else. All through its training photos there were faint patterns, too fine for us, that really did go along with “panda”. It used them, because they worked. Nobody had said that this wasn’t what we meant.</p>
+<p>So you could say that it isn’t a mistake at all. The network’s looking at something that’s really there. It’s just not looking at the <em>panda</em>.</p>
+<p>And we shouldn’t be too smug. There are pictures that fool people, too, and we call them optical illusions. We stare at two squares that are exactly the same grey, and we’d swear in court that they aren’t. An alien with a different kind of eye would find that hilarious.</p>
+<h2>No cure yet</h2>
+<p>You can train a network on tricked pictures until it can handle them. It helps, but it costs a bit of its skill on ordinary ones, and somebody nearly always finds a new trick. Hundreds of defences have been published. Most were broken within months.</p>
+<p>It’s a good thing to keep in mind when a machine tells you that it’s 99% sure. It’s telling you how far it thinks that it is from the border. It can’t tell you that the border’s in a sensible place.</p>
+<div data-near="checker-shadow-illusion, reward-hacking, clever-hans"></div>
