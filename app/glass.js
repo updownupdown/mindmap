@@ -4,7 +4,8 @@
 import { D, HUE } from './data.js';
 import * as store from './store.js';
 import { still } from './ui.js';
-import { VERT, frag, LOOKS } from './looks.js';
+import { VERT, FRAG } from './shader.js';
+import { prefs } from './prefs.js';
 
 const SEC = { B: '#FF8A3D', D: '#FFC23A', P: '#FF6E3A', F: '#4FB84A', L: '#1FA7A0', W: '#2D7BE8', T: '#7FC4C9', N: '#25B4E6', C: '#C04BE0', A: '#7A46F0', M: '#FF7A5C', E: '#8E6A8F' };
 const num = (h) => [1, 3, 5].map((k) => parseInt(h.slice(k, k + 2), 16) / 255);
@@ -36,12 +37,12 @@ function noise(n = 256, cells = 32) {
   return px;
 }
 
-const DARK = 0, READY = 0.45, LIT = 1, CLOSE = 0.75;
-const levelOf = (p) => (glass.all || store.has(p.id) ? LIT : p.written ? READY : DARK);
+const DARK = 0, READY = 0.45, LIT = 1;
+const PACE = { still: 0.5, slow: 0.5, lively: 1 }; // how fast the light drifts
+const DIM = { dim: 0.04, soft: 0.075, bright: 0.17 }; // how much light an unlit pebble lets through
+const levelOf = (p) => (store.has(p.id) ? LIT : p.written ? READY : DARK);
 
 export const glass = {
-  look: LOOKS.find((l) => l.id === store.look())?.id || LOOKS[0].id,
-  all: false, // light every pebble, to see a look at its fullest
   fine: 2, // the most pixels drawn for each point on screen; lowered on devices that can't keep up
   async load() {
     this.white = spot('#fff6e4');
@@ -56,14 +57,13 @@ export const glass = {
     store.onChange((id, on) => {
       if (!id) { this.fill(); return; }
       const p = D.pearls.find((q) => q.id === id);
-      if (on && !still() && !this.all) this.burst.set(p.i, null); // starts at the next frame anyone sees
+      if (on && !still()) this.burst.set(p.i, null); // starts at the next frame anyone sees
       else { this.burst.delete(p.i); this.level[p.i] = levelOf(p); }
     });
   },
   fill() { this.burst.clear(); for (const p of D.pearls) this.level[p.i] = levelOf(p); },
   setup() {
     const gl = this.gl = this.cv.getContext('webgl2', { alpha: false, antialias: false, depth: false, powerPreference: 'high-performance' });
-    this.programs = {};
     if (!gl) return;
     const n = D.pearls.length, m = D.pearls[0].edge.length, tex = (unit, w, h, inner, format, type, data, wrap, filter) => {
       const t = gl.createTexture(); gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, t); gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
@@ -85,40 +85,29 @@ export const glass = {
     this.levels = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, this.levels); gl.bufferData(gl.ARRAY_BUFFER, n * 4, gl.DYNAMIC_DRAW);
     gl.enableVertexAttribArray(6); gl.vertexAttribPointer(6, 1, gl.FLOAT, false, 0, 0); gl.vertexAttribDivisor(6, 1);
     gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.enable(gl.SCISSOR_TEST);
+    const p = gl.createProgram();
+    for (const [type, src] of [[gl.VERTEX_SHADER, VERT], [gl.FRAGMENT_SHADER, FRAG(m)]]) { const h = gl.createShader(type); gl.shaderSource(h, src); gl.compileShader(h); gl.attachShader(p, h); if (!gl.getShaderParameter(h, gl.COMPILE_STATUS) && !gl.isContextLost()) throw new Error(gl.getShaderInfoLog(h)); }
+    gl.linkProgram(p); gl.useProgram(p);
+    this.u = {}; for (const k of ['view', 'size', 'time', 'edges', 'noise', 'only', 'px', 'from', 'dim']) this.u[k] = gl.getUniformLocation(p, k);
+    gl.uniform1i(this.u.edges, 0); gl.uniform1i(this.u.noise, 1);
   },
-  program(look) {
-    if (this.programs[look]) return this.programs[look];
-    const gl = this.gl, p = gl.createProgram();
-    for (const [type, src] of [[gl.VERTEX_SHADER, VERT], [gl.FRAGMENT_SHADER, frag(look, D.pearls[0].edge.length)]]) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); gl.attachShader(p, s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS) && !gl.isContextLost()) throw new Error(gl.getShaderInfoLog(s)); }
-    gl.linkProgram(p);
-    const u = {}; for (const k of ['view', 'size', 'time', 'edges', 'noise', 'only', 'px', 'lamp']) u[k] = gl.getUniformLocation(p, k);
-    return (this.programs[look] = { p, u });
-  },
-  /** Draws pebbles into a canvas's pixels. v: { x, y, z }, the stream point at the top left and the zoom. */
-  render(cv, v, W, H, t, only = -1) {
-    const gl = this.gl, dpr = Math.min(cv.width / W, only < 0 ? this.fine : 4), w = Math.round(W * dpr), h = Math.round(H * dpr), g = cv.getContext('2d');
+  /** Draws pebbles into a canvas's pixels. v: { x, y, z }, the stream point at the top left and the zoom.
+   *  o.only: draw just this pebble. o.from: how far the page has scrolled, for the light's own slower drift.
+   *  o.strip: [top, bottom], the only part to redraw. */
+  render(cv, v, W, H, t, o = {}) {
+    const gl = this.gl, u = this.u, only = o.only ?? -1, dpr = Math.min(cv.width / W, only < 0 ? this.fine : 4), w = Math.round(W * dpr), h = Math.round(H * dpr), g = cv.getContext('2d');
     if (!gl || gl.isContextLost()) { this.plain(g, v, cv.width / W, only); return; }
     if (this.cv.width < w || this.cv.height < h) { this.cv.width = Math.max(this.cv.width, w); this.cv.height = Math.max(this.cv.height, h); }
-    const { p, u } = this.program(this.look);
-    gl.viewport(0, 0, w, h); gl.scissor(0, 0, w, h); gl.clearColor(...num('#060708'), 1); gl.clear(gl.COLOR_BUFFER_BIT);
-    gl.useProgram(p); gl.bindVertexArray(this.vao);
+    const y0 = o.strip ? Math.max(0, Math.floor(o.strip[0] * dpr)) : 0, y1 = o.strip ? Math.min(h, Math.ceil(o.strip[1] * dpr)) : h;
+    gl.viewport(0, 0, w, h); gl.scissor(0, h - y1, w, y1 - y0); gl.clearColor(...num('#060708'), 1); gl.clear(gl.COLOR_BUFFER_BIT);
     gl.bindBuffer(gl.ARRAY_BUFFER, this.levels); gl.bufferSubData(gl.ARRAY_BUFFER, 0, this.level);
-    gl.uniform1i(u.edges, 0); gl.uniform1i(u.noise, 1); gl.uniform1i(u.only, only); gl.uniform1f(u.time, t); gl.uniform3f(u.view, v.x, v.y, v.z); gl.uniform2f(u.size, W, H); gl.uniform1f(u.px, 1 / (v.z * dpr));
-    const l = this.lamp?.cv === cv ? this.lamp : null;
-    if (l) { l.x += (l.to[0] - l.x) * 0.12; l.y += (l.to[1] - l.y) * 0.12; l.on += ((l.held ? 1 : 0) - l.on) * 0.05; }
-    gl.uniform3f(u.lamp, l ? v.x + l.x / v.z : 0, l ? v.y + l.y / v.z : 0, l ? l.on : 0);
+    gl.uniform1i(u.only, only); gl.uniform1f(u.time, t * PACE[prefs.light]); gl.uniform3f(u.view, v.x, v.y, v.z); gl.uniform2f(u.size, W, H); gl.uniform1f(u.px, 1 / (v.z * dpr));
+    gl.uniform2f(u.from, v.x, o.from ?? v.y); gl.uniform1f(u.dim, DIM[prefs.unlit]);
     gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, D.pearls.length);
-    g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'copy';
-    g.drawImage(this.cv, 0, this.cv.height - h, w, h, 0, 0, cv.width, cv.height);
+    const k = cv.height / h;
+    g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = o.strip ? 'source-over' : 'copy';
+    g.drawImage(this.cv, 0, this.cv.height - h + y0, w, y1 - y0, 0, y0 * k, cv.width, (y1 - y0) * k);
     g.globalCompositeOperation = 'source-over';
-  },
-  /** A lamp that follows a finger or mouse over this canvas, for looks that use one. */
-  follow(cv, box) {
-    const at = (e) => { const b = cv.getBoundingClientRect(), to = [e.clientX - b.left, e.clientY - b.top]; if (this.lamp?.cv !== cv) this.lamp = { cv, x: to[0], y: to[1], on: 0 }; Object.assign(this.lamp, { to, held: true }); };
-    const off = () => { if (this.lamp?.cv === cv) this.lamp.held = false; };
-    for (const n of ['pointerdown', 'pointermove']) box.addEventListener(n, at, { passive: true });
-    for (const n of ['pointerleave', 'pointercancel']) box.addEventListener(n, off);
-    box.addEventListener('pointerup', (e) => { if (e.pointerType !== 'mouse') off(); });
   },
   /** Without WebGL: plain coloured pebbles that hold still. */
   plain(g, v, dpr, only) {
@@ -134,9 +123,11 @@ export const glass = {
       this.level[i] = READY + (LIT - READY) * Math.min(1, Math.max(0, k) * 1.6);
       if (k >= 1) { this.burst.delete(i); this.level[i] = LIT; }
     }
-    this.render(cv, v, W, H, t);
+    this.render(cv, v, W, H, t, o);
     const g = cv.getContext('2d'), dpr = cv.width / W, z = v.z;
-    g.setTransform(dpr, 0, 0, dpr, 0, 0); g.globalCompositeOperation = 'lighter';
+    g.save(); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (o.strip) { g.beginPath(); g.rect(0, o.strip[0], W, o.strip[1] - o.strip[0]); g.clip(); }
+    g.globalCompositeOperation = 'lighter';
     for (const [i, t0] of this.burst) {
       if (t0 === null) continue;
       const p = D.pearls[i], r = p.s * z * 0.74, k = Math.min(1, (t - t0) / 1.5), e = 1 - (1 - k) ** 3, R = r * (1 + 1.5 * e), x = (p.x - v.x) * z, y = (p.y - v.y) * z;
@@ -144,6 +135,7 @@ export const glass = {
     }
     g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
     if (o.pick) { g.setTransform(dpr * z, 0, 0, dpr * z, -v.x * z * dpr, -v.y * z * dpr); round(g, o.pick, 1.6); g.strokeStyle = '#fff'; g.lineWidth = 2.2 / z; g.stroke(); }
+    g.restore();
   },
   hit(x, y) {
     return D.pearls.find((e) => {
@@ -155,9 +147,15 @@ export const glass = {
   /** One pebble on its own, holding still. */
   piece(cv, p) {
     const n = cv.width, r = Math.max(...p.edge) + 1, z = n / 2 / r;
-    this.render(cv, { x: p.x - r, y: p.y - r, z }, n, n, CLOSE + p.i, p.i);
-    const g = cv.getContext('2d'); // clear away the ground around it
-    g.setTransform(z, 0, 0, z, n / 2 - p.x * z, n / 2 - p.y * z); g.globalCompositeOperation = 'destination-in'; round(g, p, 0.3); g.fill(); g.globalCompositeOperation = 'source-over';
+    this.render(cv, { x: p.x - r, y: p.y - r, z }, n, n, 1 + p.i * 2, { only: p.i });
+    this.cutOut(cv, { x: p.x - r, y: p.y - r, z }, [p]);
+  },
+  /** Clears away the ground around the pebbles. */
+  cutOut(cv, v, list = D.pearls) {
+    const g = cv.getContext('2d'), all = new Path2D();
+    g.setTransform(1, 0, 0, 1, 0, 0);
+    for (const p of list) { const one = new Path2D(); one.beginPath = () => {}; round(one, p, 0.3); all.addPath(one, new DOMMatrix([v.z, 0, 0, v.z, -v.x * v.z, -v.y * v.z])); }
+    g.globalCompositeOperation = 'destination-in'; g.fill(all); g.globalCompositeOperation = 'source-over';
   },
 };
 

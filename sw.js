@@ -6,7 +6,7 @@
 const VERSION = 'mindmap-__VERSION__';
 const FILES = [
   './', './index.html', './manifest.webmanifest', './data/pearls.json', './photos/credits.json',
-  './app/styles.css', './app/main.js', './app/data.js', './app/store.js', './app/ui.js', './app/glass.js', './app/looks.js', './app/map.js', './app/pearl.js', './app/reader.js', './app/about.js', './app/wiki.js',
+  './app/styles.css', './app/main.js', './app/data.js', './app/store.js', './app/ui.js', './app/glass.js', './app/shader.js', './app/prefs.js', './app/map.js', './app/pearl.js', './app/reader.js', './app/settings.js', './app/wiki.js',
   './demos/kit.js',
   './icons/mark.png', './icons/icon-192.png', './icons/favicon-64.png',
   './fonts/outfit-latin-wght-normal.woff2', './fonts/outfit-latin-ext-wght-normal.woff2',
@@ -31,12 +31,13 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
-    for (const key of await caches.keys()) if (key.startsWith('mindmap-') && key !== VERSION && !key.startsWith('mindmap-articles')) await caches.delete(key);
+    for (const key of await caches.keys()) if (key.startsWith('mindmap-') && key !== VERSION && !key.startsWith('mindmap-articles') && key !== PHOTOS) await caches.delete(key);
     if (self.registration.navigationPreload) await self.registration.navigationPreload.enable().catch(() => {});
     await self.clients.claim();
   })());
 });
 
+const PHOTOS = 'mindmap-photos-v1'; // photos outlive each new version of the app
 const STATIC = /\/(fonts|icons)\/|\/photos\/.*\.jpg$/;
 
 self.addEventListener('fetch', (event) => {
@@ -45,7 +46,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // Wikipedia is handled by the page
   event.respondWith((async () => {
-    const cache = await caches.open(VERSION);
+    const cache = await caches.open(/\/photos\/.*\.jpg$/.test(url.pathname) ? PHOTOS : VERSION);
     if (STATIC.test(url.pathname)) {
       const hit = await cache.match(req, { ignoreSearch: true });
       if (hit) return hit;

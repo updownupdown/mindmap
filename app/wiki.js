@@ -139,3 +139,7 @@ export function article(title) {
 
 export const wikiUrl = (title) => `https://en.wikipedia.org/wiki/${slug(title)}`;
 export const credit = (title) => `Text from <a href="${esc(wikiUrl(title))}" target="_blank" rel="noopener">Wikipedia</a>, available under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.`;
+
+/** How many articles are kept on this device, and a way to let them go. */
+export const savedArticles = async () => { try { return (await caches.has(CACHE)) ? (await (await caches.open(CACHE)).keys()).length : 0; } catch { return 0; } };
+export const clearArticles = async () => { memo.clear(); try { await caches.delete(CACHE); } catch { /* nothing kept */ } };

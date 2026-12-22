@@ -2,29 +2,30 @@
 import { D, INK, cat, written, pearl } from './data.js';
 import { glass, Clock, fit } from './glass.js';
 import * as store from './store.js';
-import { $, ICON, esc, mark, still, wide } from './ui.js';
-import { LOOKS } from './looks.js';
+import { $, CAT, ICON, esc, mark, still, wide } from './ui.js';
+import { prefs } from './prefs.js';
+import { openSettings } from './settings.js';
 import { go } from './main.js';
 
 let root, view = '', picked = null, clock, size = { w: 0, h: 0 }, geo = {}, target = null;
+const spot = { top: null, over: 0 }; // where the stream's canvas sits, and how far it reaches past the screen
 const el = {};
 const HEAD = 56;
+const VIEWS = [['stream', 'Pebbles', 'pebbles'], ['whole', 'The whole map', 'whole'], ['list', 'List and search', 'list']];
 
 export function start(box) {
   root = box;
   root.innerHTML = `
     <header class="bar">
       <a class="brand" href="#/">${mark(28)}<span>Mindmap</span></a>
-      <button class="chip" id="next"><i class="dot"></i><span></span></button>
-      <a class="tool" href="#/whole" id="to-whole" aria-label="The whole map">${ICON.whole}</a>
-      <a class="tool" href="#/list" id="to-list" aria-label="List and search">${ICON.list}</a>
+      <nav class="views" aria-label="View">${VIEWS.map(([k, n, i]) => `<a class="tool" href="#/${k === 'stream' ? '' : k}" data-v="${k}" aria-label="${n}" title="${n}">${ICON[i]}</a>`).join('')}</nav>
+      <button class="tool" id="settings" aria-label="Settings" title="Settings">${ICON.gear}</button>
     </header>
     <div id="stream" class="scroll" tabindex="-1"><div class="flow"><canvas role="img" aria-label="A stream of glass pebbles, one for each pearl. The list has the same pearls as text."></canvas><div class="names"></div></div></div>
     <div id="whole" hidden><canvas role="img" aria-label="The whole stream of pebbles"></canvas><div class="names"></div></div>
     <div id="list" class="scroll" hidden></div>
-    <a class="dock" href="#/" hidden><canvas width="192" height="192" aria-hidden="true"></canvas><span><b></b><span></span><em></em></span>${ICON.next}</a>
-    <div class="looks" hidden></div>`;
-  Object.assign(el, { stream: $('#stream', root), flow: $('.flow', root), cv: $('#stream canvas', root), names: $('#stream .names', root), whole: $('#whole', root), wcv: $('#whole canvas', root), wnames: $('#whole .names', root), list: $('#list', root), dock: $('.dock', root), looks: $('.looks', root), next: $('#next', root) });
+    <a class="dock" href="#/" hidden><canvas width="192" height="192" aria-hidden="true"></canvas><span><b></b><span></span><em></em></span>${ICON.next}</a>`;
+  Object.assign(el, { stream: $('#stream', root), flow: $('.flow', root), cv: $('#stream canvas', root), names: $('#stream .names', root), whole: $('#whole', root), wcv: $('#whole canvas', root), wnames: $('#whole .names', root), list: $('#list', root), dock: $('.dock', root) });
   picked = pearl(store.last()) || todo()[0] || written()[0] || D.pearls[0];
   clock = new Clock(paint);
   const wake = () => clock.wake();
@@ -36,40 +37,33 @@ export function start(box) {
     if (!p) return;
     if (wide() || p === picked) { pick(p); go(`#/p/${p.id}`); } else pick(p);
   });
-  glass.follow(el.cv, el.stream);
+  $('#settings', root).addEventListener('click', openSettings);
   el.wcv.addEventListener('click', (e) => { target = Math.max(0, Math.min(D.h, (e.offsetY - geo.wy) / geo.wz)); go('#/'); });
-  // Steps through the pearls that are written and not collected yet.
-  el.next.addEventListener('click', () => {
-    const t = todo(); if (!t.length) return;
-    const p = t.find((q) => q.i > picked.i) || t[0];
-    if (view !== 'stream') go('#/');
-    pick(p, { follow: true });
-    if (wide()) go(`#/p/${p.id}`);
-  });
-  store.onChange(() => { chip(); if (view === 'list') list(); if (view === 'whole') whole(); dock(); clock.wake(); });
+  store.onChange(() => { if (view === 'list') list(); if (view === 'whole') whole(); dock(); clock.wake(); });
   new ResizeObserver(() => { measure(); clock.wake(); }).observe(root);
-  chip(); measure(); dock();
+  prefs.onChange(() => { spot.top = null; if (view === 'list') rows(); dock(); clock.wake(); });
+  measure(); dock();
 }
 const todo = () => written().filter((p) => !store.has(p.id));
-function chip() { const n = todo().length; el.next.hidden = !n; $('span', el.next).textContent = `${n} to read`; }
 
 function measure() {
   const w = root.clientWidth, h = root.clientHeight;
   if (!w || !h) return;
   const keep = geo.z && el.stream.scrollTop / geo.z;
   size = { w, h };
-  const rail = w > 420 ? 116 : 94, z = Math.min(1.5, (w - rail - 6) / D.w);
+  // The names, a gap, then the pebbles.
+  const name = w > 420 ? 92 : 74, rail = 14 + name + 22, z = Math.min(1.5, (w - rail - 8) / D.w);
   geo = { ...geo, x: rail, y: 12, z };
   el.flow.style.height = `${D.h * z + 170}px`;
-  fit(el.cv, w, h - HEAD);
-  el.names.innerHTML = D.cats.map((c, i) => { const y = geo.y + c.top * z, end = i < D.cats.length - 1 ? geo.y + D.cats[i + 1].top * z : D.h * z; return `<div style="top:${y}px;height:${Math.max(56, end - y - 8)}px;width:${rail - 6}px"><h2 style="color:${INK[c.k]}">${esc(c.name)}</h2></div>`; }).join('');
+  // The canvas is taller than the screen and scrolls with the page, so pebbles and names move as one.
+  spot.over = Math.round((h - HEAD) * 0.32); spot.top = null;
+  fit(el.cv, w, h - HEAD + 2 * spot.over);
+  el.names.innerHTML = D.cats.map((c, i) => { const y = geo.y + c.top * z, end = i < D.cats.length - 1 ? geo.y + D.cats[i + 1].top * z : D.h * z; return `<div style="top:${y}px;height:${Math.max(76, end - y - 8)}px;width:${name}px"><h2 style="color:${INK[c.k]}">${CAT[c.k]}${esc(c.name)}</h2></div>`; }).join('');
   if (keep) el.stream.scrollTop = keep * z;
   if (view === 'whole') whole();
 }
 
 export function show(name) {
-  const trying = name === 'looks'; if (trying) name = 'stream';
-  if (trying !== !el.looks.hidden) { el.looks.hidden = !trying; if (trying) looks(); else if (glass.all) { glass.all = false; glass.fill(); } }
   if (name !== view) {
     view = name;
     root.dataset.view = name;
@@ -78,7 +72,7 @@ export function show(name) {
     if (name === 'list') list(true);
     if (name === 'stream') { if (target === null) centre(picked, false); else { el.stream.scrollTop = target * geo.z - size.h * 0.25; target = null; } }
   }
-  for (const [id, n] of [['#to-whole', 'whole'], ['#to-list', 'list']]) { const a = $(id, root); a.classList.toggle('on', name === n); a.href = name === n ? '#/' : `#/${n}`; }
+  root.querySelectorAll('[data-v]').forEach((a) => { const on = a.dataset.v === name; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   dock(); clock.wake();
 }
 export const awake = (on) => clock.run(on);
@@ -97,7 +91,7 @@ function centre(p, smooth) {
 }
 function dock() {
   if (!picked) return;
-  el.dock.hidden = view !== 'stream' || !el.looks.hidden;
+  el.dock.hidden = view !== 'stream';
   el.dock.href = `#/p/${picked.id}`;
   $('b', el.dock).textContent = picked.t;
   $('span span', el.dock).textContent = picked.h;
@@ -105,20 +99,14 @@ function dock() {
   glass.piece($('canvas', el.dock), picked);
 }
 
-// ---------- Trying the looks ----------
-function looks() {
-  const l = LOOKS.find((k) => k.id === glass.look);
-  el.looks.innerHTML = `<p><b>${LOOKS.indexOf(l) + 1}. ${esc(l.name)}</b><span>${esc(l.about)}</span></p>
-    <div class="chips" role="group" aria-label="Look">${LOOKS.map((k, i) => `<button class="chip" data-l="${k.id}" aria-label="${i + 1}. ${esc(k.name)}" aria-pressed="${k === l}">${i + 1}</button>`).join('')}<button class="chip" data-all aria-pressed="${glass.all}" aria-label="Light every pebble">All lit</button></div>`;
-  el.looks.onclick = (e) => {
-    const b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.l) { glass.look = b.dataset.l; store.setLook(b.dataset.l); } else { glass.all = !glass.all; glass.fill(); }
-    looks(); clock.wake(); $(b.dataset.l ? `[data-l="${b.dataset.l}"]` : '[data-all]', el.looks).focus({ preventScroll: true });
-  };
-}
-
 function paint(t) {
-  if (view === 'stream') glass.paint(el.cv, { x: -geo.x / geo.z, y: (el.stream.scrollTop - geo.y) / geo.z, z: geo.z }, size.w, size.h - HEAD, t, { pick: picked });
+  if (view === 'stream') {
+    const d = devicePixelRatio || 1, scroll = el.stream.scrollTop, top = Math.round((scroll - spot.over) * d) / d, H = size.h - HEAD, moved = top !== spot.top;
+    if (moved) { el.cv.style.transform = `translateY(${top}px)`; spot.top = top; }
+    // While the page holds still, only the part on screen needs fresh light.
+    glass.paint(el.cv, { x: -geo.x / geo.z, y: (top - geo.y) / geo.z, z: geo.z }, size.w, H + 2 * spot.over, t, { pick: picked, from: scroll / geo.z, strip: moved || picked !== spot.pick ? null : [spot.over - 60, spot.over + H + 60] });
+    spot.pick = picked;
+  }
   else if (view === 'whole') glass.paint(el.wcv, { x: -geo.wx / geo.wz, y: -geo.wy / geo.wz, z: geo.wz }, size.w, size.h - HEAD, t);
   if (view === 'stream' && glass.burst.has(picked.i)) glass.piece($('canvas', el.dock), picked);
 }
@@ -135,7 +123,7 @@ function whole() {
   for (let i = y.length - 2; i >= 0; i--) y[i] = Math.min(y[i], y[i + 1] - gap);
   el.wnames.innerHTML = D.cats.map((c, i) => {
     const mine = c.pearls.filter((p) => store.has(p.id)).sort((a, b) => store.got()[b.id] - store.got()[a.id]);
-    return `<button data-k="${c.k}" style="top:${y[i]}px;left:${geo.wx + D.w * z + 20}px;height:${gap}px"><b style="color:${INK[c.k]}">${esc(c.name)}</b>${mine.length && gap > 40 ? `<span>${esc(mine[0].t)}</span>` : ''}</button>`;
+    return `<button data-k="${c.k}" style="top:${y[i]}px;left:${geo.wx + D.w * z + 20}px;height:${gap}px"><b style="color:${INK[c.k]}">${CAT[c.k]}${esc(c.name)}</b>${mine.length && gap > 40 ? `<span>${esc(mine[0].t)}</span>` : ''}</button>`;
   }).join('');
   el.wnames.onclick = (e) => { const b = e.target.closest('[data-k]'); if (b) { target = cat(b.dataset.k).top + size.h * 0.22 / geo.z; go('#/'); } };
 }
@@ -145,7 +133,7 @@ const L = { q: '', show: 'all', open: new Set() };
 const FILTERS = [['all', 'All'], ['read', 'To read'], ['got', 'Collected']];
 function list(fresh) {
   if (fresh || !el.list.firstChild) {
-    el.list.innerHTML = `<div class="find"><label class="field">${ICON.search}<input type="search" placeholder="Search ${D.pearls.length} pearls" aria-label="Search pearls" value="${esc(L.q)}"></label><div class="chips" role="group" aria-label="Show">${FILTERS.map(([k, n]) => `<button class="chip" data-f="${k}">${n}</button>`).join('')}</div></div><div class="rows"></div><p class="foot"><a href="#/about">About Mindmap</a></p>`;
+    el.list.innerHTML = `<div class="find"><label class="field">${ICON.search}<input type="search" placeholder="Search ${D.pearls.length} pearls" aria-label="Search pearls" value="${esc(L.q)}"></label><div class="chips" role="group" aria-label="Show">${FILTERS.map(([k, n]) => `<button class="chip" data-f="${k}">${n}</button>`).join('')}</div></div><div class="rows"></div>`;
     $('input', el.list).addEventListener('input', (e) => { L.q = e.target.value; rows(); });
     el.list.onclick = (e) => {
       const f = e.target.closest('[data-f]'), c = e.target.closest('[data-c]');
@@ -167,7 +155,7 @@ function rows() {
   } else {
     box.innerHTML = D.cats.map((c) => {
       const open = L.open.has(c.k); let g = -1;
-      return `<section class="sec"><h2><button data-c="${c.k}" aria-expanded="${open}"><canvas data-s="${c.k}" width="176" height="108" aria-hidden="true"></canvas><span>${esc(c.name)}</span>${ICON.next}</button></h2>${open ? c.pearls.map((p) => { const h = p.g !== g ? `${g >= 0 ? '</ul>' : ''}<h3 style="color:${INK[c.k]}">${esc(D.groups[p.g])}</h3><ul>` : ''; g = p.g; return h + row(p); }).join('') + '</ul>' : ''}</section>`;
+      return `<section class="sec"><h2><button data-c="${c.k}" aria-expanded="${open}"><canvas data-s="${c.k}" width="176" height="108" aria-hidden="true"></canvas><span class="cat" style="color:${INK[c.k]}">${CAT[c.k]}</span><span>${esc(c.name)}</span>${ICON.next}</button></h2>${open ? c.pearls.map((p) => { const h = p.g !== g ? `${g >= 0 ? '</ul>' : ''}<h3 style="color:${INK[c.k]}">${esc(D.groups[p.g])}</h3><ul>` : ''; g = p.g; return h + row(p); }).join('') + '</ul>' : ''}</section>`;
     }).join('');
     box.querySelectorAll('canvas[data-s]').forEach((cv) => { const c = cat(cv.dataset.s), y = c.pearls.reduce((s, p) => s + p.y, 0) / c.pearls.length, w = 150, h = w * cv.height / cv.width; glass.render(cv, { x: 70, y: y - h / 2, z: cv.width / w }, cv.width, cv.height, 3); });
   }

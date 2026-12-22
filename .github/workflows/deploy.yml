@@ -31,7 +31,7 @@ jobs:
           cp -r index.html manifest.webmanifest sw.js app icons fonts pearls demos photos _site/
           cp data/pearls.json _site/data/
           touch _site/.nojekyll
-          sed -i "s/__VERSION__/${VERSION}/g" _site/sw.js _site/app/main.js
+          sed -i "s/__VERSION__/${VERSION}/g" _site/sw.js _site/app/settings.js
           cd _site
           git init -q -b gh-pages
           git config user.name "Mindmap deploy job"
