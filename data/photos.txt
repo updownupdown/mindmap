@@ -11,7 +11,6 @@ gaudi-model.jpg | Maqueta funicular.jpg | 1000
 deep-field.jpg | Hubble ultra deep field high rez edit1.jpg | 1000
 goose-bumps.jpg | 2003-09-17 Goose bumps.jpg | 1000
 hela-1.jpg | HeLa-III.jpg | 1000
-hela-2.jpg | HeLa cells stained with Hoechst 33258.jpg | 1000
 lacks-marker.jpg | Henrietta Lacks historical marker; Clover, VA; 2013-07-14.JPG | 1000
 fleming.jpg | Synthetic Production of Penicillin TR1468.jpg | 1000
 semmelweis.jpg | Ignaz Semmelweis 1860.jpg | 1000
@@ -19,42 +18,32 @@ phage.jpg | Phage.jpg | 1000
 takotsubo.jpg | Takotsubo.jpg | 1000
 lind.jpg | James Lind by Chalmers.jpg | 1000
 needle-tower.jpg | Kenneth Snelson Needle Tower.JPG | 1000
-kurilpa.jpg | Kurilpa Bridge 2.jpg | 1000
 biosphere.jpg | Mtl. Biosphere in Sept. 2004.jpg | 1000
 pantheon.jpg | Dome of Pantheon Rome.JPG | 1000
-pantheon-b.jpg | Pantheon Rom 1 cropped.jpg | 1000
 antikythera.jpg | NAMA Machine d'Anticythère 1.jpg | 1000
 jacquard-loom.jpg | Jacquard.loom.full.view.jpg | 1000
 jacquard-cards.jpg | Jacquard.loom.cards.jpg | 1000
 jacquard-portrait.jpg | A la mémoire de J.M. Jacquard.jpg | 1000
 turk.jpg | Racknitz - The Turk 3.jpg | 1000
-turk-b.jpg | Tuerkischer schachspieler windisch4.jpg | 1000
 pitch-drop.jpg | Pitch drop experiment with John Mainstone.jpg | 1000
 difference-engine.jpg | Babbage Difference Engine.jpg | 1000
-difference-engine-b.jpg | LondonScienceMuseumsReplicaDifferenceEngine.jpg | 1000
 camden-bench.jpg | Camden bench.jpg | 1000
-camden-bench-b.jpg | Camden Bench.jpg | 1000
 rubber-duck.jpg | Rubber duck assisting with debugging.jpg | 1000
-kintsugi.jpg | Kintsugi.jpg | 1000
-kintsugi-b.jpg | Tea bowl fixed in the Kintsugi method.jpg | 1000
+kintsugi.jpg | Kintugi.jpg | 1000
 ambassadors.jpg | Hans Holbein the Younger - The Ambassadors - Google Art Project.jpg | 1600
 ambassadors-skull.jpg | Holbein Skull.jpg | 1000
 escaping-criticism.jpg | Escaping criticism-by pere borrel del caso.png | 1000
 vantablack.jpg | Vantablack 01.JPG | 1000
 streisand-estate.jpg | Streisand Estate.jpg | 1200
 desire-path.jpg | Desire path.jpg | 1000
-desire-path-b.jpg | Desire path - 52849400711.jpg | 1000
-desire-path-c.jpg | Beal Park Desire Path.jpg | 1000
 chesterton.jpg | Gilbert Chesterton.jpg | 1000
 ikeda.jpg | Kikunae Ikeda.jpg | 1000
-miracle-berry.jpg | Miracle Berry.jpg | 1000
 luwak.jpg | Luwak (civet cat) in cage.jpg | 1000
 kopi-luwak.jpg | Kopi luwak 090910-0075 lamb.JPG | 1000
 fortune-cookies.jpg | Fortune cookies.jpg | 1000
 garum-mosaic.jpg | Garum Mosaik Pompeji.JPG | 1000
 hogarth-egg.jpg | Columbus Breaking the Egg' (Christopher Columbus) by William Hogarth.jpg | 1000
 hawaiian-pizza.jpg | Hawaiian pizza 1.jpg | 1000
-puffer-skin.jpg | Giant Puffer fish skin pattern detail.jpg | 1000
 crown-shyness.jpg | Dryobalanops Aromatica canopy.jpg | 1000
 morpho.jpg | Morpho didius Male Dos MHNT.jpg | 1000
 termite-mound.jpg | Termite Cathedral DSC03570.jpg | 1000
@@ -68,7 +57,6 @@ nectar-guide.jpg | Mimulus nectar guide UV VIS.jpg | 1000
 wolves-bison.jpg | Canis lupus pack surrounding Bison.jpg | 1000
 rosetta-stone.jpg | Rosetta Stone.JPG | 1000
 voynich.jpg | Voynich Manuscript (32).jpg | 1000
-voynich-b.jpg | Voynich Manuscript (66).jpg | 1000
 enigma.jpg | Enigma (crittografia) - Museo scienza e tecnologia Milano.jpg | 1000
 eliza.jpg | ELIZA conversation.png | 1000
 trojan-room.jpg | Trojan Room coffee pot xcoffee.png | 1000
@@ -76,11 +64,8 @@ core-rope.jpg | Agc rope.jpg | 1000
 hamilton.jpg | Margaret Hamilton - restoration.jpg | 1000
 repliee.jpg | Repliee Q2.jpg | 1000
 mobius.jpg | Möbius strip.jpg | 1000
-gomboc.jpg | Gomboc.jpg | 1000
 galton.jpg | Galton's correlation diagram 1875.jpg | 1000
 karman-clouds.jpg | Vortex-street-1.jpg | 1000
-rupert-drops.jpg | Prince Rupert's drops.jpg | 1000
-camera-obscura.jpg | Camera obscura box18thCentury.jpg | 1000
 golden-record.jpg | The Sounds of Earth Record Cover - GPN-2000-001978.jpg | 1000
 cmb.jpg | Ilc 9yr moll4096.png | 1200
 horn-antenna.jpg | Horn Antenna-in Holmdel, New Jersey - restoration1.jpg | 1000
@@ -93,23 +78,40 @@ ultramarine.jpg | Natural ultramarine pigment.jpg | 1000
 pearl-earring.jpg | 1665 Girl with a Pearl Earring.jpg | 1000
 fountain.jpg | Marcel Duchamp, 1917, Fountain, photograph by Alfred Stieglitz.jpg | 1000
 theremin.jpg | Lev Termen playing - cropped.jpg | 1000
-theremin-b.jpg | Leon Theremin.jpg | 1000
 face-on-mars.jpg | Martian face viking cropped.jpg | 1000
 gage.jpg | Phineas Gage GageMillerPhoto2010-02-17 Unretouched Color Cropped.jpg | 1000
 survivorship.jpg | Survivorship-bias.svg | 1000
 catatumbo.jpg | Catatumbo Lightning (141677107).jpeg | 1000
-sailing-stone.jpg | Runningrock2.JPG | 1000
 sailing-stone-b.jpg | Racetrack Playa in Death Valley National Park.jpg | 1000
 conveyor.jpg | Thermohaline Circulation 2.png | 1200
 ball-lightning.jpg | Ball lightning.png | 1000
 doggerland.jpg | Doggerland.svg | 1000
 tree-rings.jpg | Tree.ring.arp.jpg | 1000
-long-now.jpg | Clock of the Long Now.jpg | 1000
 gobekli-tepe.jpg | Göbekli Tepe, Urfa.jpg | 1000
 dancing-plague.jpg | Die Wallfahrt der Fallsuechtigen nach Meulebeeck.jpg | 1000
 chichester-canal.jpg | Chichester canal jmw turner.jpeg | 1000
 palimpsest.jpg | Archimedes Palimpsest.jpg | 1000
 siccar-point.jpg | Siccar Point.jpg | 1000
 banded-iron.jpg | Black-band ironstone (aka).jpg | 1000
-morpho-b.jpg | Blue morpho butterfly.jpg | 1000
 starter.jpg | Sourdough starter.jpg | 1000
+pozzo-dome.jpg | Sant-Ignazio Roma falsa-cupola Andrea-Pozzo 1685.JPG | 1000
+urinal-fly.jpg | Urinal Fly.JPG | 800
+gomboc.jpg | Gömböc.jpg | 1000
+rupert-drops.jpg | Prince Ruperts drops.jpg | 1000
+camera-obscura.jpg | Camara-obscura-image.JPG | 1000
+camera-obscura-b.jpg | Marburg Camera obscura picture 1.JPG | 1000
+long-now.jpg | Clock of the Long Now.JPG | 1000
+bristol-clock.jpg | Corn Exchange clock in Bristol.jpg | 1000
+white-sands.jpg | Human fossil tracks at White Sands New Mexico.jpg | 1000
+swimmers.jpg | WadiSuraSwimmers.jpg | 1000
+kpg-boundary.jpg | K-T-boundary.JPG | 1000
+miracle-fruit.jpg | Synsepalum dulcificum fruits by Scott Zona.jpg | 1000
+porcelain-crab.jpg | Porcelain crab 600.jpg | 1000
+halberstadt.jpg | John Cage Orgel Kloster St. Burchardi Halberstadt.jpg | 1000
+chladni-photo.jpg | Chladni plate 10.jpg | 1000
+silbo.jpg | Demostración de silbo gomero, La Gomera, España, 2012-12-14, DD 01.jpg | 1000
+gomera.jpg | Valle Gran Rey Barranco.JPG | 1000
+waggle-photo.jpg | Waggle dance photo.png | 1000
+coffee-stain.jpg | Coffee Stain P1000065.JPG | 1000
+garum-vats.jpg | Factoría de salazones 001.jpg | 1000
+vulture-stone.jpg | Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey (cropped).jpg | 1000
