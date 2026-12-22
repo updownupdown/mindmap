@@ -64,7 +64,7 @@ Oulipo | Oulipo | W | A whole novel without the letter e.
 Braess’s paradox | Braess’s paradox | N | Close a road, and everyone gets home sooner.
 Goodhart’s law | Goodhart’s law | N | Turn a measure into a target and it stops measuring.
 Jevons paradox | Jevons paradox | E | Better engines made Britain burn more coal, not less.
-Cobra effect | Perverse incentive | L | Pay for dead cobras and people start breeding them.
+Cobra effect | Perverse incentive | L | Pay for dead cobras, the story goes, and people start breeding them.
 Streisand effect | Streisand effect | W | Try to hide it and everybody looks.
 Tragedy of the commons | Tragedy of the commons | E | Everyone acts sensibly, and the field turns to mud.
 - Games people play
@@ -86,7 +86,7 @@ Friendship paradox | Friendship paradox | N | Your friends have more friends tha
 - Rules of thumb
 Chesterton’s fence | G. K. Chesterton | E | Don’t pull down a fence until you know why it’s there.
 Lindy effect | Lindy effect | E | The longer it has lasted, the longer it will.
-Potemkin village | Potemkin village | D | A fake town, built to be looked at from a boat.
+Potemkin village | Potemkin village | D | The most famous fake in history is itself a fake.
 
 = F Food and drink
 - Kitchen chemistry
