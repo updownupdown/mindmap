@@ -51,9 +51,6 @@ D | Flying buttress | Flying buttress | E | Put the skeleton outside and the wal
 D | Auxetics | Auxetics | N | Pull it and it gets fatter.
 D | Pneumatic tube | Pneumatic tube | P | Paris once posted its letters by air pressure.
 D | Automaton | Automaton | L | An 18th-century duck that seemed to eat and digest.
-D | Skeuomorph | Skeuomorph | E | Why the camera on your phone still clicks.
-D | Dark pattern | Dark pattern | P | The unsubscribe button is hard to find on purpose.
-D | Poka-yoke | Poka-yoke | P | Make the wrong way impossible, not forbidden.
 D | Wabi-sabi | Wabi-sabi | E | Beauty that’s worn, crooked and not quite finished.
 W | Mondegreen | Mondegreen | M | The best lyrics are the ones you misheard.
 W | Contronyms | Auto-antonym | N | Dust a cake or dust a shelf: one word, two opposites.
@@ -78,7 +75,6 @@ B | Palmar grasp reflex | Palmar grasp reflex | L | A newborn’s grip can hold 
 B | Fingerprint | Fingerprint | L | Koalas have them too, and they look like ours.
 B | Phantom vibration syndrome | Phantom vibration syndrome | T | Your pocket buzzed. Your phone is in the kitchen.
 B | Alien hand syndrome | Alien hand syndrome | M | One hand buttons the shirt. The other undoes it.
-B | Number needed to treat | Number needed to treat | N | How many people take the pill for one to benefit?
 F | Fugu | Fugu | B | Dinner, cooked by someone licensed not to poison you.
 F | Baker’s dozen | Baker’s dozen | N | Thirteen loaves kept the baker out of trouble.
 F | Stone soup | Stone Soup | P | A soup made from nothing, as long as everyone helps.

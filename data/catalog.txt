@@ -18,6 +18,7 @@ Placebo | Placebo | M | A sugar pill can help even when you know it’s one.
 Nocebo | Nocebo | M | Read the side effects and you may start to feel them.
 Broken heart syndrome | Takotsubo cardiomyopathy | M | Grief can change the shape of your heart for a while.
 Capgras delusion | Capgras delusion | M | She looks exactly like your mother. You’re sure she isn’t.
+Anosognosia | Anosognosia | M | You can be paralysed and have no idea.
 - Hidden passengers
 Human microbiome | Human microbiome | L | About half the cells in your body aren’t yours.
 Blaschko’s lines | Blaschko’s lines | N | Your skin has stripes that you’ll probably never see.
@@ -25,12 +26,18 @@ Microchimerism | Microchimerism | L | A mother can carry her child’s cells for
 HeLa cells | HeLa | T | One woman’s cells have been growing in labs since 1951.
 Hayflick limit | Hayflick limit | N | Most of your cells can divide only about fifty times.
 Diving reflex | Diving reflex | E | Cold water on your face slows your heart.
+Sickle cells and malaria | Sickle cell trait | L | One copy of this gene can save you. Two can kill you.
+The second brain | Enteric nervous system | M | Your gut has more nerve cells than your spine.
 - Turning points
 The Broad Street pump | 1854 Broad Street cholera outbreak | P | A doctor’s map helped pin an outbreak on one pump.
 Scurvy | Scurvy | F | Navies found the cure, then managed to lose it.
 Semmelweis reflex | Semmelweis reflex | P | He asked doctors to wash their hands. They were offended.
 Penicillin’s lucky mould | Discovery of penicillin | C | It began with a dish somebody forgot to clean.
 Phage therapy | Phage therapy | L | Some viruses can be hired to kill bacteria.
+The doctor who drank the germs | Barry Marshall | F | Nobody believed him about ulcers, so he gave himself the bug.
+Variolation | Variolation | E | People gave each other smallpox on purpose, and it worked.
+Sugar, salt and water | Oral rehydration therapy | F | A pinch and a fistful have saved millions of children.
+Number needed to treat | Number needed to treat | N | How many people take the pill for one to benefit?
 
 = D Making and design
 - Clever structures
@@ -39,6 +46,8 @@ Hanging-chain arches | Catenary arch | N | Hang a chain, flip it over, and you h
 Geodesic dome | Geodesic dome | N | A shell of thin triangles that carries far more than it should.
 Miura fold | Miura fold | N | One pull opens it. One push folds a solar panel.
 Roman concrete | Roman concrete | E | Its cracks can seal themselves with sea water.
+Tuned mass damper | Tuned mass damper | C | There’s a 660-tonne ball at the top of the tower, and it’s there to swing.
+A4 paper | ISO 216 | N | Fold it in half and it’s still the same shape.
 - Machines ahead of time
 Antikythera mechanism | Antikythera mechanism | C | A geared computer, two thousand years early.
 Jacquard machine | Jacquard machine | W | Weavers were running punch cards in 1804.
@@ -46,11 +55,17 @@ Mechanical Turk | Mechanical Turk | M | A chess robot with a man folded up insid
 Pitch drop experiment | Pitch drop experiment | E | The slowest experiment drips about once a decade.
 Pendulum clock | Pendulum clock | C | Two clocks on one wall end up ticking together.
 Difference engine | Difference engine | N | A Victorian computer that was only built in 1991.
+Fresnel lens | Fresnel lens | C | Throw away most of the glass and the lens still works.
+QWERTY | QWERTY | T | The keys were probably never arranged to slow you down.
 - Good and bad design
 Affordance | Affordance | M | If the door needs a sign, blame the door.
 Hostile architecture | Hostile architecture | P | The bench has an armrest so that nobody lies down.
 Nudge | Nudge theory | P | A painted fly keeps the washroom floor clean.
 Rubber duck debugging | Rubber duck debugging | W | Explain it to a duck and you’ll see the bug.
+Skeuomorph | Skeuomorph | E | Greek temples have stone copies of wooden pegs.
+Poka-yoke | Poka-yoke | P | Make the mistake impossible, and nobody has to be careful.
+Dark pattern | Dark pattern | P | The unsubscribe button is hard to find on purpose.
+Curb cut effect | Curb cut effect | P | Made for wheelchairs, used by nearly everyone.
 - Beautiful ideas
 Kintsugi | Kintsugi | M | A bowl can be worth more for having been broken.
 Anamorphosis | Anamorphosis | M | A smear that turns into a skull from one side.
@@ -58,6 +73,7 @@ Ship of Theseus | Ship of Theseus | E | Replace every plank. Is it the same ship
 Trompe-l’œil | Trompe-l’œil | M | A painted fly that people try to brush away.
 Vantablack | Vantablack | C | A coating so black that objects look like holes.
 Oulipo | Oulipo | W | A whole novel without the letter e.
+Dazzle camouflage | Dazzle camouflage | A | Warships were painted to be seen, just not understood.
 
 = P People and systems
 - Good plans gone wrong
