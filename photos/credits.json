@@ -1593,5 +1593,16 @@
   "licenceUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Einstein_cross.jpg",
   "about": "تقاطع أينشتاين: أربع صور لنفس النجم الزائف البعيد (وذلك بفعل عدسة الجاذبية الناتجة عن المجرة الأقرب لنا، والظاهرة في المقدمة، وهي مجرة عدسة هاكرا)."
+ },
+ "painted-archer.jpg": {
+  "file": "Aphaia pediment polychrome model W-XI Glyptothek Munich.jpg",
+  "width": 900,
+  "w": 900,
+  "h": 1372,
+  "by": "Unknown artist Unknown artist",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Aphaia_pediment_polychrome_model_W-XI_Glyptothek_Munich.jpg",
+  "about": "Polychrome small-scale model of the archer XI of the west pediment of the Temple of Aphaia, ca. 505–500 BC."
  }
 }
