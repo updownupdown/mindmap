@@ -1189,6 +1189,21 @@
   "about": "Glass object created by dripping molten glass into cold water",
   "opens": "Prince Rupert's drops (also known as Dutch tears or Batavian tears) are toughened glass beads created by dripping molten glass into cold water, which causes the glass to solidify into a tadpole-shaped droplet with a long, thin tail. These droplets are characterized internally by very high residual stresses, which give rise to counter-intuitive properties such as the ability to withstand a blow from a hammer or a bullet on the bulbous end without breaking, while exhibiting explosive disintegration if the tail end is even slightly damaged. In nature, similar structures are produced under certain conditions in volcanic lava and are known as Pele's tears. The drops are named after Prince Rupert of the Rhine, who brought examples of them to England in 1660, although they were reportedly being produced in the Netherlands earlier in the 17th century and had probably been known to glassmakers fo"
  },
+ "Natural nuclear fission reactor": {
+  "title": "Natural nuclear fission reactor",
+  "about": "Naturally occurring uranium self-sustaining nuclear chain reactions",
+  "opens": "A natural nuclear fission reactor is a uranium deposit where self-sustaining nuclear chain reactions occur through natural geological processes rather than human construction. The possibility of such reactors existing in situ within an ore body moderated by groundwater was proposed by Paul Kuroda in 1956. The first confirmed example was discovered in 1972 in Oklo, Gabon, by researchers from the French Atomic Energy Commission (CEA) after chemists detected sharp depletions of fissile 235U in gaseous uranium hexafluoride made from Gabonese ore. The existence of the Oklo reactors was confirmed through analysis of isotope ratios of uranium and of the fission products (and the stable daughter nuclides of those fission products). Oklo remains the only known location where this phenomenon is known to have occurred, consisting of sixteen sites with patches of centimeter-sized ore layers. There, "
+ },
+ "Mpemba effect": {
+  "title": "Mpemba effect",
+  "about": "Physical paradox of water",
+  "opens": "The Mpemba effect is the observation that very hot liquids or colloids (such as ice cream) can freeze more quickly than colder ones, for similar volumes and surrounding conditions. The effect is named after Erasto Mpemba, a Tanzanian teenager who studied it scientifically in the 1960s for the first time, along with Denis Osborne. The Mpemba effect was initially observed in only ice cream and water, and later in other colloids. It has also been studied in magnetic alloys, nanomechanical systems, and quantum systems. In some colloids, a \"strong\" Mpemba effect is observed, where starting in certain hot temperature ranges leads to freezing much faster than starting in a cooler range. The effect is not observed in all environments or experimental setups. Studies of the effect in water have mixed results, with some experiments finding no reproducible effect. Physicists remain divided on the ef"
+ },
+ "Supercooling": {
+  "title": "Supercooling",
+  "about": "Lowering the temperature of a liquid below its freezing point without it becoming a solid",
+  "opens": "Supercooling, also known as undercooling, is the process of lowering the temperature of a liquid below its freezing point without it becoming a solid. Per the established international definition, supercooling means \"cooling a substance below the normal freezing point without solidification\". While it can be achieved by different physical means, the postponed solidification is most often due to the absence of seed crystals or nuclei around which a crystal structure can form. The supercooling of water can be achieved without any special techniques other than chemical demineralization, down to −48.3 °C (−54.9 °F). Supercooled water can occur naturally, for example in the atmosphere, animals or plants. This phenomenon was first described in 1724 by Daniel Gabriel Fahrenheit, while developing the Fahrenheit scale. "
+ },
  "Olbers's paradox": {
   "title": "Olbers' paradox",
   "about": "Argument in astrophysics against the theory of an unchanging universe",
@@ -1208,6 +1223,11 @@
   "title": "Camera obscura",
   "about": "Optical device",
   "opens": "A camera obscura (pl. camerae obscurae or camera obscuras; from Latin camera obscūra 'dark chamber') is the natural phenomenon in which light passing through the small hole of a dark chamber or box will project an image of a scene outside the chamber (box) onto the surface opposite to the hole, resulting in an inverted (upside down) and reversed (left to right) projection of the view outside. Camera obscura refers to analogous constructions such as a darkened room, box or tent in which an exterior image is projected inside or onto a translucent screen viewed from outside. Camera obscuras with a lens in the opening have been used since the second half of the 16th century and became popular as aids for drawing and painting. The technology was developed further into the photographic camera in the first half of the 19th century, when camera obscura boxes were used to expose light-sensitive m"
+ },
+ "Triboluminescence": {
+  "title": "Triboluminescence",
+  "about": "Mechanical generation of light",
+  "opens": "Triboluminescence is a phenomenon in which light is generated when a material is mechanically pulled apart, ripped, scratched, crushed, or rubbed (see tribology). The phenomenon is not fully understood but appears in most cases to be caused by the separation and reunification of static electric charges, see also triboelectric effect. The term comes from the Greek τρίβειν (\"to rub\"; see tribology) and the Latin lumen (light). Triboluminescence can be observed when breaking sugar crystals and peeling adhesive tapes. Triboluminescence is often a synonym for fractoluminescence (a term mainly used when referring only to light emitted from fractured crystals). Triboluminescence differs from piezoluminescence in that a piezoluminescent material emits light when deformed, as opposed to broken. These are examples of mechanoluminescence, which is luminescence resulting from any mechanical action o"
  },
  "Fermi paradox": {
   "title": "Fermi paradox",
@@ -1233,6 +1253,21 @@
   "title": "Voyager Golden Record",
   "about": "Two phonograph records aboard NASA's Voyager spacecraft",
   "opens": "The Voyager Golden Records are two identical phonograph records, with one copy aboard each of the two Voyager spacecraft launched in 1977. The records contain sounds and data to reconstruct raster scan images selected to portray the diversity of life and culture on Earth, and are intended for any intelligent extraterrestrial life form who may find them. The records are a time capsule. Although neither Voyager spacecraft is heading toward any particular star, Voyager 1 will pass within 1.6 light-years' distance of the star Gliese 445, currently in the constellation Camelopardalis, in about 40,000 years. Carl Sagan noted that \"The spacecraft will be encountered and the record played only if there are advanced space-faring civilizations in interstellar space, but the launching of this 'bottle' into the cosmic 'ocean' says something very hopeful about life on this planet.\" "
+ },
+ "Gravitational lens": {
+  "title": "Gravitational lens",
+  "about": "Light bending by mass between source and observer",
+  "opens": "A gravitational lens is matter, such as a cluster of galaxies or a point particle, in sufficient quantity and density to bend light noticeably from a distant source as it travels toward an observer. The amount of gravitational lensing is described by Albert Einstein's general theory of relativity. If light is treated as corpuscles travelling at the speed of light, Newtonian physics also predicts the bending of light, but only half of that predicted by general relativity. Orest Khvolson (1924) and Frantisek Link (1936) are generally credited with being the first to discuss the effect in print, but it is more commonly associated with Einstein, who made unpublished calculations on it in 1912 and published an article on the subject in 1936. In 1937, Fritz Zwicky posited that galaxy clusters could act as gravitational lenses, a claim confirmed in 1979 by observation of the Twin QSO SBS 0957+5"
+ },
+ "Black hole": {
+  "title": "Black hole",
+  "about": "Compact astronomical body",
+  "opens": "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity, which describes gravitation as the curvature of spacetime, predicts that any sufficiently compact mass will form a black hole. The boundary of no escape is called the event horizon. In general relativity, crossing a black hole's event horizon traps an object inside but produces no locally detectable change. General relativity also predicts that every black hole should have a central singularity, where the curvature of spacetime is infinite. Objects whose gravitational fields are too strong for light to escape were first considered in the 18th century. In 1916, the first solution of general relativity that would characterise a black hole was found. By the late 1950s, this solution began to be interpreted physically as a region "
+ },
+ "Lagrange point": {
+  "title": "Lagrange point",
+  "about": "Equilibrium points near two orbiting bodies",
+  "opens": "In celestial mechanics, the Lagrange points (), also known as Lagrangian points or libration points, are points of equilibrium for small-mass objects under the gravitational influence of two massive orbiting bodies. Mathematically, this involves the solution of the restricted three-body problem. Normally, the two massive bodies exert an unbalanced gravitational force at a point, altering the orbit of any other celestial body at that point. At the Lagrange points, the gravitational forces of the two large bodies and the centrifugal pseudo-force balance each other. This can make Lagrange points an excellent location for satellites, as orbit corrections, and hence fuel requirements, needed to maintain the desired orbit are kept at a minimum. For any combination of two orbital bodies, there are five Lagrange points, L1 to L5, all in the orbital plane of the two large bodies. There are five L"
  },
  "Noether's theorem": {
   "title": "Noether's theorem",
@@ -1264,6 +1299,21 @@
   "about": "Thought experiment in quantum mechanics",
   "opens": "In quantum mechanics, Schrödinger's cat is a thought experiment concerning quantum superposition. In the thought experiment, a hypothetical cat inside a closed box may be considered to be simultaneously both alive and dead while it is unobserved, as a result of its fate being linked to a random subatomic event that may or may not occur. This experiment, viewed this way, is described as a paradox. This thought experiment was devised by physicist Erwin Schrödinger in 1935, in a discussion with Albert Einstein, to illustrate what Schrödinger saw as the problems of Niels Bohr and Werner Heisenberg's philosophical views on quantum mechanics. In Schrödinger's original formulation, a cat, a flask of poison, and a radioactive source are placed in a sealed box. If an internal radiation monitor such as a Geiger counter detects radioactivity (a single atom decaying), the flask is shattered, releasi"
  },
+ "Tennis racket theorem": {
+  "title": "Tennis racket theorem",
+  "about": "A rigid body with 3 distinct axes of inertia is unstable rotating about the middle axis",
+  "opens": "The tennis racket theorem, or intermediate axis theorem, is a kinetic phenomenon of classical mechanics which describes the movement of a rigid body with three distinct principal moments of inertia. It has also been dubbed the Dzhanibekov effect, after Soviet cosmonaut Vladimir Dzhanibekov, who noticed one of the theorem's logical consequences whilst in space in 1985. The effect was known for at least 150 years prior, having been described by Louis Poinsot in 1834 and included in standard physics textbooks such as Classical Mechanics by Herbert Goldstein throughout the 20th century. The theorem describes the following effect: rotation of an object around its first and third principal axes is stable, whereas rotation around its second principal axis (or intermediate axis) is not. This can be demonstrated by the following experiment: Hold a tennis racket at its handle, with its face being "
+ },
+ "Quasicrystal": {
+  "title": "Quasicrystal",
+  "about": "Ordered chemical structure with no repeating pattern",
+  "opens": "A quasiperiodic crystal, or quasicrystal, is a structure that is ordered but not periodic. A quasicrystalline pattern can continuously fill all available space, but it lacks translational symmetry. The discovery demonstrated that the presence of long-range order is not necessarily associated with periodicity. While crystals, according to the classical crystallographic restriction theorem, can possess only two-, three-, four-, and six-fold rotational symmetries, the Bragg diffraction pattern of quasicrystals shows sharp peaks with other symmetry orders—for instance, five-fold. Aperiodic tilings were discovered by mathematicians in the early 1960s, and some twenty years later, they were found to apply to the study of natural quasicrystals. The discovery of these aperiodic forms in nature has produced a paradigm shift in the field of crystallography. In crystallography, the quasicrystals we"
+ },
+ "Equivalence principle": {
+  "title": "Equivalence principle",
+  "about": "Hypothesis that inertial and gravitational masses are equivalent",
+  "opens": "The equivalence principle is the hypothesis that the observed equivalence of gravitational and inertial mass is a consequence of nature. The weak form, known for centuries, relates to masses of any composition in free fall taking the same trajectories and landing at identical times. The extended form by Albert Einstein requires special relativity to also hold in free fall and requires the weak equivalence to be valid everywhere. This form was a critical input for the development of the theory of general relativity. The strong form requires Einstein's form to work for stellar objects. Highly precise experimental tests of the principle limit possible deviations from equivalence to be very small."
+ },
  "Contrast effect": {
   "title": "Contrast effect",
   "about": "Cognitive bias",
@@ -1294,6 +1344,16 @@
   "about": "Technique of painting with small, distinct dots",
   "opens": "Pointillism (, also US: ) is a technique of painting in which small, distinct dots of color are applied in patterns to form an image. Georges Seurat and Paul Signac developed the technique in 1886, branching from Impressionism. The term \"Pointillism\" was coined by art critics in the late 1880s to ridicule the works of these artists, but is now used without its earlier pejorative connotation. The movement Seurat began with this technique is known as Neo-impressionism. The Divisionists used a similar technique of patterns to form images, though with larger cube-like brushstrokes."
  },
+ "Autostereogram": {
+  "title": "Autostereogram",
+  "about": "Visual illusion of 3D scene",
+  "opens": "An autostereogram is a two-dimensional (2D) image that can create the optical illusion of a three-dimensional (3D) scene. Autostereograms use only one image to accomplish the effect while normal stereograms require two. The 3D scene in an autostereogram is often unrecognizable until it is viewed properly, unlike typical stereograms. Viewing any kind of stereogram properly may cause the viewer to experience vergence–accommodation conflict. The optical illusion of an autostereogram is one of depth perception and involves stereopsis: depth perception arising from the different perspective each eye has of a three-dimensional scene, called binocular parallax. Individuals with disordered binocular vision and who cannot perceive depth may require a wiggle stereogram to achieve a similar effect. The simplest type of autostereogram consists of a horizontally repeating pattern, with small changes "
+ },
+ "Negative space": {
+  "title": "Negative space",
+  "about": "Space around an object",
+  "opens": "In art and design, negative space or negative volume is the empty space around and between the subject(s) of an image. In graphic design this is known as white space. Negative space may be most evident when the space around a subject, not the subject itself, forms an interesting or artistically relevant shape, and such space occasionally is used to artistic effect as the \"real\" subject of an image."
+ },
  "Hockney–Falco thesis": {
   "title": "Hockney–Falco thesis",
   "about": "Theory in art history",
@@ -1314,6 +1374,21 @@
   "about": "1917 sculpture by Elsa von Freytag-Loringhoven",
   "opens": "Fountain was a readymade sculpture attributed to Marcel Duchamp in 1917, consisting of a porcelain urinal signed \"R. Mutt\". The work is regarded by art historians and theorists of the avant-garde as a major landmark in 20th-century art. In April 1917, an ordinary piece of plumbing was submitted for the inaugural exhibition of the Society of Independent Artists, to be staged at the Grand Central Palace in New York. When explaining the purpose of his readymade sculpture, Duchamp stated they are \"everyday objects raised to the dignity of a work of art by the artist's act of choice.\" In Duchamp's presentation, the urinal's orientation was altered from its usual positioning. Fountain was not rejected by the committee, since Society rules stated that all works would be accepted from artists who paid the fee, but the work was never placed in the show area. Following that removal, Fountain was p"
  },
+ "Gods in Color": {
+  "title": "Gods in Color",
+  "about": "Travelling exhibition",
+  "opens": "Gods in Color or Gods in Colour (original title in German: Bunte Götter – Die Farbigkeit antiker Skulptur (\"Painted gods – the polychromy of ancient sculpture\") is a travelling exhibition of varying format and extent that has been shown in multiple cities worldwide. Its subject is ancient polychromy, i.e. the original, brightly painted, appearance of ancient sculpture and architecture."
+ },
+ "Golden ratio": {
+  "title": "Golden ratio",
+  "about": "Number, approximately 1.618",
+  "opens": "In mathematics, two quantities are in the golden ratio if their ratio is the same as the ratio of their sum to the larger of the two quantities. Expressed algebraically, for quantities ⁠a⁠ and ⁠b⁠ with ⁠a>b>0⁠, ⁠a⁠ is in a golden ratio to ⁠b⁠ if a+ba=ab=φ, where the Greek letter phi (⁠φ⁠ or ⁠ϕ⁠, or ⁠Φ⁠) denotes the golden ratio. The constant ⁠φ⁠ satisfies the quadratic equation ⁠φ2=φ+1⁠ and is an irrational number with a value of φ=1+52=1.618033988749.... The golden ratio was called the extreme and mean ratio by Euclid, and the divine proportion by Luca Pacioli; it also goes by other names. Mathematicians have studied the golden ratio's properties since antiquity. It is the ratio of a regular pentagon's diagonal to its side and thus appears in the construction of the dodecahedron and icosahedron. A golden rectangle – that is, a rectangle with an aspect ratio of ⁠φ⁠ – may be cut into a sq"
+ },
+ "Han van Meegeren": {
+  "title": "Han van Meegeren",
+  "about": "Dutch painter and art forger (1889–1947)",
+  "opens": "Henricus Antonius \"Han\" van Meegeren (Dutch: [ɦɛnˈrikʏs ɑnˈtoːnijəs ˈɦɑɱ‿vɑ‿ˈmeːɣərə(n)]; 10 October 1889 – 30 December 1947) was a Dutch painter and portraitist, considered one of the most ingenious art forgers of the 20th century. Van Meegeren became a national hero after World War II when it was revealed that he had sold a forged painting to Reichsmarschall Hermann Göring during the Nazi occupation of the Netherlands. Van Meegeren attempted to make a career as an artist, but art critics dismissed his work. He decided to prove his talent by forging paintings from the Dutch Golden Age, leading experts of the time accepted his paintings as genuine 17th-century works, including art collector Abraham Bredius. During World War II, Göring purchased one of Van Meegeren's \"Vermeers\", which became one of his most prized possessions. Following the war, Van Meegeren was arrested on a charge of se"
+ },
  "Pythagorean comma": {
   "title": "Pythagorean comma",
   "about": "Small interval between musical notes",
@@ -1333,6 +1408,11 @@
   "title": "AutoTune",
   "about": "Audio processor that alters pitch",
   "opens": "AutoTune is an audio processor software application released on September 19, 1997, by the American company Antares Audio Technologies. It uses a proprietary device to measure and correct pitch in music. It operates on different principles from the vocoder or talk box and produces different results. AutoTune can be used in both post-production music mixing and in real-time live performances. AutoTune was initially intended to disguise or correct off-key inaccuracies, allowing vocal tracks to be perfectly tuned. Cher's 1998 song \"Believe\" popularized the use of AutoTune to deliberately distort vocals, a technique that became known as the \"Cher effect\". It has since been used by many artists in different genres, including Daft Punk, Radiohead, T-Pain and Kanye West. In 2018, the music critic Simon Reynolds wrote that AutoTune had \"revolutionized popular music\", calling its use for effects "
+ },
+ "Polyrhythm": {
+  "title": "Polyrhythm",
+  "about": "Simultaneous use of two or more conflicting rhythms",
+  "opens": "Polyrhythm () is the simultaneous use of two or more rhythms that are not readily perceived as deriving from one another, or as simple manifestations of the same meter. The rhythmic layers may be the basis of an entire piece of music (cross-rhythm), or a momentary section. Polyrhythms can be distinguished from irrational rhythms, which can occur within the context of a single part; polyrhythms require at least two rhythms to be played concurrently, one of which is typically an irrational rhythm. Concurrently in this context means within the same rhythmic cycle. The underlying pulse, whether explicit or implicit can be considered one of the concurrent rhythms. For example, the son clave is polyrhythmic because its three section suggests a different meter from the pulse of the entire pattern. "
  },
  "4′33″": {
   "title": "4′33″",
@@ -1358,6 +1438,11 @@
   "title": "Overtone singing",
   "about": "Style of multiphonic singing",
   "opens": "Overtone singing, also known as overtone chanting, harmonic singing, polyphonic overtone singing, or diphonic singing, is a singing technique in which the vocalist produces two distinct pitches at the same time. From a fundamental pitch made by a human voice, harmonic overtones can be selectively amplified through manipulating the dimensions and the shape of the resonant cavities of the mouth and the pharynx. Overtone singing should not be confused with throat singing, although many throat singing techniques include overtone singing. While overtone singing involves careful manipulation of the vocal tract, throat singing mostly involves the voice source. "
+ },
+ "Amen break": {
+  "title": "Amen break",
+  "about": "Widely sampled drum break",
+  "opens": "The Amen break is a drum break that has been widely sampled in popular music. It comes from the 1969 instrumental track \"Amen, Brother\" by the American soul group the Winstons, released as the B-side of the 1969 single \"Color Him Father\". The drum break lasts seven seconds and was performed by Gregory Coleman. With the rise of hip-hop in the 1980s, the Amen break was used in hits including \"Straight Outta Compton\" by N.W.A and \"Keep It Going Now\" by Rob Base & DJ E-Z Rock. In the 1990s, it became a staple of drum and bass and jungle music. It has been used in thousands of tracks of various genres, making it one of the most sampled recordings in music history. The Winstons received no royalties for the sample. The bandleader, Richard Lewis Spencer, was not aware of its use until 1996, after the statute of limitations for copyright infringement had passed. He condemned its use as plagiaris"
  },
  "Pareidolia": {
   "title": "Pareidolia",
