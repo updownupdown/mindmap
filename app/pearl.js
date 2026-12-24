@@ -13,6 +13,7 @@ import * as store from './store.js';
 import { $, CAT, ICON, esc } from './ui.js';
 import { prefs } from './prefs.js';
 import { back } from './main.js';
+import { keepPlace } from './place.js';
 import { slug } from './wiki.js';
 
 let credits = null;
@@ -88,6 +89,7 @@ export function showPearl(page, p) {
     const n = text.querySelector('[data-near]');
     finish(n && n.dataset.near.split(',').map((s) => pearl(s.trim())).filter(Boolean));
     n?.remove();
+    ends.push(keepPlace(page, text, $('footer', page), p.id));
   }).catch((err) => {
     console.error(err); if (gone) return;
     text.innerHTML = `<p>${esc(p.h)}</p><p class="wait">${navigator.onLine ? 'The rest of this pearl didn’t load. Try opening it again.' : 'You’re offline, and this pearl isn’t saved on this device yet.'}</p>`;
@@ -96,7 +98,7 @@ export function showPearl(page, p) {
   return () => { gone = true; ends.forEach((f) => f()); };
 }
 
-function guess(box) {
+export function guess(box) {
   const all = [...box.querySelectorAll('button')];
   box.addEventListener('click', (e) => {
     const b = e.target.closest('button');
@@ -105,7 +107,7 @@ function guess(box) {
     all.forEach((x) => { x.disabled = true; if ('right' in x.dataset) x.classList.add('right'); else if (x === b) x.classList.add('wrong'); });
     const said = box.querySelector('.reveal');
     said?.setAttribute('role', 'status');
-    box.dispatchEvent(new CustomEvent('guessed', { bubbles: true, detail: { right: 'right' in b.dataset } }));
+    box.dispatchEvent(new CustomEvent('guessed', { bubbles: true, detail: { right: 'right' in b.dataset, button: b } }));
   });
 }
 

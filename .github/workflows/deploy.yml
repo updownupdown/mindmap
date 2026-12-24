@@ -29,7 +29,8 @@ jobs:
           VERSION="$(date -u +%Y.%m.%d-%H%M)-$(git rev-parse --short HEAD)"
           mkdir -p _site/data
           cp -r index.html manifest.webmanifest sw.js app icons fonts pearls demos photos _site/
-          cp data/pearls.json _site/data/
+          cp data/pearls.json data/questions.json _site/data/
+          python3 tools/search.py _site/data/search.json
           touch _site/.nojekyll
           sed -i "s/__VERSION__/${VERSION}/g" _site/sw.js _site/app/settings.js
           cd _site

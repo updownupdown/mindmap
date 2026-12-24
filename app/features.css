@@ -1,0 +1,34 @@
+/* Suggestions, search results, picking up where you left off, and Test me. */
+
+/* Three to choose from, where the map's dock sits */
+.trio { position: absolute; left: 0; right: 0; bottom: 0; padding: 34px 14px calc(12px + var(--bottom)); background: linear-gradient(transparent, var(--ground) 30px); }
+.trio header { display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
+.trio h2 { font-size: 15px; font-weight: 400; color: var(--muted); }
+.trio header button { min-height: 44px; padding: 0 4px; font-size: 15px; color: var(--text); }
+.trio > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.trio [data-id] { display: grid; justify-items: center; align-content: start; gap: 6px; min-width: 0; padding: 6px 2px; text-align: center; }
+.trio canvas { width: 62px; height: 62px; }
+.trio b { max-width: 100%; font-size: 15px; font-weight: 500; line-height: 1.25; text-wrap: balance; overflow-wrap: break-word; }
+.more-ideas { position: absolute; right: 10px; bottom: calc(100px + var(--bottom)); min-height: 44px; padding: 0 18px; border-radius: 22px; background: var(--plate); font-size: 15px; font-weight: 500; }
+.ideas { width: min(420px, 100%); margin-top: 44px; text-align: left; }
+.ideas h2 { margin-bottom: 8px; font-size: 16px; font-weight: 400; color: var(--muted); }
+.ideas .row b { color: var(--text); }
+.ideas .btn { margin-top: 14px; }
+
+/* Search */
+.row mark { background: none; color: var(--text); font-weight: 500; }
+.rows .try { margin: 4px 0 10px; }
+
+/* Where you left off */
+.resumed { position: fixed; z-index: 3; right: 0; left: 0; bottom: calc(18px + var(--bottom)); display: flex; align-items: center; gap: 6px; width: max-content; max-width: calc(100% - 24px); margin: 0 auto; padding: 0 6px 0 20px; border-radius: 24px; background: #202428; font-size: 15px; color: var(--soft); }
+.resumed button { min-height: 48px; padding: 0 14px; font-weight: 500; color: var(--text); }
+
+/* Test me */
+.test .turn { margin-left: auto; font-weight: 400; color: var(--muted); }
+.test .guess { margin-top: 8px; }
+.test .missed { margin: 40px 0 8px; font-size: 20px; font-weight: 400; }
+
+@media (min-width: 900px) {
+  .trio, .more-ideas { display: none; }
+  .resumed { left: var(--side); }
+}

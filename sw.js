@@ -5,8 +5,8 @@
 //   2.5 seconds the cached copy answers, so a weak signal never holds the app up.
 const VERSION = 'mindmap-__VERSION__';
 const FILES = [
-  './', './index.html', './manifest.webmanifest', './data/pearls.json', './photos/credits.json',
-  './app/styles.css', './app/main.js', './app/data.js', './app/store.js', './app/ui.js', './app/glass.js', './app/shader.js', './app/aura.js', './app/prefs.js', './app/map.js', './app/pearl.js', './app/reader.js', './app/settings.js', './app/wiki.js',
+  './', './index.html', './manifest.webmanifest', './data/pearls.json', './data/questions.json', './photos/credits.json',
+  './app/styles.css', './app/main.js', './app/data.js', './app/store.js', './app/ui.js', './app/glass.js', './app/shader.js', './app/aura.js', './app/prefs.js', './app/map.js', './app/pearl.js', './app/reader.js', './app/settings.js', './app/wiki.js', './app/search.js', './app/suggest.js', './app/place.js', './app/test.js', './app/features.css',
   './demos/kit.js',
   './icons/mark.png', './icons/icon-192.png', './icons/favicon-64.png',
   './fonts/outfit-latin-wght-normal.woff2', './fonts/outfit-latin-ext-wght-normal.woff2',
@@ -19,6 +19,7 @@ self.addEventListener('install', (event) => {
     // The map's own data says which pearls are written.
     const map = await (await cache.match('./data/pearls.json')).json();
     const demos = new Set();
+    await cache.add(fresh('./data/search.json')).catch(() => {}); // search still finds titles without it
     await Promise.allSettled(map.pearls.filter((p) => p[7]).map(async ([id]) => {
       const res = await fetch(fresh(`./pearls/${id}.html`)); if (!res.ok) return;
       await cache.put(`./pearls/${id}.html`, res.clone());
