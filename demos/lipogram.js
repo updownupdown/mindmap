@@ -3,7 +3,7 @@ import { panel } from './kit.js';
 export default function lipogram(box, { ink }) {
   const $ = panel(box, `
     <label class="slide" for="lip"><span>Say what you did this morning, without the letter e</span></label>
-    <textarea id="lip" rows="4" autocapitalize="sentences" autocomplete="off" spellcheck="false" style="width:100%;padding:14px;border:0;border-radius:14px;background:var(--plate);box-shadow:inset 0 0 0 1px #4A5056;color:var(--text);font:inherit;font-size:18px;resize:vertical"></textarea>
+    <textarea id="lip" rows="4" autocapitalize="sentences" autocomplete="off" spellcheck="false" style="width:100%;padding:14px;border:0;border-radius:14px;background:var(--plate-2);color:var(--text);font:inherit;font-size:18px;resize:vertical"></textarea>
     <p class="big"><b id="w">0 words</b> <span id="s">Not one e so far.</span></p>
     <p class="note" id="n">Most of us can’t get past the first few words.</p>`);
   const t = $('#lip'); let no = 0;

@@ -12,7 +12,7 @@ const REST = ['Please go on.', 'What does that suggest to you?', 'I see. Tell me
 export default function eliza(box, { color }) {
   const $ = panel(box, `
     <div id="l" style="height:230px;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:2px" role="log"></div>
-    <form id="f" style="display:flex;gap:8px;margin-top:12px"><input id="i" type="text" maxlength="120" autocomplete="off" aria-label="Say something" placeholder="I’m worried about…" style="flex:1 1 0;width:0;min-width:0;padding:12px 14px;border-radius:12px;border:1px solid #3A4147;background:#15181B;color:#F3F1EC;font:inherit"><button class="btn main" style="flex:none;width:auto;min-width:0;padding:0 18px;margin:0">Say it</button></form>
+    <form id="f" style="display:flex;gap:8px;margin-top:12px"><input id="i" type="text" maxlength="120" autocomplete="off" aria-label="Say something" placeholder="I’m worried about…" style="flex:1 1 0;width:0;min-width:0;padding:12px 14px;border-radius:12px;border:0;background:var(--plate-2);color:#F3F1EC;font:inherit"><button class="btn main" style="flex:none;width:auto;min-width:0;padding:0 18px;margin:0">Say it</button></form>
     <p class="note" id="n">Nothing that you type here leaves your device.</p>`);
   const used = {}; const pick = (k, a) => a[used[k] = ((used[k] ?? -1) + 1) % a.length];
   const say = (t, me) => { const p = document.createElement('p'); p.textContent = t; p.style.cssText = `margin:0;padding:9px 13px;border-radius:14px;max-width:84%;font-size:16px;line-height:1.35;align-self:${me ? 'flex-end' : 'flex-start'};background:${me ? '#2A3036' : color};color:${me ? '#F3F1EC' : '#0B0C0E'}`; $('#l').append(p); $('#l').scrollTop = 1e6; };
