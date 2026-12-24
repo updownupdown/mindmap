@@ -146,3 +146,11 @@ stick-chart.jpg | Micronesian navigational chart.jpg | 900
 nyos-lake.jpg | Nyos Lake.jpg | 1000
 einstein-cross.jpg | Einstein cross.jpg | 800
 painted-archer.jpg | Aphaia pediment polychrome model W-XI Glyptothek Munich.jpg | 900
+dry-falls-c.jpg | Dry Falls Washington.jpg | 1000
+dry-falls-d.jpg | Dry Falls, Washington.jpg | 1000
+dry-falls-e.jpg | Dry Falls WA.jpg | 1000
+dry-falls-f.jpg | Dry Falls, WA.jpg | 1000
+dry-falls-g.jpg | Dry Falls 1.jpg | 1000
+dry-falls-h.jpg | Dry Falls Panorama.jpg | 1000
+dry-falls-i.jpg | Dry Falls.JPG | 1000
+dry-falls-j.jpg | Sun Lakes-Dry Falls State Park.jpg | 1000

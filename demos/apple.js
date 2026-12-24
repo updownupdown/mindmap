@@ -1,0 +1,12 @@
+// Which apple is closest to what you see with your eyes closed?
+import { panel } from './kit.js';
+const SAY = ['As clear as real seeing. If that’s how everything looks to you, you may be at the far end of the scale. It’s called hyperphantasia.', 'Fairly clear and lively. Many people are about here.', 'Somewhat clear, but not like seeing. Many people are about here, too.', 'Dim and vague, more of a hint than a picture.', 'No picture at all. You know that you’re thinking of an apple, and that’s it. That’s aphantasia.'];
+const BODY = 'M50 34C40 24 16 26 15 54 14 78 32 94 42 92 46 91 48 89 50 89 52 89 54 91 58 92 68 94 86 78 85 54 84 26 60 24 50 34Z';
+const STEM = '<path d="M50 34C49 26 52 18 57 13" fill="none" stroke="#7A5434" stroke-width="4" stroke-linecap="round"/><path d="M54 23C60 12 74 11 80 15 76 25 64 29 54 23Z" fill="#6FA04B"/>';
+const PICS = [`<path d="${BODY}" fill="#C8392F"/><path d="M20 62C22 80 34 90 42 90 60 92 80 76 82 52 74 76 44 84 20 62Z" fill="#8E1F1D"/><path d="M26 44C29 36 36 34 41 36 36 40 32 48 31 57 27 55 25 50 26 44Z" fill="#F4B7A4"/><path d="M52 36C62 32 74 38 77 50" fill="none" stroke="#E8A04A" stroke-width="3" opacity=".6"/>${STEM}`,
+  `<path d="${BODY}" fill="#B9423A"/>${STEM}`, `<g opacity=".62"><path d="${BODY}" fill="#8F5B57"/><path d="M50 34C49 26 52 18 57 13" fill="none" stroke="#7D726B" stroke-width="4"/></g>`, `<path d="${BODY}" fill="none" stroke="#7C8388" stroke-width="2" stroke-dasharray="5 6" opacity=".7"/>`, ''];
+
+export default function apple(box) {
+  const $ = panel(box, `<p class="note">Close your eyes and picture an apple. Take your time. Then tap the one that comes closest.</p><div id="k" style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px">${PICS.map((p, i) => `<button class="chip" data-i="${i}" aria-pressed="false" aria-label="Apple ${i + 1} of 5, from clear to nothing" style="padding:4px;min-width:0;border-radius:12px;background:#0B0E10"><svg viewBox="0 0 100 100" style="width:100%;display:block;pointer-events:none">${p}</svg></button>`).join('')}</div><p class="note" id="n" style="min-height:5.6em" aria-live="polite"></p>`);
+  $('#k').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; $('#k').querySelectorAll('button').forEach((x) => { const on = x === b; x.setAttribute('aria-pressed', on); x.style.outline = on ? '2px solid #F3F1EC' : ''; }); $('#n').textContent = SAY[b.dataset.i]; };
+}

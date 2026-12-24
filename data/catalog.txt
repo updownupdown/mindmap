@@ -368,23 +368,31 @@ The blind spot | Blind spot (vision) | L | There’s a hole in your sight, and y
 Rubber hand illusion | Rubber hand illusion | L | It takes about a minute to adopt a fake hand.
 Inattentional blindness | Inattentional blindness | A | You can watch a gorilla walk past and not see it.
 Blindsight | Blindsight | B | Some blind people can dodge things they can’t see.
+Hollow-face illusion | Hollow-Face illusion | A | Turn a mask round and look inside. The face pops back out.
+Moon illusion | Moon illusion | C | That huge moon on the horizon would fit behind a pea.
+The stopped clock | Chronostasis | E | The first second you see on a clock is longer than the others.
 - Memory
 Zeigarnik effect | Zeigarnik effect | D | Unfinished things have a way of following you home.
 Method of loci | Method of loci | D | Memorise anything by walking through an imaginary house.
 Peak–end rule | Peak–end rule | P | You remember the most intense moment, and the last one.
 Doorway effect | Doorway effect | D | Why you forget what you came into the room for.
 Frequency illusion | Frequency illusion | N | Learn a new word and suddenly it’s everywhere.
+Testing effect | Testing effect | W | The best way to remember this page is to close it.
+False memory | False memory | P | You can remember, clearly and in colour, what never happened.
 - Crooked thinking
 Survivorship bias | Survivorship bias | N | Put the armour where the returning planes have no holes.
 Sunk cost fallacy | Sunk cost | P | The money’s gone. So why are you still in the queue?
 IKEA effect | IKEA effect | D | We love the wobbly shelf because we built it.
 Anchoring effect | Anchoring effect | N | The first number you hear does the haggling for you.
 Curse of knowledge | Curse of knowledge | W | Once you know it, you can’t remember not knowing it.
+Dunning–Kruger effect | Dunning–Kruger effect | N | The famous graph can be made out of pure chance.
 - Being someone
 Flow | Flow (psychology) | D | The hours vanish when it’s just hard enough.
 Split-brain | Split-brain | L | Cut one cable and a brain can disagree with itself.
 Sonder | The Dictionary of Obscure Sorrows | W | Every passer-by has a life as full as yours.
 Phineas Gage | Phineas Gage | B | An iron rod went through his head. He talked on the way to the doctor.
+Theory of mind | Theory of mind | L | One day when you were about four, you found out that people can be wrong.
+Aphantasia | Aphantasia | B | Some people can’t picture an apple, and didn’t know that you can.
 
 = E Earth and time
 - Restless planet
@@ -394,12 +402,17 @@ Geomagnetic reversal | Geomagnetic reversal | C | North has been south, many tim
 The great ocean conveyor | Thermohaline circulation | C | A slow river in the sea takes centuries to go round.
 When the Sahara was green | African humid period | L | Hippos once swam where the Sahara is now.
 Ball lightning | Ball lightning | C | People have seen it for centuries. Nobody can explain it.
+The lake that exploded | Lake Nyos disaster | C | One night, a lake let out its breath, and 1,746 people died.
+Carrington Event | Carrington Event | C | In 1859, the Sun sent telegrams through wires with no battery.
+The orphan tsunami | 1700 Cascadia earthquake | P | A wave hit Japan with no earthquake. It took 300 years to find it.
 - Deep time
 Deep time | Deep time | N | Squeeze Earth’s past into a day, and history is the last tenth of a second.
 Great Oxidation Event | Great Oxidation Event | L | Oxygen was once a catastrophe.
 The day the dinosaurs died | Cretaceous–Paleogene extinction event | C | It happened on one very bad day, probably in spring.
 The White Sands footprints | White Sands footprints | P | Someone carried a child across the mud in the Ice Age.
 Doggerland | Doggerland | P | There’s a drowned country under the North Sea.
+When the Mediterranean dried up | Messinian salinity crisis | C | There was once a desert of salt, kilometres below the sea.
+Missoula floods | Missoula floods | P | He said that a giant flood had carved the land. They laughed for 40 years.
 - Calendars and clocks
 The missing eleven days | Adoption of the Gregorian calendar | P | Britain went to bed on the 2nd and woke on the 14th.
 Dendrochronology | Dendrochronology | L | Tree rings can date a beam to the exact year.
@@ -412,3 +425,6 @@ Columbian exchange | Columbian exchange | L | Italy had no tomatoes until the 15
 Dancing plague of 1518 | Dancing plague of 1518 | M | People danced in the street for days and couldn’t stop.
 Year Without a Summer | Year Without a Summer | C | A volcano cancelled summer and gave us Frankenstein.
 Palimpsest | Palimpsest | W | Scrape off the prayer and there’s Archimedes.
+Reading the burnt scrolls | Herculaneum papyri | T | A library turned to charcoal in AD 79. We’re just starting to read it.
+Finding Hawaii | Polynesian navigation | P | How to hit a dot in the Pacific with no map, compass or clock.
+A warning for 10,000 years | Long-term nuclear waste warning messages | W | How do you say “don’t dig here” to somebody who shares no word with you?

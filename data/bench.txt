@@ -9,14 +9,11 @@ L | Telomere | Telomere | E | Every chromosome wears a cap that shortens with ag
 L | Handicap principle | Handicap principle | P | A peacock’s tail works because it’s a terrible idea.
 L | Junk DNA | Junk DNA | W | Only a small slice of your DNA spells out proteins.
 M | Reminiscence bump | Reminiscence bump | E | Your late teens take up more room than they should.
-M | Testing effect | Testing effect | D | Trying to remember beats reading it again.
 M | Cryptomnesia | Cryptomnesia | W | Your brilliant new idea may be somebody else’s.
 M | Déjà vu | Déjà vu | E | A memory of something that never happened before.
-M | Dunning–Kruger effect | Dunning–Kruger effect | P | It takes skill to notice that you have none.
 M | Hindsight bias | Hindsight bias | E | It was obvious all along, once you knew.
 M | Overview effect | Overview effect | C | Seeing Earth from orbit changes the people who see it.
 M | Hedonic treadmill | Hedonic treadmill | P | Win the lottery, and before long you’re you again.
-M | Theory of mind | Theory of mind | L | At about four, you find out other people can be wrong.
 M | Cocktail party effect | Cocktail party effect | P | Your name cuts through a room full of noise.
 N | Gambler’s fallacy | Gambler’s fallacy | M | The coin has no idea what it did last time.
 N | Pigeonhole principle | Pigeonhole principle | P | Two people in London have the same number of hairs.
