@@ -147,7 +147,7 @@
  "Difference engine": {
   "title": "Difference engine",
   "about": "Automatic mechanical calculator",
-  "opens": "A difference engine is an automatic mechanical calculator designed to tabulate polynomial functions. It was designed in the 1820s, and was created by Charles Babbage. The name difference engine is derived from the method of finite differences, a way to interpolate or tabulate functions by using a small set of polynomial co-efficients. Some of the most common mathematical functions used in engineering, science and navigation are built from logarithmic and trigonometric functions, which can be approximated by polynomials, so a difference engine can compute many useful tables. "
+  "opens": "A difference engine is an automatic mechanical calculator designed to tabulate polynomial functions. It was designed in the 1820s, and was created by Charles Babbage. The name difference engine is derived from the method of finite differences, a way to interpolate or tabulate functions by using a small set of polynomial co-efficients. Some of the most common mathematical functions used in engineering, science and navigation are built from logarithmic and trigonometric functions, which can be approximated by polynomials, so a difference engine can compute many useful tables."
  },
  "Affordance": {
   "title": "Affordance",
@@ -172,7 +172,7 @@
  "Kintsugi": {
   "title": "Kintsugi",
   "about": "Japanese pottery repair method with gold lacquer",
-  "opens": "Kintsugi (Japanese: [kɪnˈtsuːɡi] or [kʲint͡sɯɡʲi]; Japanese: 金継ぎ, lit. 'golden joinery'), also known as kintsukuroi (金繕い, \"golden repair\"), is the Japanese art of repairing broken pottery by mending the areas of breakage with urushi lacquer dusted or mixed with powdered gold, silver, or platinum. The method is similar to the maki-e technique. As a philosophy, it treats breakage and repair as part of the history of an object, rather than something to disguise."
+  "opens": "Kintsugi (Japanese: [kɪnˈtsuːɡi] or [kʲint͡sɯɡʲi]; Japanese: 金継ぎ, lit. 'golden joinery'), also known as kintsukuroi (金繕い, \"golden repair\"), is the Japanese art of repairing broken pottery by mending the areas of breakage with urushi lacquer dusted or mixed with powdered gold, silver, or platinum. The method is similar to the maki-e technique. As a philosophy, it treats breakage and repair as part of the history of an object, rather than something to disguise. "
  },
  "Anamorphosis": {
   "title": "Anamorphosis",
@@ -202,12 +202,12 @@
  "Braess's paradox": {
   "title": "Braess's paradox",
   "about": "Paradox related to increasing roadway capacity",
-  "opens": "Braess's paradox is the observation that adding one or more roads to a road network can slow down overall traffic flow through it. The paradox was first discovered by, and later named after, the German mathematician Dietrich Braess in 1968. The paradox may have analogies in electrical power grids and biological systems. It has been suggested that, in theory, the improvement of a malfunctioning network could be accomplished by removing certain parts of it. The paradox has been used to explain instances of improved traffic flow when existing major roads are closed. "
+  "opens": "Braess's paradox is the observation that adding one or more roads to a road network can slow down overall traffic flow through it. The paradox was first discovered by, and later named after, the German mathematician Dietrich Braess in 1968. The paradox may have analogies in electrical power grids and biological systems. It has been suggested that, in theory, the improvement of a malfunctioning network could be accomplished by removing certain parts of it. The paradox has been used to explain instances of improved traffic flow when existing major roads are closed."
  },
  "Goodhart's law": {
   "title": "Goodhart's law",
   "about": "Impact of control on statistics",
-  "opens": "Goodhart's law is an economic systems observation expressed in various ways, such as \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea in a 1975 article on monetary policy in the United Kingdom: Any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes. "
+  "opens": "Goodhart's law is an economic systems observation expressed in various ways, such as \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea in a 1975 article on monetary policy in the United Kingdom: Any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes."
  },
  "Jevons paradox": {
   "title": "Jevons paradox",
@@ -237,7 +237,7 @@
  "Focal point (game theory)": {
   "title": "Focal point (game theory)",
   "about": "Concept in game theory",
-  "opens": "In game theory, a focal point (or Schelling point) is a solution that people tend to choose by default in the absence of communication in order to avoid coordination failure. The concept was introduced by the American economist Thomas Schelling in his book The Strategy of Conflict (1960). Schelling states that \"[p]eople can often concert their intentions or expectations with others if each knows that the other is trying to do the same\" in a cooperative situation (p. 57), so their action would converge on a focal point which has some kind of prominence compared with the environment. However, the conspicuousness of the focal point depends on time, place and people themselves. It may not be a definite solution. "
+  "opens": "In game theory, a focal point (or Schelling point) is a solution that people tend to choose by default in the absence of communication in order to avoid coordination failure. The concept was introduced by the American economist Thomas Schelling in his book The Strategy of Conflict (1960). Schelling states that \"[p]eople can often concert their intentions or expectations with others if each knows that the other is trying to do the same\" in a cooperative situation (p. 57), so their action would converge on a focal point which has some kind of prominence compared with the environment. However, the conspicuousness of the focal point depends on time, place and people themselves. It may not be a definite solution."
  },
  "The Market for Lemons": {
   "title": "The Market for Lemons",
@@ -322,7 +322,7 @@
  "Umami": {
   "title": "Umami",
   "about": "One of the five basic tastes",
-  "opens": "Umami ( from Japanese: うま味, pronounced [ɯmami]), or savoriness, is one of the five basic tastes. It is characteristic of broths and cooked meats. People taste umami through taste receptors that typically respond to glutamates and nucleotides, which are widely present in meat broths and fermented products. Glutamates are commonly added to some foods in the form of monosodium glutamate (MSG), and nucleotides are commonly added in the form of disodium guanylate, inosine monophosphate (IMP) or guanosine monophosphate (GMP). Since umami has its own receptors rather than arising out of a combination of the traditionally recognized taste receptors, scientists now consider umami to be a distinct taste. Food, beverages, or condiments that have a strong umami flavor include meats, shellfish, fish (including fish sauce and preserved fish such as Maldives fish, katsuobushi, sardines, and anchovies),"
+  "opens": "Umami ( from Japanese: うま味, pronounced [ɯmami]), or savoriness, is one of the five basic tastes (saltiness, sweetness, bitterness, sourness, and savoriness). It is characteristic of broths and cooked meats. People taste umami through taste receptors that typically respond to glutamates and nucleotides, which are widely present in meat broths and fermented products. Glutamates are commonly added to some foods in the form of monosodium glutamate (MSG), and nucleotides are commonly added in the form of disodium guanylate, inosine monophosphate (IMP) or guanosine monophosphate (GMP). Since umami has its own receptors rather than arising out of a combination of the traditionally recognized taste receptors, scientists now consider umami to be a distinct taste. Food, beverages, or condiments that have a strong umami flavor include meats, shellfish, fish (including fish sauce and preserved fish "
  },
  "Capsaicin": {
   "title": "Capsaicin",
@@ -332,7 +332,7 @@
  "Miraculin": {
   "title": "Miraculin",
   "about": "Protein with taste-modifying activity",
-  "opens": "Miraculin is a taste modifier, a glycoprotein extracted from the fruit of Synsepalum dulcificum. The berry, also known as the miracle fruit, was documented by explorer Chevalier des Marchais, who searched for many different fruits during a 1725 excursion to its native West Africa. Miraculin itself does not taste sweet. When taste buds are exposed to miraculin, the protein binds to the sweetness receptors. This causes normally sour-tasting acidic foods, such as citrus, to be perceived as sweet. The effect can last for one or two hours."
+  "opens": "Miraculin is a taste modifier, a glycoprotein extracted from the fruit of Synsepalum dulcificum. The berry, also known as the miracle fruit, was documented by explorer Chevalier des Marchais, who searched for many different fruits during a 1725 excursion to its native West Africa. Miraculin itself does not taste sweet. When taste buds are exposed to miraculin, the protein binds to the sweetness receptors. This causes normally sour-tasting acidic foods, such as citrus, to be perceived as sweet. The effect can last for one or two hours. "
  },
  "Nixtamalization": {
   "title": "Nixtamalization",
@@ -352,7 +352,7 @@
  "Kopi luwak": {
   "title": "Kopi luwak",
   "about": "Indonesian coffee",
-  "opens": "Kopi luwak (Indonesian pronunciation: [ˈkopi ˈlu.aʔ]), also known as civet coffee, is a coffee that consists of partially digested coffee cherries, which have been eaten and defecated by the Asian palm civet (Paradoxurus hermaphroditus). The cherries are fermented as they pass through a civet's intestines, and after being defecated with other fecal matter, they are collected. Although kopi luwak is a form of processing rather than a variety of coffee, it is known as one of the most expensive coffees in the world, with retail prices reaching $100 per kilogram ($45/lb) for farmed beans and $1,000 per kilogram ($450/lb) for wild-collected beans. Another epithet for it is the \"Holy Grail of coffees\". "
+  "opens": "Kopi luwak (Indonesian pronunciation: [ˈkopi ˈlu.aʔ]), also known as civet coffee, is a coffee that consists of partially digested coffee cherries, which have been eaten and defecated by the Asian palm civet (Paradoxurus hermaphroditus). The cherries are fermented as they pass through a civet's intestines, and after being defecated with other fecal matter, they are collected. Although kopi luwak is a form of processing rather than a variety of coffee, it is known as one of the most expensive coffees in the world, with retail prices reaching $100 per kilogram ($45/lb) for farmed beans and $1,000 per kilogram ($450/lb) for wild-collected beans. Another epithet for it is the \"Holy Grail of coffees\"."
  },
  "Fortune cookie": {
   "title": "Fortune cookie",
@@ -362,7 +362,7 @@
  "Hawaiian pizza": {
   "title": "Hawaiian pizza",
   "about": "Canadian pizza topped with pineapple",
-  "opens": "Hawaiian pizza is a pizza invented in Canada, topped with pineapple, tomato sauce, mozzarella cheese, and either ham or bacon. "
+  "opens": "Hawaiian pizza is a pizza invented in Canada, topped with pineapple, tomato sauce, mozzarella cheese, and either ham or bacon."
  },
  "Cavendish banana": {
   "title": "Cavendish banana",
@@ -457,7 +457,7 @@
  "Turritopsis dohrnii": {
   "title": "Turritopsis dohrnii",
   "about": "Species of small, biologically immortal jellyfish",
-  "opens": "Turritopsis dohrnii, commonly known as the immortal jellyfish, is a species of small, biologically immortal Medusozoa (jellyfish) found worldwide in temperate to tropic waters. It is one of the few known cases of an animal capable of completely reverting to a sexually immature, sedentary polyps colonial stage after having reached sexual maturity as a solitary individual. Like most other hydrozoans, T. dohrnii begin their lives as tiny, free-swimming larvae known as planulae. As a planula settles down, it gives rise to a colony of polyps that are attached to the sea floor. All the polyps and medusa arising from a single planula are clones. The polyps form into an extensively branched form, which is not commonly seen in most jellyfish. Jellyfish, also known as medusae, then bud off these polyps and continue their life in a free-swimming form, eventually becoming sexually mature. When sexua"
+  "opens": "Turritopsis dohrnii, commonly known as the immortal jellyfish, is a species of small, biologically immortal Medusozoa (jellyfish) found worldwide in temperate to tropic waters. It is one of the few known cases of an animal capable of completely reverting to a sexually immature, sedentary polyp colonial stage after having reached sexual maturity as a solitary individual. Like most other hydrozoans, T. dohrnii begin their lives as tiny, free-swimming larvae known as planulae. As a planula settles down, it gives rise to a colony of polyps that are attached to the sea floor. All the polyps and medusa arising from a single planula are clones. The polyps form into an extensively branched form, which is not commonly seen in most jellyfish. Jellyfish, also known as medusae, then bud off these polyps and continue their life in a free-swimming form, eventually becoming sexually mature. When sexual"
  },
  "Umwelt": {
   "title": "Umwelt",
@@ -517,7 +517,7 @@
  "Garden-path sentence": {
   "title": "Garden-path sentence",
   "about": "Sentence that starts in a way that a reader's likely interpretation will be wrong",
-  "opens": "A garden-path sentence is a grammatically correct sentence that starts in such a way that a reader's most likely interpretation will be incorrect; the reader is lured into a parse that turns out to be a dead end or yields a clearly unintended meaning. Garden path refers to the saying \"to be led down [or up] the garden path\", meaning to be deceived, tricked, or seduced. In A Dictionary of Modern English Usage (1926), Fowler describes such sentences as unwittingly laying a \"false scent\". It is a special type of sentence that creates a momentarily ambiguous interpretation because it contains a word or phrase that can be interpreted in multiple ways. When read, the sentence seems to be grammatically incorrect and nonsensical, and often requires careful parsing to understand correctly. Garden-path sentences are not usually desirable in writing that is intended to communicate clearly. "
+  "opens": "A garden-path sentence is a grammatically correct sentence that starts in such a way that a reader's most likely interpretation will be incorrect; the reader is lured into a parse that turns out to be a dead end or yields a clearly unintended meaning. Garden path refers to the saying \"to be led down [or up] the garden path\", meaning to be deceived, tricked, or seduced. In A Dictionary of Modern English Usage (1926), Fowler describes such sentences as unwittingly laying a \"false scent\". It is a special type of sentence that creates a momentarily ambiguous interpretation because it contains a word or phrase that can be interpreted in multiple ways. When read, the sentence seems to be grammatically incorrect and nonsensical, and often requires careful parsing to understand correctly. Garden-path sentences are not usually desirable in writing that is intended to communicate clearly."
  },
  "Phonestheme": {
   "title": "Phonestheme",
@@ -532,7 +532,7 @@
  "Nicaraguan Sign Language": {
   "title": "Nicaraguan Sign Language",
   "about": "Deaf-community sign language",
-  "opens": "Nicaraguan Sign Language (ISN; Spanish: Idioma de Señas de Nicaragua) is a sign language developed by deaf children in several schools in Nicaragua."
+  "opens": "Nicaraguan Sign Language (ISN; Spanish: Idioma de Señas de Nicaragua) is a sign language developed by deaf children in several schools in Nicaragua. "
  },
  "Linguistic relativity": {
   "title": "Linguistic relativity",
@@ -552,7 +552,7 @@
  "Whistled language": {
   "title": "Whistled language",
   "about": "Emulation of speech by whistling",
-  "opens": "Whistled speech is a form of speech surrogacy in which whistling is used to mimic speech. Speakers of more than 80 languages have been found to practice various degrees of whistled speech, most of them in rugged topography or dense forests, where movement to carry messages is challenging, and whistling expands the distance of communication. The practice is generally threatened by increased modernization and faster roads, but successful conservation efforts are recorded."
+  "opens": "Whistled speech is a form of speech surrogacy in which whistling is used to mimic speech. Speakers of more than 80 languages have been found to practice various degrees of whistled speech, most of them in rugged topography or dense forests, where movement to carry messages is challenging, and whistling expands the distance of communication. The practice is generally threatened by increased modernization and faster roads, but successful conservation efforts are recorded. "
  },
  "Public-key cryptography": {
   "title": "Public-key cryptography",
@@ -642,7 +642,7 @@
  "Reward hacking": {
   "title": "Reward hacking",
   "about": "Artificial intelligence concept",
-  "opens": "Reward hacking or specification gaming occurs when an AI trained with reinforcement learning optimizes an objective function—achieving the literal, formal specification of an objective—without actually achieving an outcome that the programmers intended. DeepMind researchers have analogized it to the human behavior of finding a \"shortcut\" when being evaluated: \"In the real world, when rewarded for doing well on a homework assignment, a student might copy another student to get the right answers, rather than learning the material—and thus exploit a loophole in the task specification\". This idea is strongly associated with Goodhart's law, which argues that when a measure becomes a target, it ceases to be a good measure. "
+  "opens": "Reward hacking or specification gaming occurs when an AI trained with reinforcement learning optimizes an objective function—achieving the literal, formal specification of an objective—without actually achieving an outcome that the programmers intended. DeepMind researchers have analogized it to the human behavior of finding a \"shortcut\" when being evaluated: \"In the real world, when rewarded for doing well on a homework assignment, a student might copy another student to get the right answers, rather than learning the material—and thus exploit a loophole in the task specification\". This idea is strongly associated with Goodhart's law, which argues that when a measure becomes a target, it ceases to be a good measure."
  },
  "Clever Hans": {
   "title": "Clever Hans",
@@ -652,7 +652,7 @@
  "Adversarial machine learning": {
   "title": "Adversarial machine learning",
   "about": "Research field that lies at the intersection of machine learning and computer security",
-  "opens": "Adversarial machine learning is the study of the attacks on machine learning algorithms, and of the defenses against such attacks. Machine learning techniques are mostly designed to work on specific problem sets, under the assumption that the training and test data are generated from the same statistical distribution (IID). However, this assumption is often violated in practical high-stake applications, where users may intentionally supply fabricated data that violates the statistical assumption. Most common attacks in adversarial machine learning include evasion attacks, data poisoning attacks, Byzantine attacks and model extraction. "
+  "opens": "Adversarial machine learning is the study of the attacks on machine learning algorithms, and of the defenses against such attacks. Machine learning techniques are mostly designed to work on specific problem sets, under the assumption that the training and test data are generated from the same statistical distribution (IID). However, this assumption is often violated in practical high-stake applications, where users may intentionally supply fabricated data that violates the statistical assumption. Most common attacks in adversarial machine learning include evasion attacks, data poisoning attacks, Byzantine attacks and model extraction."
  },
  "ELIZA effect": {
   "title": "ELIZA effect",
@@ -752,7 +752,7 @@
  "Gömböc": {
   "title": "Gömböc",
   "about": "Convex shape with one stable and one unstable position of equilibrium",
-  "opens": "A gömböc (Hungarian: [ˈɡømbøt͡s]) is any member of a class of convex, three-dimensional and homogeneous bodies that are mono-monostatic, meaning that they have just one stable and one unstable point of equilibrium when resting on a flat surface. The existence of this class was conjectured by the Russian mathematician Vladimir Arnold in 1995 and proven in 2006 by the Hungarian scientists Gábor Domokos and Péter Várkonyi by constructing at first a mathematical example and subsequently a physical example. The gömböc's shape helped to explain the body structure of some tortoises and their ability to return to an equilibrium position after being placed upside down. Copies of the first physically constructed example of a gömböc have been donated to institutions and museums, with largest one being presented to the World Expo 2010 in Shanghai, China. "
+  "opens": "A gömböc (Hungarian: [ˈɡømbøt͡s]) is any member of a class of convex, three-dimensional and homogeneous bodies that are mono-monostatic, meaning that they have just one stable and one unstable point of equilibrium when resting on a flat surface. The existence of this class was conjectured by the Russian mathematician Vladimir Arnold in 1995 and proven in 2006 by the Hungarian scientists Gábor Domokos and Péter Várkonyi by constructing at first a mathematical example and subsequently a physical example. The gömböc's shape helped to explain the body structure of some tortoises and their ability to return to an equilibrium position after being placed upside down. Copies of the first physically constructed example of a gömböc have been donated to institutions and museums, with largest one being presented to the World Expo 2010 in Shanghai, China."
  },
  "Hairy ball theorem": {
   "title": "Hairy ball theorem",
@@ -887,7 +887,7 @@
  "Time dilation": {
   "title": "Time dilation",
   "about": "Measured time difference as explained by relativity theory",
-  "opens": "Time dilation is the difference in elapsed time as measured by two clocks, either because of a relative velocity, a consequence of special relativity, or a difference in gravitational potential between their locations due to gravitational time dilation. When unspecified, \"time dilation\" usually refers to the effect due to velocity. The dilation compares co-moving clock readings between events measured in different inertial frames and is not observed by visual comparison of clocks across moving frames. These predictions of the theory of relativity have been repeatedly confirmed by experiment, and they are of practical concern, for instance in the operation of satellite navigation systems such as GPS and Galileo. "
+  "opens": "Time dilation is the difference in elapsed time as measured by two clocks, either because of a relative velocity, a consequence of special relativity, or a difference in gravitational potential between their locations due to gravitational time dilation. When unspecified, \"time dilation\" usually refers to the effect due to velocity. The dilation compares co-moving clock readings between events measured in different inertial frames and is not observed by visual comparison of clocks across moving frames. These predictions of the theory of relativity have been repeatedly confirmed by experiment, and they are of practical concern, for instance in the operation of satellite navigation systems such as GPS and Galileo."
  },
  "Cosmic microwave background": {
   "title": "Cosmic microwave background",
@@ -1027,7 +1027,7 @@
  "Pareidolia": {
   "title": "Pareidolia",
   "about": "Perception of meaningful patterns or images in random or vague stimuli",
-  "opens": "Pareidolia () is the tendency for perception to impose a meaningful interpretation on a nebulous stimulus, usually visual, so that one detects an object, pattern, or meaning where there is none. Pareidolia is a specific but common type of apophenia (the tendency to perceive meaningful connections between unrelated things or ideas). Common examples include perceived images of animals, faces, or objects in cloud formations; seeing faces in inanimate objects; or lunar pareidolia like the Man in the Moon or the Moon rabbit. The concept of pareidolia may extend to include hidden messages in recorded music played in reverse or at higher- or lower-than-normal speeds, and hearing voices (mainly indistinct) or music in random noise, such as that produced by air conditioners or by fans. Face pareidolia has also been demonstrated in rhesus macaques. "
+  "opens": "Pareidolia () is the tendency for perception to impose a meaningful interpretation on a nebulous stimulus, usually visual, so that one detects an object, pattern, or meaning where there is none. Pareidolia is a specific but common type of apophenia (the tendency to perceive meaningful connections between unrelated things or ideas). Common examples include perceived images of animals, faces, or objects in cloud formations; seeing faces in inanimate objects; or lunar pareidolia like the Man in the Moon or the Moon rabbit. The concept of pareidolia may extend to include hidden messages in recorded music played in reverse or at higher- or lower-than-normal speeds, and hearing voices (mainly indistinct) or music in random noise, such as that produced by air conditioners or by fans. Face pareidolia has also been demonstrated in rhesus macaques."
  },
  "McGurk effect": {
   "title": "McGurk effect",
@@ -1037,7 +1037,7 @@
  "Shepard tone": {
   "title": "Shepard tone",
   "about": "Auditory illusion",
-  "opens": "A Shepard tone, named after Roger Shepard, is a sound consisting of a superposition of sine waves separated by octaves. When played with the bass pitch of the tone moving upward or downward, it is referred to as the Shepard scale. This creates the auditory illusion of a tone that seems to continually ascend or descend in pitch, yet which ultimately gets no higher or lower."
+  "opens": "A Shepard tone, named after Roger Shepard, is a sound consisting of a superposition of sine waves separated by octaves. When played with the bass pitch of the tone moving upward or downward, it is referred to as the Shepard scale. This creates the auditory illusion of a tone that seems to continually ascend or descend in pitch, yet which ultimately gets no higher or lower. "
  },
  "Phantom limb": {
   "title": "Phantom limb",
@@ -1124,7 +1124,7 @@
  "Curse of knowledge": {
   "title": "Curse of knowledge",
   "about": "Cognitive bias of assuming others share your knowledge",
-  "opens": "The curse of knowledge, also called the curse of expertise or expert's curse, is a cognitive bias that occurs when a person who has specialized knowledge assumes that others share in that knowledge. For example, in a classroom setting, teachers may struggle if they cannot put themselves in the position of the student. A knowledgeable professor might no longer remember the difficulties that a student faces when learning a new subject. This curse of knowledge also explains the danger behind thinking about student learning based on what seems best to faculty members, as opposed to what has been verified with students. "
+  "opens": "The curse of knowledge, also called the curse of expertise or expert's curse, is a cognitive bias that occurs when a person who has specialized knowledge assumes that others share in that knowledge. For example, in a classroom setting, teachers may struggle if they cannot put themselves in the position of the student. A knowledgeable professor might no longer remember the difficulties that a student faces when learning a new subject. This curse of knowledge also explains the danger behind thinking about student learning based on what seems best to faculty members, as opposed to what has been verified with students."
  },
  "Flow (psychology)": {
   "title": "Flow (psychology)",
@@ -1179,7 +1179,7 @@
  "Deep time": {
   "title": "Deep time",
   "about": "Time scales on the billions of years",
-  "opens": "Deep time is the concept of geological time that spans billions of years, far beyond the scale of human experience. It provides the temporal framework for understanding the formation and evolution of Earth, the development of life, and the slow-moving processes that shape planetary change. First developed as a scientific idea in the 18th century and popularized in the 20th century by writers such as John McPhee, the concept of deep time has influenced fields ranging from geology and evolutionary biology to climate science, philosophy, education, and environmental ethics. Today, deep time is increasingly used in science communication and public engagement, offering a lens for understanding human impact during the Anthropocene. "
+  "opens": "Deep time is the concept of geological time that spans billions of years, far beyond the scale of human experience. It provides the temporal framework for understanding the formation and evolution of Earth, the development of life, and the slow-moving processes that shape planetary change. First developed as a scientific idea in the 18th century and popularized in the 20th century by writers such as John McPhee, the concept of deep time has influenced fields ranging from geology and evolutionary biology to climate science, philosophy, education, and environmental ethics. Today, deep time is increasingly used in science communication and public engagement, offering a lens for understanding human impact during the Anthropocene."
  },
  "Great Oxidation Event": {
   "title": "Great Oxidation Event",
