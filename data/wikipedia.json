@@ -889,6 +889,21 @@
   "about": "Probabilistic optimization technique and metaheuristic",
   "opens": "Simulated annealing (SA) is a probabilistic technique for approximating the global optimum of a given function. Specifically, it is a metaheuristic to approximate global optimization in a large search space for an optimization problem. For large numbers of local optima, SA can find the global optimum. It is often used when the search space is discrete (for example the traveling salesman problem, the boolean satisfiability problem, protein structure prediction, and job-shop scheduling). For problems where a fixed amount of computing resource is available, finding an approximate global optimum may be more relevant than attempting to find a precise local optimum. In such cases, SA may be preferable to exact algorithms such as gradient descent or branch and bound. The problems solved by SA are currently formulated by an objective function of many variables, subject to several mathematical co"
  },
+ "Two Generals' Problem": {
+  "title": "Two Generals' Problem",
+  "about": "Thought experiment",
+  "opens": "In computing, the Two Generals' Problem (or Chinese Generals Problem) is a thought experiment meant to illustrate the pitfalls and design challenges of attempting to coordinate an action by communicating over an unreliable link. In the experiment, two generals are only able to communicate with one another by sending a messenger through enemy territory. The experiment asks how they might reach an agreement on the time to launch an attack, while knowing that any messenger they send could be captured. The Two Generals' Problem appears often as an introduction to the more general Byzantine Generals problem in introductory classes about computer networking (particularly with regard to the Transmission Control Protocol, where it shows that TCP cannot guarantee state consistency between endpoints and why this is the case), though it applies to any type of two-party communication where failures "
+ },
+ "Perlin noise": {
+  "title": "Perlin noise",
+  "about": "Type of gradient noise in computer graphics",
+  "opens": "Perlin noise is a type of gradient noise developed by Ken Perlin in 1983. Its applications include procedurally generating terrain, applying pseudo-random changes to a variable, and assisting in the creation of image textures. It can be formulated in arbitrary dimensions, but is commonly implemented in two, three, or four dimensions for digital image and video processing. "
+ },
+ "Fast inverse square root": {
+  "title": "Fast inverse square root",
+  "about": "Root-finding algorithm",
+  "opens": "Fast inverse square root, sometimes referred to as Fast InvSqrt() or by the hexadecimal constant 0x5F3759DF, is an algorithm that estimates 1/x, the reciprocal (or multiplicative inverse) of the square root of a 32-bit floating-point number x in IEEE 754 floating-point format. The algorithm is best known for its implementation in the 1999 video game Quake III Arena. With subsequent hardware advancements, especially the x86 SSE instruction rsqrtss, this algorithm is not generally the best choice for modern computers, though it remains an interesting historical example. The algorithm accepts a 32-bit floating-point number as the input and stores a halved value for later use. Then, treating the bits representing the floating-point number as a 32-bit integer, a logical shift right by one bit is performed and the result subtracted from the number 0x5F3759DF, which is a floating-point represen"
+ },
  "Moravec's paradox": {
   "title": "Moravec's paradox",
   "about": "Observation that perception requires more computation than reasoning",
@@ -924,6 +939,16 @@
   "about": "2016 Go match between AI and human",
   "opens": "AlphaGo versus Lee Sedol, also known as the DeepMind Challenge Match, was a five-game Go match between top Go player Lee Sedol and AlphaGo, a computer Go program developed by DeepMind, played in Seoul, South Korea between the 9th and 15th of March 2016. AlphaGo won all but the fourth game; all games were won by resignation. The match has been compared with the historic chess match between Deep Blue and Garry Kasparov in 1997. The winner of the match was slated to win $1 million. Since AlphaGo won, Google DeepMind stated that the prize would be donated to charities, including UNICEF, and Go organisations. Lee received $170,000 ($150,000 for participating in the five games and an additional $20,000 for winning one game). After the match, the Korea Baduk Association awarded AlphaGo the highest Go grandmaster rank – an \"honorary 9 dan\". It was given in recognition of AlphaGo's \"sincere effor"
  },
+ "reCAPTCHA": {
+  "title": "ReCAPTCHA",
+  "about": "CAPTCHA implementation owned by Google",
+  "opens": "reCAPTCHA Inc. is a corporation that produces CAPTCHA systems, which help websites distinguish between human users and automated bots. It is owned by Google, its parent company. The original version of reCAPTCHA asked users to decipher hard-to-read text or match images. Version 2 only showed these challenges when its checks of cookies and canvas rendering suggested that a bot was loading the page. Version 3 does not interrupt users at all. It runs in the background when users load pages or click buttons. The first version of the service was also a mass collaboration project to help digitize books, especially pages that were too hard for computers to read. Each test showed two words from a scanned page. The first word was already known by the system and was used to check the validity of the user. The second was a word the computer could not properly read, and users' answers contributed to"
+ },
+ "Evolved antenna": {
+  "title": "Evolved antenna",
+  "about": "Antenna designed by an evolutionary computer algorithm",
+  "opens": "In radio communications, an evolved antenna is an antenna designed fully or substantially by an automatic computer design program that uses an evolutionary algorithm that mimics Darwinian evolution. This procedure has been used since the early 2000s to design antennas for mission-critical applications involving stringent, conflicting, or unusual design requirements, such as unusual radiation patterns, for which none of the many existing antenna types are adequate."
+ },
  "Year 2038 problem": {
   "title": "Year 2038 problem",
   "about": "Computer software bug occurring in 2038",
@@ -943,6 +968,11 @@
   "title": "IP over Avian Carriers",
   "about": "Proposal to carry IP traffic by birds",
   "opens": "IP over Avian Carriers (IPoAC) is an April Fools joke and a semi-serious computer network transfer proposal to carry Internet Protocol (IP) traffic by pigeon post. IP over Avian Carriers was described in RFC 1149 issued by the Internet Engineering Task Force, written by David Waitzman, and released on 1 April 1990. It is one of several April Fools' Day Request for Comments. Waitzman on 1 April 1999 described an improvement of his protocol in RFC 2549, IP over Avian Carriers with Quality of Service. RFC 6214 was published on 1 April 2011, 13 years after the introduction of IPv6 by Brian Carpenter and Robert Hinden in Adaptation of RFC 1149 for IPv6. IPoAC has been successfully implemented, with only nine packets of data, with a packet loss ratio of 55% (due to operator error), and a response time ranging from 3,000 seconds (50 min) to over 6,000 seconds (100 min), showing a flaw due to ex"
+ },
+ "Therac-25": {
+  "title": "Therac-25",
+  "about": "Radiotherapy machine involved in six accidents",
+  "opens": "The Therac-25 was a computer-controlled radiation therapy machine produced by Atomic Energy of Canada Limited (AECL) in 1982 after the Therac-6 (neptune) and Therac-20 units (the earlier units had been produced in partnership with Compagnie générale de radiologie (CGR) of France). The Therac-25 was involved in at least six incident overdoses of radiation between 1985 and 1987, leading to patient death in what was described as \"the worst series of radiation accidents in the 35-year history of medical accelerators\". Because of concurrent programming errors (also known as race conditions), it sometimes gave its patients radiation doses that were up to 250 times higher than normal, resulting in death or serious injury. These accidents highlighted the dangers of software control of safety-critical systems. The Therac-25 has become a case study in health informatics, software engineering, and "
  },
  "Conway's law": {
   "title": "Conway's law",
@@ -989,6 +1019,26 @@
   "about": "Mathematical problem involving optimal stopping theory",
   "opens": "The secretary problem demonstrates a scenario involving optimal stopping theory that is studied extensively in the fields of applied probability, statistics, and decision theory. It is also known as the marriage problem, the sultan's dowry problem, the fussy suitor problem, the googol game, and the best choice problem. Its solution is also known as the 37% rule. The basic form of the problem is the following: imagine an administrator who wants to hire the best secretary out of n rankable applicants for a position. The applicants are interviewed one by one in random order. A decision about each particular applicant is to be made immediately after the interview. Once rejected, an applicant cannot be recalled. During the interview, the administrator gains information sufficient to rank the applicant among all applicants interviewed so far, but is unaware of the quality of yet unseen applica"
  },
+ "Intransitive dice": {
+  "title": "Intransitive dice",
+  "about": "Game variations and descriptions of intransitive dice and their behaviour",
+  "opens": "A set of dice is intransitive (or nontransitive) if it contains n>2 dice, X1,X2,...,Xn with the property that X1 rolls higher than X2 more than half the time, X2 rolls higher than X3 more than half the time, and so on, but X1 does not roll higher than Xn more than half the time. In other words, a set of dice is intransitive if the binary relation – X rolls a higher number than Y more than half the time – on its elements is not transitive. More simply, X1 normally beats X2, X2 normally beats X3, but X1 does not normally beat Xn. It is possible to find sets of dice with the even stronger property that, for each die in the set, there is another die that rolls a higher number than it more than half the time. This is different in that instead of only \"X1 does not normally beat Xn\" it is now \"Xn normally beats X1\". Using such a set of dice, one can invent games which are biased in ways that pe"
+ },
+ "German tank problem": {
+  "title": "German tank problem",
+  "about": "Problem in statistical estimation",
+  "opens": "In the statistical theory of estimation, the German tank problem consists of estimating the maximum of a discrete uniform distribution from sampling without replacement. In simple terms, suppose there exists an unknown number of items which are sequentially numbered from 1 to N. A random sample of these items is taken and their sequence numbers observed; the problem is to estimate N from these observed numbers. The problem can be approached using either frequentist inference or Bayesian inference, leading to different results. Estimating the population maximum based on a single sample yields divergent results, whereas estimation based on multiple samples is a practical estimation question whose answer is simple (especially in the frequentist setting) but not obvious (especially in the Bayesian setting). The problem is named after its historical application by Allied forces in World War I"
+ },
+ "St. Petersburg paradox": {
+  "title": "St. Petersburg paradox",
+  "about": "Paradox involving a game with repeated coin flipping",
+  "opens": "The St. Petersburg paradox or St. Petersburg lottery is a paradox involving the game of flipping a coin where the expected payoff of the lottery game is infinite but nevertheless seems to be worth only a very small amount to the participants. The St. Petersburg paradox is a situation where a naïve decision criterion that takes only the expected value into account predicts a course of action that presumably no actual person would be willing to take. Several resolutions to the paradox have been proposed, including the impossible amount of money a casino would need to continue the game indefinitely. The problem was invented by Nicolas Bernoulli, who stated it in a letter to Pierre Raymond de Montmort on September 9, 1713. However, the paradox takes its name from its analysis by Nicolas' cousin Daniel Bernoulli, one-time resident of Saint Petersburg, who in 1738 published his thoughts about "
+ },
+ "Buffon's needle problem": {
+  "title": "Buffon's needle problem",
+  "about": "Question in geometric probability",
+  "opens": "In probability theory, Buffon's needle problem is a question first posed in the 18th century by Georges-Louis Leclerc, Comte de Buffon: Suppose we have a floor made of parallel strips of wood, each the same width, and we drop a needle onto the floor. What is the probability that the needle will lie across a line between two strips? Buffon's needle was one of the earliest problems in geometric probability to be solved; it can be solved using integral geometry. The solution for the sought probability p, in the case where the needle length l is not greater than the width t of the strips, is p=2π⋅lt. This can be used to design a Monte Carlo method for approximating the number π, although that was not the original motivation for de Buffon's question. The seemingly unusual appearance of π in this expression occurs because the underlying probability distribution function for the needle orientat"
+ },
  "Coastline paradox": {
   "title": "Coastline paradox",
   "about": "Counterintuitive observation",
@@ -1029,6 +1079,16 @@
   "about": "Mathematical puzzle",
   "opens": "String girdling Earth is a mathematical puzzle with a counterintuitive solution. In a version of this puzzle, string is tightly wrapped around the equator of a perfectly spherical Earth. If the string should be raised 1 metre (roughly 3 ft 3 in) off the ground, all the way along the equator, how much longer would the string be? Alternatively, 1 metre (3 ft 3 in) of string is spliced into the original string, and the extended string rearranged so that it is at a uniform height above the equator. The question that is then posed is whether the gap between string and Earth will allow the passage of a car, a cat or a thin knife blade."
  },
+ "Seven Bridges of Königsberg": {
+  "title": "Seven Bridges of Königsberg",
+  "about": "Classic problem in graph theory",
+  "opens": "The Seven Bridges of Königsberg is a historical puzzle asking for a walking tour through the bridges of the city of Königsberg (now Kaliningrad) where each of the city's bridges is crossed exactly once. Its mathematical formalization and proof of impossibility by Leonhard Euler, in 1736, laid the foundations of graph theory and foreshadowed the idea of topology. "
+ },
+ "Reuleaux triangle": {
+  "title": "Reuleaux triangle",
+  "about": "Curved triangle with constant width",
+  "opens": "A Reuleaux triangle [ʁœlo] is a curved triangle with constant width, the simplest and best known curve of constant width other than the circle. It is formed from the intersection of three equally sized circular disks, each centered on the boundary of the other two. Constant width means that the separation of every two parallel supporting lines is the same, independent of their orientation. Because its width is constant, the Reuleaux triangle is one answer to the question \"Other than a circle, what shape can a manhole cover be made so that it cannot fall down through the hole?\" They are named after Franz Reuleaux, a 19th-century German engineer who pioneered the study of machines for translating one type of motion into another, and who used Reuleaux triangles in his designs. However, these shapes were known before his time, for instance by the designers of Gothic church windows, by Leonar"
+ },
  "Hilbert's paradox of the Grand Hotel": {
   "title": "Hilbert's paradox of the Grand Hotel",
   "about": "Thought experiment of infinite sets",
@@ -1059,6 +1119,11 @@
   "about": "Alternative decimal expansion of 1",
   "opens": "0.999... is a repeating decimal that represents the number 1. The three dots represent an infinite list of \"9\" digits. Following the standard rules for representing real numbers in decimal notation, its value is the smallest number greater than or equal to every number in the sequence 0.9, 0.99, 0.999, and so on. It can be proved that this number is 1; that is, 0.999…=1. Despite common misconceptions, 0.999... is not \"almost exactly 1\" or \"very, very nearly but not quite 1\"; rather, \"0.999...\" and \"1\" represent exactly the same number. There are many ways of showing this equality, from intuitive arguments to mathematically rigorous proofs. The intuitive arguments are generally based on properties of finite decimals that are extended without proof to infinite decimals. An elementary but rigorous proof is given below that involves only elementary arithmetic and the Archimedean property: fo"
  },
+ "Zeno's paradoxes": {
+  "title": "Zeno's paradoxes",
+  "about": "Set of philosophical problems that involve mostly motions",
+  "opens": "Zeno's paradoxes are a series of philosophical arguments presented by the ancient Greek philosopher Zeno of Elea (c. 490–430 BCE), primarily known through the works of Plato, Aristotle, and later commentators like Simplicius of Cilicia. Zeno devised these paradoxes to support his teacher Parmenides's philosophy of monism, which posits that despite people's sensory experiences, reality is singular and unchanging. The paradoxes famously challenge the notions of plurality (the existence of many things), motion, space, and time by suggesting they lead to logical contradictions. Zeno's work, primarily known from second-hand accounts since his original texts are lost, comprises forty \"paradoxes of plurality\", which argue against the coherence of believing in multiple existences, and several arguments against motion and change. Of these, only a few are definitively known today, including the re"
+ },
  "Conway's Game of Life": {
   "title": "Conway's Game of Life",
   "about": "Two-dimensional cellular automaton",
@@ -1073,6 +1138,21 @@
   "title": "Zipf's law",
   "about": "Probability distribution",
   "opens": "Zipf's law () is an empirical law stating that when a set of measured values is sorted in decreasing order, the value of the n-th entry is often approximately inversely proportional to n. The best-known instance of Zipf's law applies to the frequency distribution of words in a text or corpus of natural language: 𝗐𝗈𝗋𝖽 𝖿𝗋𝖾𝗊𝗎𝖾𝗇𝖼𝗒 ∝ 1 𝗐𝗈𝗋𝖽 𝗋𝖺𝗇𝗄 . It is usually found that the most common word occurs approximately twice as often as the next common one, three times as often as the third most common, and so on. For example, in the Brown Corpus of American English text, the word \"the\" is the most frequently occurring word, and by itself accounts for nearly 7% of all word occurrences (69,971 out of slightly over 1 million). True to Zipf's law, the second-place word \"of\" accounts for slightly over 3.5% of words (36,411 occurrences), followed by \"and\" (28,852). It is often used "
+ },
+ "Lorenz system": {
+  "title": "Lorenz system",
+  "about": "Chaotic model of atmospheric convection",
+  "opens": "The Lorenz system is a set of three ordinary differential equations, first developed by the meteorologist Edward Lorenz while studying atmospheric convection. It is a classic example of a system that can exhibit chaotic behavior, meaning that its output can be highly sensitive to small changes in its starting conditions. For certain values of its parameters, the system's solutions form a complex, looping pattern known as the Lorenz attractor. The shape of this attractor, when graphed, is famously said to resemble a butterfly. The system's extreme sensitivity to initial conditions gave rise to the popular concept of the butterfly effect—the idea that a small event, like the flap of a butterfly's wings, could ultimately alter large-scale weather patterns. While the system is deterministic—its future behavior is fully determined by its initial conditions—its chaotic nature makes long-term p"
+ },
+ "Percolation theory": {
+  "title": "Percolation theory",
+  "about": "Mathematical theory on behavior of connected clusters in a random graph",
+  "opens": "In statistical physics and mathematics, percolation theory describes the behavior of a network when nodes or links are added. This is a geometric type of phase transition, since at a critical fraction of addition the network of small, disconnected clusters merge into significantly larger connected, so-called spanning clusters."
+ },
+ "Fourier series": {
+  "title": "Fourier series",
+  "about": "Decomposition of periodic functions",
+  "opens": "A Fourier series () is a series expansion of a periodic function into a sum of trigonometric functions. The Fourier series is an example of a trigonometric series. By expressing a function as a sum of sines and cosines, many problems involving the function become easier to analyze because trigonometric functions are well understood. For example, Fourier series were first used by Joseph Fourier to find solutions to the heat equation. This application is possible because the derivatives of trigonometric functions fall into simple patterns. Fourier series cannot be used to approximate arbitrary functions, because most functions have infinitely many terms in their Fourier series, and the series do not always converge. Well-behaved functions, for example smooth functions, have Fourier series that converge to the original function. The coefficients of the Fourier series are determined by integ"
  },
  "Ernst Chladni": {
   "title": "Ernst Chladni",
