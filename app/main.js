@@ -1,17 +1,19 @@
 // Mindmap: start-up and the router. The map (stream, whole view or list) lives in one pane and the
 // thing being read in another. On a phone the reading pane covers the map; on a wide screen they sit side by side.
-import { D, load, pearl, written } from './data.js';
+import { load, pearl } from './data.js';
 import { glass } from './glass.js';
 import { aura } from './aura.js';
 import * as store from './store.js';
-import { $, mark, toast, wide } from './ui.js';
+import { $, esc, mark, toast, wide } from './ui.js';
 import * as map from './map.js';
 import { showPearl } from './pearl.js';
 import { showReader } from './reader.js';
+import { showTest } from './test.js';
+import { three, others } from './suggest.js';
 import { openSettings } from './settings.js';
 
 const page = $('#page');
-let cleanup = null, first = true, opened = 0;
+let cleanup = null, first = true, opened = 0, visits = history.state?.n || 0;
 
 export const go = (hash) => { if (location.hash === hash) route(); else location.hash = hash; };
 /** Back to where the person came from inside the app, or to `fallback` when this was the first screen. */
@@ -23,8 +25,10 @@ function route() {
   opened++;
   try { cleanup?.(); } catch (err) { console.error(err); }
   cleanup = null;
-  const p = kind === 'p' ? pearl(rest) : null;
-  const reading = !!p || (kind === 'read' && rest);
+  // Each new entry in the browser's history gets a number, so the Back button can return to the same spot in a pearl.
+  if (history.state?.n === undefined) history.replaceState({ n: ++visits }, ''); else visits = Math.max(visits, history.state.n);
+  const p = kind === 'p' ? pearl(rest) : null, test = kind === 'test';
+  const reading = !!p || test || (kind === 'read' && rest);
   document.body.classList.toggle('reading', !!reading);
   if (!reading) {
     if (!['', 'whole', 'list'].includes(kind)) { if (kind === 'about') openSettings(); location.replace('#/'); return; }
@@ -32,10 +36,11 @@ function route() {
     if (wide()) welcome(); else page.innerHTML = '';
     document.title = 'Mindmap';
   } else {
-    if (first) map.show('stream');
+    if (first) map.show(test ? 'list' : 'stream');
     if (p) map.pick(p, { follow: true });
     page.innerHTML = ''; page.scrollTop = 0; page.classList.remove('down');
     if (p) { document.title = `${p.t} | Mindmap`; cleanup = showPearl(page, p); }
+    else if (test) { document.title = 'Test me | Mindmap'; cleanup = showTest(page); }
     else { document.title = `${rest.replace(/_/g, ' ')} | Mindmap`; cleanup = showReader(page, rest); }
     if (!first) page.focus({ preventScroll: true });
   }
@@ -45,8 +50,11 @@ function route() {
   first = false;
 }
 
-function welcome() {
-  page.innerHTML = `<div class="welcome">${mark(72)}<h1>Pick a pebble</h1><p>Each one is an idea worth knowing. ${written().length < D.pearls.length ? `${written().length} are ready to read so far.` : 'Read one, collect it, and it lights up.'}</p></div>`;
+function welcome(list = three()) {
+  page.innerHTML = `<div class="welcome">${mark(72)}<h1>Pick a pebble</h1><p>Each one is an idea worth knowing. Read one, collect it, and it lights up.</p>
+    ${list.length ? `<div class="ideas"><h2>Or start with one of these</h2><ul class="near">${list.map((q) => `<li><a class="row" href="#/p/${q.id}"><canvas width="88" height="88" aria-hidden="true"></canvas><span><b>${esc(q.t)}</b><span>${esc(q.h)}</span></span></a></li>`).join('')}</ul><button class="btn" data-others>Show me others</button></div>` : ''}</div>`;
+  page.querySelectorAll('.near canvas').forEach((cv, i) => glass.piece(cv, list[i]));
+  const b = $('[data-others]', page); if (b) b.onclick = () => { welcome(others()); $('[data-others]', page)?.focus({ preventScroll: true }); };
 }
 
 addEventListener('hashchange', route);
