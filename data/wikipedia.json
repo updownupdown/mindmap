@@ -39,6 +39,11 @@
   "about": "Psychiatric disorder",
   "opens": "Capgras delusion or Capgras syndrome (CS) is a psychiatric disorder in which a person holds a delusion that a friend, spouse, parent, other close family member, or pet has been replaced by an identical impostor. It is named after Joseph Capgras (1873–1950), the French psychiatrist who first described the disorder. The Capgras delusion is classified as a delusional misidentification syndrome, a class of beliefs that involves the misidentification of people, places, or objects. It can occur in acute, transient, or chronic forms. Cases in which patients hold the belief that time has been \"warped\" or \"substituted\" have also been reported. The delusion most commonly occurs in individuals diagnosed with a psychotic disorder, usually schizophrenia; it has also been seen in brain injury, dementia with Lewy bodies, and other forms of dementia. It presents often in individuals with a neurodegenera"
  },
+ "Anosognosia": {
+  "title": "Anosognosia",
+  "about": "Unawareness of one's own illness, symptoms or impairments",
+  "opens": "Anosognosia is a condition in which a person with a disability is cognitively unaware of having it due to an underlying physical condition. It is one of the several types of agnosia. Anosognosia results from physiological damage to brain structures, typically to the parietal lobe or a diffuse lesion on the fronto-temporal-parietal area in the right hemisphere, and is thus a neuropsychiatric disorder. A deficit of self-awareness, the term was coined by the neurologist Joseph Babinski in 1914, in order to describe the unawareness of hemiplegia. Phenomenologically, anosognosia has similarities to denial, which is a psychological defense mechanism; attempts have been made at a unified explanation. The name derives from Ancient Greek: ἀ-, a- ('without'), νόσος, nosos ('disease'), and γνῶσις, gnōsis ('knowledge'). It is considered a disorder that makes the treatment of the patient more difficu"
+ },
  "Human microbiome": {
   "title": "Human microbiome",
   "about": "Microorganisms in or on human skin and biofluids",
@@ -52,7 +57,7 @@
  "Microchimerism": {
   "title": "Microchimerism",
   "about": "Presence of cells originating from another individual",
-  "opens": "Microchimerism is the presence of a small number of cells in an individual that have originated from another individual and are therefore genetically distinct. This phenomenon may be related to certain types of autoimmune diseases although the responsible mechanisms are unclear. The term comes from the prefix \"micro\" + \"chimerism\" based on the hybrid Chimera of Greek mythology. The concept was first discovered in the 1960s with the term gaining usage in the 1970s. "
+  "opens": "Microchimerism is the presence of a small number of cells in an individual that have originated from another individual and are therefore genetically distinct. This phenomenon may be related to certain types of autoimmune diseases although the responsible mechanisms are unclear. The term comes from the prefix \"micro\" + \"chimerism\" based on the hybrid Chimera of Greek mythology. The concept was first discovered in the 1960s with the term gaining usage in the 1970s."
  },
  "HeLa": {
   "title": "HeLa",
@@ -69,10 +74,20 @@
   "about": "Physiological responses to immersion of air-breathing vertebrates",
   "opens": "The diving reflex, also known as the diving response and mammalian diving reflex, is a set of physiological responses to immersion that overrides the basic homeostatic reflexes, and is found in all air-breathing vertebrates studied to date. It optimizes respiration by preferentially distributing oxygen stores to the heart and brain, enabling submersion for an extended time. The diving reflex is exhibited strongly in aquatic mammals, such as seals, otters, dolphins, and muskrats, and exists as a lesser response in other animals, including human babies up to 6 months old (see infant swimming), and diving birds, such as ducks and penguins. Adult humans generally exhibit a mild response, although the dive-hunting Sama-Bajau people and the Haenyeo divers in the South Korean province of Jeju are notable outliers. The diving reflex is triggered specifically by chilling and wetting the nostrils "
  },
+ "Sickle cell trait": {
+  "title": "Sickle cell trait",
+  "about": "Medical condition",
+  "opens": "Sickle cell trait is a medical condition where a person has one abnormal allele of the hemoglobin beta gene (is heterozygous), but does not display the severe symptoms of sickle cell disease that occur in a person who has two copies of that allele (is homozygous). Those who are heterozygous for the sickle cell allele produce both normal and abnormal hemoglobin (the two alleles are codominant with respect to the actual concentration of hemoglobin in the circulating). Sickle cell disease is a blood disorder in which a single amino acid substitution in hemoglobin can cause red blood cells to become sickle-shaped, especially under low-oxygen conditions. Sickling confers some resistance to malaria parasitization of red blood cells, so that individuals with sickle-cell trait (heterozygotes) have a selective advantage in environments where malaria is present. "
+ },
+ "Enteric nervous system": {
+  "title": "Enteric nervous system",
+  "about": "Vital part of the nervous system controlling the gastrointestinal tract",
+  "opens": "The enteric nervous system (ENS) is one of the three divisions of the autonomic nervous system (ANS), the others being the sympathetic nervous system (SNS) and parasympathetic nervous system (PSNS). The ENS is formed from the myenteric plexus, and the submucosal plexus, and consists of a mesh-like system of neurons that governs the functions of the gastrointestinal tract, including motility and secretion, and is often referred to as the \"second brain\". It is derived from neural crest cells. The enteric nervous system is capable of operating independently of the brain and spinal cord, but is thought to rely on innervation from the vagus nerve and prevertebral ganglia in healthy subjects. However, studies have shown that the system is operable with a severed vagus nerve. The neurons of the enteric nervous system control the motor functions of the system, in addition to the secretion of gas"
+ },
  "1854 Broad Street cholera outbreak": {
   "title": "1854 Broad Street cholera outbreak",
   "about": "Severe outbreak of cholera that occurred in London in 1854",
-  "opens": "A severe outbreak of cholera occurred in 1854 near Broad Street (now Broadwick Street) and Golden Square in Soho, London, England, during the worldwide 1846–1860 cholera pandemic. The outbreak (also known as Golden Square outbreak), which killed 420 people, is best known for the physician John Snow's study of its causes and his hypothesis that germ-contaminated water was the cause, rather than something in the air called \"miasma\". This discovery influenced public health and the construction of improved sanitation facilities beginning in the mid-19th century. Later, the term \"focus of infection\" was used to describe sites, such as the Broad Street pump, where conditions are favourable for transmission of infection. Snow unknowingly took advantage of a natural experiment during his endeavours to identify the cause of cholera transmission. "
+  "opens": "A severe outbreak of cholera occurred in 1854 near Broad Street (now Broadwick Street) and Golden Square in Soho, London, England, during the worldwide 1846–1860 cholera pandemic. The outbreak (also known as Golden Square outbreak), which killed 420 people, is best known for the physician John Snow's study of its causes and his hypothesis that germ-contaminated water was the cause, rather than something in the air called \"miasma\". This discovery influenced public health and the construction of improved sanitation facilities beginning in the mid-19th century. Later, the term \"focus of infection\" was used to describe sites, such as the Broad Street pump, where conditions are favourable for transmission of infection. Snow unknowingly took advantage of a natural experiment during his endeavours to identify the cause of cholera transmission."
  },
  "Scurvy": {
   "title": "Scurvy",
@@ -93,6 +108,26 @@
   "title": "Phage therapy",
   "about": "Therapeutic use of bacteriophages to treat bacterial infections",
   "opens": "Phage therapy, viral phage therapy, or phagotherapy is the therapeutic use of bacteriophages for the treatment of pathogenic bacterial infections. This therapeutic approach emerged at the beginning of the 20th century but was progressively replaced by the use of antibiotics in most parts of the world after the Second World War. Bacteriophages, known as phages, are a form of virus that attach to bacterial cells and inject their genome into the cell. The bacteria's production of the viral genome interferes with its ability to function, halting the bacterial infection. The bacterial cell causing the infection is unable to reproduce and instead produces additional phages. Phages are selective in the strains of bacteria they are effective against. Advantages include reduced side effects and reduced risk of the bacterium developing resistance, since bacteriophages are much more specific than a"
+ },
+ "Barry Marshall": {
+  "title": "Barry Marshall",
+  "about": "Australian physician (born 1951)",
+  "opens": "Barry James Marshall (born 30 September 1951) is an Australian physician, Nobel Laureate in Physiology or Medicine, Professor of Clinical Microbiology and Co-Director of the Marshall Centre at the University of Western Australia. Marshall and Robin Warren showed that the bacterium Helicobacter pylori (H. pylori) plays a major role in causing many peptic ulcers, challenging decades of medical doctrine holding that ulcers were caused primarily by stress, spicy foods, and too much acid. This discovery has allowed for a breakthrough in understanding a causative link between Helicobacter pylori infection and stomach cancer. He is a prominent example, in the tradition of John Scott Haldane, JBS Haldane and, much later, Jonas Salk, of testing a medical hypothesis by self-administration. "
+ },
+ "Variolation": {
+  "title": "Variolation",
+  "about": "Former method of smallpox immunisation",
+  "opens": "Variolation was the method of inoculation first used to immunize individuals against smallpox (Variola) with material taken from a patient or a recently variolated individual, in the hope that a mild, but protective, infection would result. Only 1–2% of those variolated died from the intentional infection compared to 30% who contracted smallpox naturally. Variolation is no longer used today. It was replaced by the smallpox vaccine, a safer alternative. This in turn led to the development of the many vaccines now available against other diseases. The procedure was most commonly carried out by inserting/rubbing powdered smallpox scabs or fluid from pustules into superficial scratches made in the skin. The virus was normally spread through the air, infecting first the mouth, nose, or respiratory tract, before spreading throughout the body via the lymphatic system. In contrast, infection of "
+ },
+ "Oral rehydration therapy": {
+  "title": "Oral rehydration therapy",
+  "about": "Type of fluid replacement used to prevent and treat dehydration",
+  "opens": "Oral rehydration therapy (ORT) is a type of fluid replacement used to prevent and treat dehydration, especially due to diarrhea. It involves drinking water with modest amounts of sugar and salts, specifically sodium and potassium. Oral rehydration therapy can also be given by a nasogastric tube. Therapy can include the use of zinc supplements to reduce the duration of diarrhea in infants and children under the age of 5. Use of oral rehydration therapy has been estimated to decrease the risk of death from diarrhea by up to 93%. Side effects may include vomiting, high blood sodium, or high blood potassium. If vomiting occurs, it is recommended that use be paused for 10 minutes and then gradually restarted. The recommended formulation includes sodium chloride, sodium citrate, potassium chloride, and glucose. Glucose may be replaced by sucrose and sodium citrate may be replaced by sodium bic"
+ },
+ "Number needed to treat": {
+  "title": "Number needed to treat",
+  "about": "Epidemiological measure",
+  "opens": "The number needed to treat (NNT) or number needed to treat for an additional beneficial outcome (NNTB) is an epidemiological measure used in communicating the effectiveness of a health-care intervention, typically a treatment with medication. The NNT is the average number of patients who need to be treated to prevent one additional bad outcome. It is defined as the inverse of the absolute risk reduction, and computed as 1/(Iu−Ie), where Iu is the incidence in the control (unexposed) group, and Ie is the incidence in the treated (exposed) group. This calculation implicitly assumes monotonicity, that is, no individual can be harmed by treatment. The modern approach, based on counterfactual conditionals, relaxes this assumption and yields bounds on NNT. A type of effect size, the NNT was described in 1988 by McMaster University's Laupacis, Sackett and Roberts. While theoretically, the ideal"
  },
  "Tensegrity": {
   "title": "Tensegrity",
@@ -118,6 +153,16 @@
   "title": "Roman concrete",
   "about": "Building material used in ancient Rome",
   "opens": "Roman concrete, also called opus caementicium, was used in construction in ancient Rome. Like its modern equivalent, Roman concrete was based on a hydraulic-setting cement added to an aggregate. Many buildings and structures still standing today, such as bridges, reservoirs and aqueducts, were built with this material, which attests to both its versatility and its durability. It was previously thought that its strength was enhanced by the incorporation of pozzolanic ash where available (particularly in the Bay of Naples). The addition of ash prevented cracks from spreading. However, research in 2023 has shown that the incorporation of mixtures of different types of lime, forming conglomerate \"clasts\" allowed the concrete to self-repair cracks, which was more likely the case. Roman concrete was in widespread use from about 150 BC; some scholars believe it was developed a century before th"
+ },
+ "Tuned mass damper": {
+  "title": "Tuned mass damper",
+  "about": "Device designed to reduce vibrations in structures",
+  "opens": "A tuned mass damper (TMD), also known as a harmonic absorber or seismic damper, is a device mounted in structures to reduce mechanical vibrations, consisting of a mass mounted on one or more damped springs. Its oscillation frequency is tuned to be similar to the resonant frequency of the object it is mounted to, and reduces the object's maximum amplitude while weighing much less than it. TMDs can prevent discomfort, damage, or outright structural failure. They are frequently used in power transmission, automobiles and buildings. "
+ },
+ "ISO 216": {
+  "title": "International standard paper sizes",
+  "about": "International standard for paper sizes, including A4",
+  "opens": "ISO 216 is an international standard for paper sizes, used around the world except in North America, the Philippines and parts of Latin America. The standard defines the \"A\", \"B\" and \"C\" series of paper sizes, which includes A4, the most commonly available paper size worldwide. Two supplementary standards, ISO 217 and ISO 269, define related paper sizes. All ISO 216, ISO 217 and ISO 269 paper sizes (except some envelopes) have the same aspect ratio, √2:1, within rounding error. This ratio has the unique property that when cut or folded in half widthways, the halves also have the same aspect ratio. Each ISO paper size is one half of the area of the next larger size in the same series. "
  },
  "Antikythera mechanism": {
   "title": "Antikythera mechanism",
@@ -149,6 +194,16 @@
   "about": "Automatic mechanical calculator",
   "opens": "A difference engine is an automatic mechanical calculator designed to tabulate polynomial functions. It was designed in the 1820s, and was created by Charles Babbage. The name difference engine is derived from the method of finite differences, a way to interpolate or tabulate functions by using a small set of polynomial co-efficients. Some of the most common mathematical functions used in engineering, science and navigation are built from logarithmic and trigonometric functions, which can be approximated by polynomials, so a difference engine can compute many useful tables."
  },
+ "Fresnel lens": {
+  "title": "Fresnel lens",
+  "about": "Compact composite lens",
+  "opens": "A Fresnel lens ( FRAY-nel, -⁠nəl; FREN-el, -⁠əl; or fray-NEL) is a type of composite compact lens which reduces the amount of material required compared to a conventional lens by dividing the lens into a set of concentric annular sections. The simpler dioptric (purely refractive) form of the lens was first proposed by Georges-Louis Leclerc, Comte de Buffon, and independently reinvented by the French physicist Augustin-Jean Fresnel (1788–1827) for use in lighthouses. The catadioptric (combining refraction and reflection) form of the lens, entirely invented by Fresnel, has outer prismatic elements that use total internal reflection as well as refraction to capture more oblique light from the light source and add it to the beam, making it visible at greater distances. The design allows the construction of lenses of large aperture and short focal length without the mass and volume of materia"
+ },
+ "QWERTY": {
+  "title": "QWERTY",
+  "about": "Keyboard layout for Latin-script alphabets",
+  "opens": "QWERTY ( KWUR-tee) is a keyboard layout for Latin-script alphabets; the name comes from the order of the first six keys on the top letter row of the keyboard: QWERTY. The design evolved for the quick typing of English on typewriters. The QWERTY design is based on a layout included on the Sholes and Glidden typewriter sold by E. Remington and Sons from 1874. The layout became popular with the success of the Remington No. 2 of 1878 and remains in widespread use as a de facto standard on computers, as of 2026. Two prominent alternatives, Dvorak and Colemak, have been developed. In Europe, two types of modified layouts, QWERTZ and AZERTY, are used predominantly for German and French, respectively."
+ },
  "Affordance": {
   "title": "Affordance",
   "about": "Possibility of an action on an object or environment",
@@ -169,6 +224,26 @@
   "about": "Code debugging method",
   "opens": "Rubber duck debugging (or rubberducking) is a debugging technique in software engineering, wherein a programmer explains their code, step by step, in natural language—either aloud or in writing—to reveal mistakes and misunderstandings."
  },
+ "Skeuomorph": {
+  "title": "Skeuomorph",
+  "about": "Design element borrowed from original medium",
+  "opens": "A skeuomorph (also spelled skiamorph, ) is a derivative object that retains ornamental design cues (attributes) from structures that were necessary in the original. Skeuomorphs are typically used to make something new feel familiar, thus easier to understand and use. They employ elements that, while essential to the original object, serve no pragmatic purpose in the new system, except for identification. Examples include pottery embellished with imitation rivets reminiscent of similar pots made of metal, or a software calendar that imitates the appearance of binding on a paper desk calendar."
+ },
+ "Poka-yoke": {
+  "title": "Poka-yoke",
+  "about": "Process that helps an equipment operator avoid mistakes",
+  "opens": "Poka-yoke (ポカヨケ; [poka joke]) is any mechanism in a process that helps an equipment operator avoid mistakes and defects by preventing, correcting, or drawing attention to human errors as they occur. It is a Japanese term that means \"mistake-proofing\" or \"error prevention\", and is also sometimes referred to as a forcing function or a behavior-shaping constraint. The concept was formalized, and the term adopted, by Shigeo Shingo as part of the Toyota Production System."
+ },
+ "Dark pattern": {
+  "title": "Dark pattern",
+  "about": "Deceptive user interface designs",
+  "opens": "A dark pattern (also known as a \"deceptive design pattern\") is a user interface that has been carefully crafted to trick users into doing things, such as buying overpriced insurance with their purchase or signing up for recurring bills. User experience designer Harry Brignull coined the neologism on 28 July 2010 with the registration of darkpatterns.org, a \"pattern library with the specific goal of naming and shaming deceptive user interfaces\". The website has since moved to deceptive.design. In 2023, he released the book Deceptive Patterns. In 2021, the Electronic Frontier Foundation and Consumer Reports created an online reporting form to collect information about dark patterns from the public."
+ },
+ "Curb cut effect": {
+  "title": "Curb cut effect",
+  "about": "Effect of assistive technology",
+  "opens": "The curb cut effect is the phenomenon of disability-friendly features being used and appreciated by a larger group than the people for whom they were designed. The phenomenon is named for curb cuts – miniature ramps comprising parts of sidewalk – which were first made for wheelchair access in particular places but were also welcomed by people pushing strollers, carts or luggage. Curb cuts are now ubiquitous and no longer widely recognized as a disability-accessibility feature. Another example is television closed captioning being used in addition to the broadcast's audio, by people who can hear. The effect also exists in the workplace, in the medical field, and in other forms of infrastructure. The curb cut effect was first coined by Gregg Vanderheiden in 1983, which he would use in his disability advocacy. Today, it is now associated with universal design and accessibility."
+ },
  "Kintsugi": {
   "title": "Kintsugi",
   "about": "Japanese pottery repair method with gold lacquer",
@@ -187,7 +262,7 @@
  "Trompe-l'œil": {
   "title": "Trompe-l'œil",
   "about": "Art technique of illusory tridimensionality",
-  "opens": "Trompe-l'œil (French for 'deceive the eye'; tromp-LOY; French: [tʁɔ̃p lœj] ) is an artistic technique that creates a highly realistic optical illusion of three-dimensional space and objects on a two-dimensional surface. Trompe-l'œil, which is most often associated with painting, tricks the viewer into perceiving painted objects or spaces as real. Forced perspective is a related illusion in architecture, and Op art is a modern style mostly dealing with geometric patterns. Trompe-l'œil has also been used as a term for analogous illusions and deceptions in literature, including those which create a frustrated interpretive expectation or mirror a character's experience through literary structure. "
+  "opens": "Trompe-l'œil (French for 'deceive the eye'; tromp-LOY; French: [tʁɔ̃p lœj] ) is an artistic technique that creates a highly realistic optical illusion of three-dimensional space and objects on a two-dimensional surface. Trompe-l'œil, which is most often associated with painting, tricks the viewer into perceiving painted objects or spaces as real. Forced perspective is a related illusion in architecture, and Op art is a modern style mostly dealing with geometric patterns. Trompe-l'œil has also been used as a term for analogous illusions and deceptions in literature, including those which create a frustrated interpretive expectation or mirror a character's experience through literary structure."
  },
  "Vantablack": {
   "title": "Vantablack",
@@ -198,6 +273,11 @@
   "title": "Oulipo",
   "about": "French literary movement",
   "opens": "Oulipo (French pronunciation: [ulipo], short for French: Ouvroir de littérature potentielle; roughly translated as \"workshop of potential literature\", stylized OuLiPo) is a loose gathering of (mainly) French-speaking writers and mathematicians who seek to create works using constrained writing techniques. It was founded in 1960 by Raymond Queneau and François Le Lionnais. Other notable members have included novelists Georges Perec and Italo Calvino, poets Oskar Pastior and Jean Lescure, and poet/mathematician Jacques Roubaud. The group defines the term littérature potentielle as (rough translation): \"the seeking of new structures and patterns which may be used by writers in any way they enjoy\". The group has therefore defined a series of literary methods and documented how they work, so that others can replicate and adapt these constraints. Queneau described Oulipians as \"rats who constr"
+ },
+ "Dazzle camouflage": {
+  "title": "Dazzle camouflage",
+  "about": "Family of ship camouflage",
+  "opens": "Dazzle camouflage, also known as razzle dazzle (in the U.S.) or dazzle painting, is a type of ship camouflage that was used extensively in World War I, and to a lesser extent in World War II and afterwards. Credited to the British marine artist Norman Wilkinson, though with a rejected prior claim by the zoologist John Graham Kerr, it consisted of complex patterns of geometric shapes in contrasting colours interrupting and intersecting each other. Unlike other forms of camouflage, the intention of dazzle is not to conceal but to make it difficult to estimate a target's range, speed, and heading. Norman Wilkinson explained in 1919 that he had intended dazzle primarily to mislead the enemy about a ship's course and so cause them to take up a poor firing position. Dazzle was adopted by the Admiralty in the UK, and then by the United States Navy. Each ship's dazzle pattern was unique to avoid"
  },
  "Braess's paradox": {
   "title": "Braess's paradox",
@@ -229,6 +309,16 @@
   "about": "Overuse of a shared resource",
   "opens": "The tragedy of the commons is the idea that when a resource is shared and can benefit the individual at a cost to the community, it is rational for the individual to overuse the resource, even though this collectively leads to the depletion of the resource for everyone. The concept has been widely discussed and criticized in economics, ecology, and other sciences. The metaphorical term is the title of a 1968 essay by ecologist, microbiologist and ethno-nationalist Garrett Hardin. Versions of this concept extend back to classical antiquity, being discussed by Aristotle. The principal concern of Hardin's essay was overpopulation of the planet. To prevent the inevitable tragedy (he argued) it was necessary to reject the principle (supposedly enshrined in the Universal Declaration of Human Rights) according to which every family has a right to choose the number of its offspring, and to repla"
  },
+ "Winner's curse": {
+  "title": "Winner's curse",
+  "about": "Tendency to overestimate in auctions",
+  "opens": "The winner's curse is a phenomenon that may occur in common value auctions, where all bidders have the same (ex post) value for an item but receive different private (ex ante) signals about this value and wherein the winner is the bidder with the most optimistic evaluation of the asset and therefore will tend to overestimate and overpay. Accordingly, the winner will be \"cursed\" in one of two ways: either the winning bid will exceed the value of the auctioned asset making the winner worse off in absolute terms, or the value of the asset will be less than the bidder anticipated, so the bidder may garner a net gain but will be worse off than anticipated. However, an actual overpayment will generally occur only if the winner fails to account for the winner's curse when bidding (an outcome that, according to the revenue equivalence theorem, need never occur). The winner's curse phenomenon was"
+ },
+ "Hawthorne effect": {
+  "title": "Hawthorne effect",
+  "about": "Social phenomenon by which being observed causes behavioral changes",
+  "opens": "The Hawthorne effect is a type of behavioral reactivity in which individuals modify an aspect of their behavior in response to their awareness of being observed. The effect was discovered in the context of research conducted at the Hawthorne Western Electric plant; however, some scholars think the descriptions are fictitious. The original research involved workers who made electrical relays at the Hawthorne Works, a Western Electric plant in Cicero, Illinois. Between 1924 and 1927, the lighting study was conducted, wherein workers experienced a series of lighting changes that were said to increase productivity. This conclusion turned out to be false. In an Elton Mayo study that ran from 1927 to 1928, a series of changes in work structure were implemented (e.g. changes in rest periods) in a group of six women. However, this was a methodologically poor, uncontrolled study from which no fir"
+ },
  "Prisoner's dilemma": {
   "title": "Prisoner's dilemma",
   "about": "Standard example in game theory",
@@ -237,7 +327,7 @@
  "Focal point (game theory)": {
   "title": "Focal point (game theory)",
   "about": "Concept in game theory",
-  "opens": "In game theory, a focal point (or Schelling point) is a solution that people tend to choose by default in the absence of communication in order to avoid coordination failure. The concept was introduced by the American economist Thomas Schelling in his book The Strategy of Conflict (1960). Schelling states that \"[p]eople can often concert their intentions or expectations with others if each knows that the other is trying to do the same\" in a cooperative situation (p. 57), so their action would converge on a focal point which has some kind of prominence compared with the environment. However, the conspicuousness of the focal point depends on time, place and people themselves. It may not be a definite solution."
+  "opens": "In game theory, a focal point (or Schelling point) is a solution that people tend to choose by default in the absence of communication in order to avoid coordination failure. The concept was introduced by the American economist Thomas Schelling in his book The Strategy of Conflict (1960). Schelling states that \"[p]eople can often concert their intentions or expectations with others if each knows that the other is trying to do the same\" in a cooperative situation (p. 57), so their action would converge on a focal point which has some kind of prominence compared with the environment. However, the conspicuousness of the focal point depends on time, place and people themselves. It may not be a definite solution. "
  },
  "The Market for Lemons": {
   "title": "The Market for Lemons",
@@ -269,6 +359,21 @@
   "about": "Lower relative opportunity cost in producing a good",
   "opens": "Comparative advantage is an economic principle that explains why people, firms, and countries can often benefit from trade even when one party is more productive at producing every good or service. The principle states that greater gains from trade arise when each participant devotes a larger share of its labor and other productive resources to the activities with the lowest opportunity cost and obtains other goods and services through trade. Comparative advantage differs from absolute advantage, which concerns being more productive overall, and competitive advantage, which concerns outperforming rivals in a marketplace. A very early use of the term comparative advantage appears in An Essay on the External Corn Trade by Robert Torrens in 1815. David Ricardo developed the classical theory of comparative advantage in 1817 to explain why countries engage in international trade even when one"
  },
+ "Ultimatum game": {
+  "title": "Ultimatum game",
+  "about": "Game in economic experiments",
+  "opens": "The ultimatum game is a popular experimental economics game in which two players interact to decide how to divide a sum of money, first described by Nobel laureate John Harsanyi in 1961. The first player, the proposer, proposes a division of the sum with the second player, the responder. The responder can either accept the proposed division or reject it. If the responder accepts, the money is split according to the proposal; if the responder rejects, neither player receives anything. Both players know in advance the rules of the game. The game is typically designed as a one-shot interaction to isolate immediate reactions to fairness, thereby minimizing the influence of potential future interactions. However, even within this one-shot context, participants' decision-making processes may implicitly involve considering the potential consequences of repeated interactions, due to the fact tha"
+ },
+ "Gerrymandering": {
+  "title": "Gerrymandering",
+  "about": "Form of political manipulation",
+  "opens": "Gerrymandering ( JERR-ee-, originally GHERR-ee-), defined in the contexts of representative electoral systems, is the political manipulation of electoral district boundaries to advantage a party, group, or socioeconomic class within the constituency. The manipulation may involve \"cracking\" (diluting the voting power of the opposing party's supporters across many districts) or \"packing\" (concentrating the opposing party's voting power in one district to reduce their voting power in other districts). Gerrymandering can also be used to protect incumbents. Wayne Dawkins, a professor at Morgan State University, describes it as politicians picking their voters instead of voters picking their politicians. The term gerrymandering is a portmanteau of \"salamander\" and Elbridge Gerry, the fifth Vice President of the United States from 1813 until his death in 1814. In 1812, as governor of Massachuse"
+ },
+ "Stable marriage problem": {
+  "title": "Stable matching problem",
+  "about": "Pairing where no unchosen pair prefers each other over their choice",
+  "opens": "In mathematics, economics, and computer science, the stable matching problem is the problem of finding a stable matching between two equally sized sets of elements given an ordering of preferences for each element. A matching is a bijection from the elements of one set to the elements of the other set. A matching is not stable if: In other words, a matching is stable when there does not exist any pair (A, B) where both prefer each other to their current partner under the matching. The problem has been stated as a stable marriage problem: Given n men and n women, where each person has ranked all members of the opposite sex in order of preference, marry the men and women to each other such that there are no two people of opposite sex who would both rather have each other than their current partners. When there are no such pairs of people, the set of marriages is deemed stable. The existenc"
+ },
  "Desire path": {
   "title": "Desire path",
   "about": "Improvised footpath created by frequent trampling",
@@ -292,12 +397,27 @@
  "Schelling's model of segregation": {
   "title": "Schelling's model of segregation",
   "about": "Agent-based segregation model",
-  "opens": "Schelling's model of segregation is an agent-based model developed by economist Thomas Schelling. Schelling's model does not include outside factors that place pressure on agents to segregate, such as Jim Crow laws in the United States, but Schelling's work does demonstrate that having people with \"mild\" in-group preference towards their own group could still lead to a highly segregated society via de facto segregation. "
+  "opens": "Schelling's model of segregation is an agent-based model developed by economist Thomas Schelling. Schelling's model does not include outside factors that place pressure on agents to segregate, such as Jim Crow laws in the United States, but Schelling's work does demonstrate that having people with \"mild\" in-group preference towards their own group could still lead to a highly segregated society via de facto segregation."
  },
  "Friendship paradox": {
   "title": "Friendship paradox",
   "about": "Phenomenon that most people have fewer friends than their friends have, on average",
   "opens": "The friendship paradox is the phenomenon first observed by the sociologist Scott L. Feld in 1991 that typically, an individual's friends have more friends than that individual. It can be explained as a form of sampling bias in which people with more friends are more likely to be in one's own friend group. In other words, one is less likely to be friends with someone who has very few friends. In contradiction to this, most people believe that they have more friends than their friends have. The same observation was also applied more generally to social networks defined by other relations than friendship: for instance, most people's sexual partners have had (on the average) a greater number of sexual partners than they have. The friendship paradox is an example of how network structure can significantly distort an individual's local observations."
+ },
+ "Bystander effect": {
+  "title": "Bystander effect",
+  "about": "Social psychological theory",
+  "opens": "The bystander effect (also called bystander apathy or the Genovese effect) is a social psychological theory that states that individuals are less likely to offer help to a victim in the presence of other people. The theory was first proposed in 1964 after the murder of Kitty Genovese, in which a newspaper had reported (erroneously) that 38 bystanders saw or heard the attack without coming to her assistance or calling the police. Much research, mostly in psychology research laboratories, has focused on increasingly varied factors, such as the number of bystanders, ambiguity, group cohesiveness, and diffusion of responsibility that reinforces mutual denial. If a single individual is asked to complete a task alone, the sense of responsibility will be strong, and there will be a positive response; however, if a group is required to complete a task together, each individual in the group will "
+ },
+ "Hotelling's law": {
+  "title": "Hotelling's law",
+  "about": "Observation in economics",
+  "opens": "Hotelling's law is an observation in economics that in many markets it is rational for producers to make their products as similar as possible. This is also referred to as the principle of minimum differentiation as well as Hotelling's linear city model. The observation was made by Harold Hotelling (1895–1973) in the article \"Stability in Competition\" in the Economic Journal in 1929. The opposing phenomenon is product differentiation, which is usually considered to be a business advantage if executed properly."
+ },
+ "Tulip mania": {
+  "title": "Tulip mania",
+  "about": "17th-century economic bubble in the Netherlands",
+  "opens": "Tulip mania (Dutch: tulpenmanie) was a period during the Dutch Golden Age when contract prices for some bulbs of the recently introduced and fashionable tulip reached extraordinarily high levels. The major acceleration started in 1634 and then dramatically collapsed in February 1637. It is generally considered to have been the first recorded speculative bubble or asset bubble in history. In many ways, the tulip mania was more of a socio-economic phenomenon than a significant economic crisis. It had no critical influence on the prosperity of the Dutch Republic (now the Netherlands), which was one of the world's leading economic and financial powers in the 17th century, with the highest per capita income in the world from circa 1600 to 1720. The term tulip mania is now often used metaphorically to refer to any large economic bubble when asset prices deviate from intrinsic values. Forward m"
  },
  "G. K. Chesterton": {
   "title": "G. K. Chesterton",
@@ -314,6 +434,11 @@
   "about": "Façade making something seem better than in reality",
   "opens": "A Potemkin village (Russian: [pɐˈtʲɵmkʲɪn]) is a construction, literal or figurative, that provides a façade to a situation, to make people believe that the situation is better than it actually is. The term comes from stories of a fake portable village built by Grigory Potemkin, a field marshal and former lover of Catherine the Great, to impress the Empress during her visit to Crimea in 1787. Modern historians agree that accounts of this portable village are exaggerated. The original story was that Potemkin erected phony portable settlements along the banks of the Dnieper River in order to impress the Russian Empress and foreign guests. The structures would be disassembled after she passed, and re-assembled farther along her route to be seen again. "
  },
+ "Trolley problem": {
+  "title": "Trolley problem",
+  "about": "Thought experiment in ethics",
+  "opens": "The trolley problem is a thought experiment in moral philosophy and moral psychology with many variations, involving hypothetical ethical dilemmas about whether to sacrifice one person to save a larger number of people. The series usually begins with a scenario in which a runaway trolley (tram) or train is on course to collide with and kill a number of people (traditionally five) tied to the tracks, but a driver or bystander can intervene and divert the vehicle to kill just one person on a different track. Then other variations of the runaway vehicle, and analogous life-and-death dilemmas (medical, judicial, etc.) are posed, each containing the option either to do nothing—in which case several people will be killed—or to intervene and sacrifice one initially \"safe\" person to save the others. Opinions on the ethics of each scenario turn out to be sensitive to details of the story that may"
+ },
  "Maillard reaction": {
   "title": "Maillard reaction",
   "about": "Chemical reaction that gives browned food flavor",
@@ -327,17 +452,27 @@
  "Capsaicin": {
   "title": "Capsaicin",
   "about": "Pungent chemical compound in chili peppers",
-  "opens": "Capsaicin (8-methyl-N-vanillyl-6-nonenamide) (, commonly ) is a toxin that is the main active component of chili peppers and gives them their distinct pungent, \"spicy\" or \"hot\" taste. It is a potent irritant for mammals for which it produces a sensation of burning in any tissue with which it comes into contact. Capsaicin and several related amides (capsaicinoids) are produced as secondary metabolites by chili peppers, likely as deterrents against eating by mammals and against the growth of fungi. Pure capsaicin is a hydrophobic, highly pungent (i.e., spicy) crystalline solid."
+  "opens": "Capsaicin (8-methyl-N-vanillyl-6-nonenamide) (, commonly ) is a toxin that is the main active component of chili peppers and gives them their distinct pungent, \"spicy\" or \"hot\" taste. It is a potent irritant for mammals for which it produces a sensation of burning in any tissue with which it comes into contact. Capsaicin and several related amides (capsaicinoids) are produced as secondary metabolites by chili peppers, likely as deterrents against eating by mammals and against the growth of fungi. Pure capsaicin is a hydrophobic, highly pungent (i.e., spicy) crystalline solid. "
  },
  "Miraculin": {
   "title": "Miraculin",
   "about": "Protein with taste-modifying activity",
-  "opens": "Miraculin is a taste modifier, a glycoprotein extracted from the fruit of Synsepalum dulcificum. The berry, also known as the miracle fruit, was documented by explorer Chevalier des Marchais, who searched for many different fruits during a 1725 excursion to its native West Africa. Miraculin itself does not taste sweet. When taste buds are exposed to miraculin, the protein binds to the sweetness receptors. This causes normally sour-tasting acidic foods, such as citrus, to be perceived as sweet. The effect can last for one or two hours. "
+  "opens": "Miraculin is a taste modifier, a glycoprotein extracted from the fruit of Synsepalum dulcificum. The berry, also known as the miracle fruit, was documented by explorer Chevalier des Marchais, who searched for many different fruits during a 1725 excursion to its native West Africa. Miraculin itself does not taste sweet. When taste buds are exposed to miraculin, the protein binds to the sweetness receptors. This causes normally sour-tasting acidic foods, such as citrus, to be perceived as sweet. The effect can last for one or two hours."
  },
  "Nixtamalization": {
   "title": "Nixtamalization",
   "about": "Procedure for preparing corn to eat",
   "opens": "Nixtamalization ( nish-tə-mə-lih-ZAY-shən) is a process for the preparation of maize (corn), or other grain, in which the grain is soaked and cooked in an alkaline solution, usually limewater (but sometimes aqueous alkali metal carbonates), washed, and then hulled. The term can also refer to the removal via an alkali process of the pericarp from other grains such as sorghum. Nixtamalized corn has several benefits over unprocessed grain: It is more easily ground, its nutritional value is increased, flavor and aroma are improved, and mycotoxins are reduced by up to 97–100% (for aflatoxins). Lime and ash are highly alkaline: the alkalinity helps the dissolution of hemicellulose, the major glue-like component of the maize cell walls, and loosens the hulls from the kernels and softens the maize. The tryptophan in corn proteins is made more available for human absorption, thus helping to preve"
+ },
+ "Brassica oleracea": {
+  "title": "Brassica oleracea",
+  "about": "Species of plant",
+  "opens": "Brassica oleracea, also known as wild cabbage in its uncultivated form, is a plant of the family Brassicaceae. The species originated from feral populations of related plants in the Eastern Mediterranean, where it was most likely first cultivated. It has many common cultivars that are used as culinary vegetables, including cabbage, broccoli, cauliflower, romanesco, kale, Brussels sprout, collard, Savoy cabbage, kohlrabi, and gai lan."
+ },
+ "Haber process": {
+  "title": "Haber–Bosch process",
+  "about": "Industrial process for ammonia production",
+  "opens": "The Haber–Bosch process, also called the Haber process, is the main industrial method for making ammonia. It combines nitrogen from the air with hydrogen, using an iron catalyst, to form ammonia (NH3). Most of the ammonia is used to make nitrogen fertilizer, either directly or as ammonium nitrate and urea. N2 + 3 H2 ⇌ 2 NH3 ΔrH⦵298 K = -92.28 kJ per mole of N2 The German chemists Fritz Haber and Carl Bosch developed the process in the first decade of the 20th century. It was more efficient than earlier methods, such as the Birkeland–Eyde process and Frank–Caro process. Haber showed it working in the laboratory in 1909, and Bosch scaled it up for the German company BASF. The first industrial plant opened in 1913 at Oppau. Haber won the Nobel Prize in Chemistry in 1918, and Bosch won it in 1931. During World War I, Germany used the process to make nitric acid for explosives, which it could"
  },
  "Sourdough": {
   "title": "Sourdough",
@@ -352,7 +487,7 @@
  "Kopi luwak": {
   "title": "Kopi luwak",
   "about": "Indonesian coffee",
-  "opens": "Kopi luwak (Indonesian pronunciation: [ˈkopi ˈlu.aʔ]), also known as civet coffee, is a coffee that consists of partially digested coffee cherries, which have been eaten and defecated by the Asian palm civet (Paradoxurus hermaphroditus). The cherries are fermented as they pass through a civet's intestines, and after being defecated with other fecal matter, they are collected. Although kopi luwak is a form of processing rather than a variety of coffee, it is known as one of the most expensive coffees in the world, with retail prices reaching $100 per kilogram ($45/lb) for farmed beans and $1,000 per kilogram ($450/lb) for wild-collected beans. Another epithet for it is the \"Holy Grail of coffees\"."
+  "opens": "Kopi luwak (Indonesian pronunciation: [ˈkopi ˈlu.aʔ]), also known as civet coffee, is a coffee that consists of partially digested coffee cherries, which have been eaten and defecated by the Asian palm civet (Paradoxurus hermaphroditus). The cherries are fermented as they pass through a civet's intestines, and after being defecated with other fecal matter, they are collected. Although kopi luwak is a form of processing rather than a variety of coffee, it is known as one of the most expensive coffees in the world, with retail prices reaching $100 per kilogram ($45/lb) for farmed beans and $1,000 per kilogram ($450/lb) for wild-collected beans. Another epithet for it is the \"Holy Grail of coffees\". "
  },
  "Fortune cookie": {
   "title": "Fortune cookie",
@@ -362,7 +497,7 @@
  "Hawaiian pizza": {
   "title": "Hawaiian pizza",
   "about": "Canadian pizza topped with pineapple",
-  "opens": "Hawaiian pizza is a pizza invented in Canada, topped with pineapple, tomato sauce, mozzarella cheese, and either ham or bacon."
+  "opens": "Hawaiian pizza is a pizza invented in Canada, topped with pineapple, tomato sauce, mozzarella cheese, and either ham or bacon. "
  },
  "Cavendish banana": {
   "title": "Cavendish banana",
@@ -373,6 +508,21 @@
   "title": "Spaghetti-tree hoax",
   "about": "1957 April Fool's hoax report broadcast on BBC",
   "opens": "The spaghetti-tree hoax was a three-minute hoax report broadcast on April Fools' Day 1957 by the BBC current-affairs programme Panorama, purportedly showing a family in southern Switzerland harvesting spaghetti from a \"spaghetti tree\". At the time of the report's broadcast, spaghetti was relatively unknown in the United Kingdom, and a number of viewers contacted the BBC afterwards for advice on growing their own spaghetti trees. Decades later, CNN called this broadcast \"the biggest hoax that any reputable news establishment ever pulled\". "
+ },
+ "Edmond Albius": {
+  "title": "Edmond Albius",
+  "about": "Réunion horticulturalist (1829–1880)",
+  "opens": "Edmond Albius (c. 1829 – 9 August 1880) was a horticulturalist from Réunion. Born into slavery, Albius became an important figure in the cultivation of vanilla. At the age of 12, he invented a technique for pollinating vanilla orchids quickly and profitably. Albius's technique revolutionized the cultivation of vanilla and made it possible to profitably grow Vanilla planifolia away from its native habitat (Mexico to Brazil)."
+ },
+ "Run (island)": {
+  "title": "Run (island)",
+  "about": "Island in Maluku Province, Indonesia",
+  "opens": "Run (also known as Pulau Run, Pulo Run, Puloroon, Polo or Rhun – pulau is 'island' in Indonesian) is one of the smallest islands of the Banda Islands, which are a part of the Moluccas, Indonesia. It is located within Banda District (kecamatan) in Central Maluku Regency. In 1616, fearing the Dutch, the natives of the island pledged their allegiance to the employees of English East India Company, who accepted it on behalf of the Crown. According to historian John Keay who considers Pulo Run as the genesis of the British Empire: \"As the island of Runnymede is to British constitutional history, so the island of Run is to British imperial history\". In the 17th century, the tiny island of Run was of great economic importance because of the value of the spices it produced: nutmeg and mace. "
+ },
+ "Johnny Appleseed": {
+  "title": "Johnny Appleseed",
+  "about": "American pioneer nurseryman (1774–1845)",
+  "opens": "John Chapman (September 26, 1774 – March 18, 1845), better known as Johnny Appleseed, was an American pioneer nurseryman who introduced trees grown with apple seeds (as opposed to trees grown with grafting) to large parts of Pennsylvania, Ohio, Indiana, Illinois, and the Canadian province of Ontario, as well as the northern counties of West Virginia. He became an American icon while still alive, due to his kind, generous ways, his leadership in conservation, and the symbolic importance that he attributed to apples. He was the inspiration for many museums and historical sites such as the Johnny Appleseed Museum in Urbana, Ohio, and today is recognized as an American folk hero. "
  },
  "Potato paradox": {
   "title": "Potato paradox",
@@ -393,6 +543,16 @@
   "title": "Egg of Columbus",
   "about": "16th-century anecdote about hindsight",
   "opens": "An egg of Columbus or Columbus's egg (Italian: uovo di Colombo [ˈwɔːvo di koˈlombo]) refers to a seemingly impossible task that becomes easy once understood. The expression refers to an apocryphal story, dating from at least the 16th century, in which it is said that Christopher Columbus, having been told that finding a new trade route was inevitable and no great accomplishment, challenges his critics to make an egg stand on its tip. After his challengers give up, Columbus does it himself by tapping the egg on the table to flatten its tip. The story is often alluded to when discussing creativity. The term has also been used as the trade name of a dissection puzzle and several mechanical puzzles."
+ },
+ "Fugu": {
+  "title": "Fugu",
+  "about": "Various species of pufferfish",
+  "opens": "Fugu (河豚; 鰒; フグ, pronounced [ɸɯ̟ꜜɡɯ̟]) in Japanese, bogeo (복어; 鰒魚, pronounced [po̞ɡʌ̹]) or bok (복, pronounced [po̞k̚]) in Korean, and hétún (河豚; 河魨, pronounced [xɤ˧˥ tʰu̯ən˧˥]) in Standard Modern Chinese refers to pufferfish, normally of the genus Takifugu, Lagocephalus, or Sphoeroides, or a porcupinefish of the genus Diodon, or a dish prepared from these fish. Fugu possesses a potentially lethal poison known as tetrodotoxin, therefore necessitating meticulous preparation to prevent the fish from being contaminated. Restaurant preparation of fugu is strictly controlled by law in Japan, Korea and several other countries, and only chefs who have qualified after three or more years of rigorous training are allowed to prepare the fish. Domestic preparation occasionally leads to accidental death. Throughout Japan, fugu is served as sashimi and nabemono. The liver, widely thought to be the mos"
+ },
+ "John Cunningham (RAF officer)": {
+  "title": "John Cunningham (RAF officer)",
+  "about": "British Royal Air Force night fighter ace",
+  "opens": "John 'Cat's Eyes' Cunningham (27 July 1917 – 21 July 2002) was a Royal Air Force (RAF) night fighter ace during the Second World War and a test pilot. During the war, he was nicknamed 'Cat's Eyes' by the British press to explain his success and to avoid communicating the existence of airborne radar to the Germans. Cunningham was born near Croydon Airport, London's main aerodrome. As a teenager, he was keen on entering the aviation industry. Temporarily abiding by his father's wishes for him to avoid the military, he approached the de Havilland company, and was accepted as an engineering candidate. Concurrently, he joined the Royal Auxiliary Air Force (RAuxAF) and became a member of 604 (County of Middlesex) Squadron. Cunningham began his training in August 1935, flew solo in March 1936 and received his wings in 1937. He became an established test pilot, gaining considerable flying time o"
  },
  "Turing pattern": {
   "title": "Turing pattern",
@@ -422,7 +582,12 @@
  "Crown shyness": {
   "title": "Crown shyness",
   "about": "Phenomenon in which the crowns of fully stocked trees do not touch each other",
-  "opens": "Crown shyness (also canopy disengagement, canopy shyness, or inter-crown spacing) is a phenomenon observed in some tree species, in which the crowns of fully stocked trees do not touch each other, forming a canopy with channel-like gaps. The phenomenon is most prevalent among trees of the same species, but also occurs between trees of different species. There exist many hypotheses as to why crown shyness is an adaptive behavior, and research suggests that it might inhibit spread of leaf-eating insect larvae."
+  "opens": "Crown shyness (also canopy disengagement, canopy shyness, or inter-crown spacing) is a phenomenon observed in some tree species, in which the crowns of fully stocked trees do not touch each other, forming a canopy with channel-like gaps. The phenomenon is most prevalent among trees of the same species, but also occurs between trees of different species. There exist many hypotheses as to why crown shyness is an adaptive behavior, and research suggests that it might inhibit spread of leaf-eating insect larvae. "
+ },
+ "Countershading": {
+  "title": "Countershading",
+  "about": "Camouflage to counteract self-shading",
+  "opens": "Countershading, or Thayer's law, is a method of camouflage in which an animal's coloration is darker on the top or upper side and lighter on the underside of the body. This pattern is found in many species of mammals, reptiles, birds, fish, and insects, both in predators and in prey. When light falls from above on a uniformly coloured three-dimensional object such as a sphere, it makes the upper side appear lighter and the underside darker, grading from one to the other. This pattern of light and shade makes the object appear solid, and therefore easier to detect. The classical form of countershading, discovered in 1909 by the artist Abbott Handerson Thayer, works by counterbalancing the effects of self-shadowing, again typically with grading from dark to light. In theory this could be useful for military camouflage, but in practice it has rarely been applied, despite the best efforts of"
  },
  "Stigmergy": {
   "title": "Stigmergy",
@@ -443,6 +608,31 @@
   "title": "Waggle dance",
   "about": "Honey bee's particular figure-eight dance",
   "opens": "Waggle dance is a term used in beekeeping and ethology for a particular figure-eight dance of the honey bee. By performing this dance, successful foragers can share information about the direction and distance to patches of flowers yielding nectar and pollen, to water sources, or to new nest-site locations with other members of the colony. The waggle dance and the round dance are two forms of dance behaviour that are part of a continuous transition. As the distance between the resource and the hive increases, the round dance transforms into variations of a transitional dance, which, when communicating resources at even greater distances, becomes the waggle dance. In the case of Apis mellifera ligustica, the round dance is performed until the resource is about ten metres (33 ft) away from the hive, transitional dances are performed when the resource is at a distance of twenty to thirty me"
+ },
+ "Flocking": {
+  "title": "Flocking",
+  "about": "Swarming behaviour of birds when flying or foraging",
+  "opens": "Flocking is the behavior exhibited when a group of birds, called a flock, are foraging or in flight. Sheep and goats also exhibit flocking behavior. Flocking by birds and mammals is similar to schooling in fish and these are often studied together. Flocking is generally believed to arise from the need for cover and protection from predators in animal behavior. This is an emergent behaviour governed by local rules that are followed by individuals and does not involve any central coordination. "
+ },
+ "Whale fall": {
+  "title": "Whale fall",
+  "about": "Whale carcass falling to the ocean floor",
+  "opens": "A whale fall occurs when the carcass of a whale has fallen onto the ocean floor, typically at a depth greater than 1,000 m (3,300 ft), putting them in the bathyal or abyssal zones. On the sea floor, these carcasses can create complex localized ecosystems that supply sustenance to deep-sea organisms for decades. In some circumstances, particularly in cases with lower water temperatures, they can be found at much shallower depths, with at least one natural instance recorded at 150 m (500 ft) and multiple experimental instances in the range of 30–382 m (100–1,300 ft). Whale falls were first observed in the late 1970s with the development of deep-sea robotic exploration. Since then, several natural and experimental whale falls have been monitored through the use of observations from submersibles and remotely operated underwater vehicles (ROVs) in order to understand patterns of ecological su"
+ },
+ "Evolutionary anachronism": {
+  "title": "Evolutionary anachronism",
+  "about": "Attributes of living species that arose due to coevolution with other now-extinct species",
+  "opens": "Evolutionary anachronism, also known as \"ecological anachronism\", is a term initially referring to attributes of certain plant species that possess traits seemed best explained as having been favorably selected in the past due to their coevolution with plant-eating megafauna that are now extinct. By far the most famous of these is the avocado – native to the Tropical Americas, it contains pits too large for even the biggest tapir species, the largest currently living native frugivore, but is readily consumed by living analogs to Pleistocene megafauna from Africa and India such as rhinos and elephants. The concept was formulated by Costa Rican-based American ecologist Daniel H. Janzen and carried broadly into scientific awareness when he and his coauthor, paleoecologist Paul S. Martin, published \"Neotropical Anachronisms: The Fruits the Gomphotheres Ate\" in the journal Science. Among the "
+ },
+ "Quorum sensing": {
+  "title": "Quorum sensing",
+  "about": "Biological ability to detect and respond to cell population density",
+  "opens": "In biology, quorum sensing or quorum signaling (QS) is the process of cell-to-cell communication that allows bacteria to detect and respond to cell population density by gene regulation, typically as a means of acclimating to environmental disadvantages. Quorum sensing is a type of cellular signaling, and can be more specifically considered a type of paracrine signaling. However, it also contains traits of autocrine signaling: a cell produces both an autoinducer molecule and the receptor for the autoinducer. As one example, quorum sensing enables bacteria to restrict the expression of specific genes to the high cell densities at which the resulting phenotypes will be most beneficial, especially for phenotypes that would be ineffective at low cell densities and therefore too energetically costly to express. Many species of bacteria use quorum sensing to coordinate gene expression accordin"
+ },
+ "Lichen": {
+  "title": "Lichen",
+  "about": "Symbiosis of fungi with algae",
+  "opens": "A lichen ( LY-kən, UK also LITCH-ən) is a hybrid colony of algae or cyanobacteria living symbiotically among filaments of multiple fungus species, along with bacteria embedded in the cortex, or \"skin\", in a mutualistic relationship. Lichens are the lifeform that first brought the term symbiosis (as Symbiotismus) into biological context. Lichens have since been recognized as important actors in nutrient cycling and producers which many higher trophic feeders feed on, such as reindeer, gastropods, nematodes, mites, and springtails. Lichens have properties different from those of their component organisms. They come in many colors, sizes, and forms and are sometimes plant-like, but are not plants. They may have tiny, leafless branches (fruticose) or flat, leaf-like structures (foliose); they may grow crust-like, adhering tightly to a surface (substrate) like a thick coat of paint (crustose)"
  },
  "Slime mold": {
   "title": "Slime mold",
@@ -484,6 +674,21 @@
   "about": "Genus of North American cicadas",
   "opens": "A periodical cicada is any of the seven species of the genus Magicicada of eastern North America, the 13- and 17-year cicadas. They are called \"periodical\" because nearly all individuals in a local population are developmentally synchronized and emerge in the same year. Although they are sometimes called \"locusts\", this is a misnomer, as cicadas belong to the taxonomic order Hemiptera (true bugs), suborder Auchenorrhyncha, while locusts are grasshoppers belonging to the order Orthoptera. Magicicada belongs to the cicada tribe Lamotialnini, a group of genera with representatives in Australia, Africa, and Asia, as well as the Americas. Magicicada species spend around 99.5% of their lives underground in an immature state called a nymph. While underground, the nymphs feed on xylem fluids from the roots of broadleaf forest trees in the eastern United States. In the spring of their 13th or 17t"
  },
+ "Supernormal stimulus": {
+  "title": "Supernormal stimulus",
+  "about": "Concept in biology and psychology",
+  "opens": "A supernormal stimulus or superstimulus is an exaggerated version of a stimulus to which there is an existing response tendency, or any stimulus that elicits a response more strongly than the stimulus for which it evolved. For example, it is possible to create artificial bird eggs which certain birds will prefer over their own eggs, particularly evident in brood parasitism. Some speculate humans can be similarly exploited by junk food and pornography. Organisms tend to show a preference for the stimulus properties (e.g. size, colour, etc.) that have evolved in nature, but when offered an artificial exaggerated stimulus, animals will show behaviour in favour of the artificial stimulus over the naturally occurring stimulus. A variety of organisms display or are susceptible to supernormal stimuli, including insects, birds, and humans. Supernormal stimuli are present in areas of biology and "
+ },
+ "Eel life history": {
+  "title": "Eel life history",
+  "about": "Eel life cycle",
+  "opens": "Eels are any of several long, thin, bony fishes of the order Anguilliformes. They have a catadromous life cycle, that is: they migrate from fresh water into the sea to spawn. Because fishermen never caught anything they recognized as juvenile eels, the life cycle of the eel was long a mystery. Of particular interest has been the search for the spawning grounds for the various species of eels, and identifying the population impacts of different stages of the life cycle."
+ },
+ "Mantis shrimp": {
+  "title": "Mantis shrimp",
+  "about": "Order of crustaceans",
+  "opens": "Mantis shrimp are carnivorous marine crustaceans of the order Stomatopoda (from Ancient Greek στόμα (stóma) 'mouth' and πούς (poús) 'foot'). Stomatopods branched off from other members of the class Malacostraca around 400 million years ago, with more than 520 extant species of mantis shrimp known. All living species are in the suborder Unipeltata, which arose around 250 million years ago. They are among the most important predators in many shallow, tropical and subtropical marine habitats. Despite being common in their habitats, they are poorly understood, as many species spend most of their lives sheltering in burrows and holes. Dubbed \"sea locusts\" by ancient Assyrians, \"prawn killers\" in Australia, and now sometimes referred to as \"thumb splitters\" due to their ability to inflict painful wounds if handled incautiously, mantis shrimp possess powerful raptorial appendages that are used "
+ },
  "Endosymbiont": {
   "title": "Endosymbiont",
   "about": "Organism that lives within the body or cells of another organism",
@@ -502,7 +707,22 @@
  "Red Queen hypothesis": {
   "title": "Red Queen hypothesis",
   "about": "Concept in evolutionary biology",
-  "opens": "The Red Queen hypothesis is a hypothesis in evolutionary biology proposed in 1973, that species must constantly adapt, evolve, and proliferate in order to survive while pitted against ever-evolving opposing species. The hypothesis was intended to explain the constant (age-independent) extinction probability as observed in the paleontological record caused by co-evolution between competing species; however, it has also been suggested that the Red Queen hypothesis explains the advantage of sexual reproduction (as opposed to asexual reproduction) at the level of individuals, and the positive correlation between speciation and extinction rates in most higher taxa."
+  "opens": "The Red Queen hypothesis is a hypothesis in evolutionary biology proposed in 1973, that species must constantly adapt, evolve, and proliferate in order to survive while pitted against ever-evolving opposing species. The hypothesis was intended to explain the constant (age-independent) extinction probability as observed in the paleontological record caused by co-evolution between competing species; however, it has also been suggested that the Red Queen hypothesis explains the advantage of sexual reproduction (as opposed to asexual reproduction) at the level of individuals, and the positive correlation between speciation and extinction rates in most higher taxa. "
+ },
+ "Domesticated silver fox": {
+  "title": "Domesticated silver fox",
+  "about": "Type of fox",
+  "opens": "The domesticated silver fox (Vulpes vulpes forma amicus) is a form of the silver fox, a melanistic form of the wild red fox, that has been to some extent domesticated under laboratory conditions. Domesticated silver foxes are the result of an experiment designed to demonstrate the power of selective breeding to transform species, as described by Charles Darwin in On the Origin of Species. The experiment at the Institute of Cytology and Genetics in Novosibirsk, Russia, explored whether selection for behaviour rather than morphology may have been the process that had produced dogs from wolves, by recording the changes in foxes when in each generation only the most tame foxes were allowed to breed. Many of the descendant foxes became both tamer and more dog-like in morphology, including displaying mottled- or spotted-coloured fur. In 2019, an international research team questioned the concl"
+ },
+ "Fisher's principle": {
+  "title": "Fisher's principle",
+  "about": "Evolutionary model that explains the sex ratio",
+  "opens": "Fisher's principle is an evolutionary model that explains why the sex ratio of most species that produce offspring through sexual reproduction is approximately 1:1 between males and females. A. W. F. Edwards has remarked that it is \"probably the most celebrated argument in evolutionary biology\". Fisher's principle was outlined by Ronald Fisher in his 1930 book The Genetical Theory of Natural Selection (but has been incorrectly attributed as original to Fisher). Fisher couched his argument in terms of parental expenditure, and predicted that parental expenditure on both sexes should be equal. Sex ratios that are 1:1 are hence known as \"Fisherian\", and those that are not 1:1 are \"non-Fisherian\" or \"extraordinary\" and occur because they break the assumptions made in Fisher's model."
+ },
+ "Recurrent laryngeal nerve": {
+  "title": "Recurrent laryngeal nerve",
+  "about": "Nerve in the human body",
+  "opens": "The recurrent laryngeal nerve (RLN), also known as nervus recurrens, is a branch of the vagus nerve (cranial nerve X) that supplies all the intrinsic muscles of the larynx, with the exception of the cricothyroid muscles. There are two recurrent laryngeal nerves, right and left. The right and left nerves are not symmetrical, with the left nerve looping under the aortic arch, and the right nerve looping under the right subclavian artery, then traveling upwards. They both travel alongside the trachea. Additionally, the nerves are among the few nerves that follow a recurrent course, moving in the opposite direction to the nerve they branch from, a fact from which they gain their name. The recurrent laryngeal nerves supply sensation to the larynx below the vocal cords, give cardiac branches to the deep cardiac plexus, and branch to the trachea, esophagus and the inferior constrictor muscles. "
  },
  "Bouba/kiki effect": {
   "title": "Bouba/kiki effect",
@@ -517,22 +737,32 @@
  "Garden-path sentence": {
   "title": "Garden-path sentence",
   "about": "Sentence that starts in a way that a reader's likely interpretation will be wrong",
-  "opens": "A garden-path sentence is a grammatically correct sentence that starts in such a way that a reader's most likely interpretation will be incorrect; the reader is lured into a parse that turns out to be a dead end or yields a clearly unintended meaning. Garden path refers to the saying \"to be led down [or up] the garden path\", meaning to be deceived, tricked, or seduced. In A Dictionary of Modern English Usage (1926), Fowler describes such sentences as unwittingly laying a \"false scent\". It is a special type of sentence that creates a momentarily ambiguous interpretation because it contains a word or phrase that can be interpreted in multiple ways. When read, the sentence seems to be grammatically incorrect and nonsensical, and often requires careful parsing to understand correctly. Garden-path sentences are not usually desirable in writing that is intended to communicate clearly."
+  "opens": "A garden-path sentence is a grammatically correct sentence that starts in such a way that a reader's most likely interpretation will be incorrect; the reader is lured into a parse that turns out to be a dead end or yields a clearly unintended meaning. Garden path refers to the saying \"to be led down [or up] the garden path\", meaning to be deceived, tricked, or seduced. In A Dictionary of Modern English Usage (1926), Fowler describes such sentences as unwittingly laying a \"false scent\". It is a special type of sentence that creates a momentarily ambiguous interpretation because it contains a word or phrase that can be interpreted in multiple ways. When read, the sentence seems to be grammatically incorrect and nonsensical, and often requires careful parsing to understand correctly. Garden-path sentences are not usually desirable in writing that is intended to communicate clearly. "
  },
  "Phonestheme": {
   "title": "Phonestheme",
   "about": "Concept in linguistics",
-  "opens": "A phonestheme (, foh-NESS-theem; phonaestheme in British English) is a pattern of sounds systematically paired with a certain meaning in a language. The concept was proposed in 1930 by British linguist J. R. Firth, who coined the term from the Greek φωνή phone, \"sound\", and αἴσθημα aisthema, \"perception\" (from αίσθάνομαι aisthanomai, \"I perceive\"). For example, sequence \"sl-\" appears in English words denoting low-friction motion, like \"slide\", \"slick\" and \"sled\". A phonestheme is different from a phoneme (a basic unit of word-differentiating sound) or a morpheme (a basic unit of meaning) because it does not meet the normal criterion of compositionality. Within C.S. Peirce's \"theory of signs\" the phonestheme is considered to be an \"icon\" rather than a \"symbol\" or an \"index\". "
+  "opens": "A phonestheme (, foh-NESS-theem; phonaestheme in British English) is a pattern of sounds systematically paired with a certain meaning in a language. The concept was proposed in 1930 by British linguist J. R. Firth, who coined the term from the Greek φωνή phone, \"sound\", and αἴσθημα aisthema, \"perception\" (from αίσθάνομαι aisthanomai, \"I perceive\"). For example, sequence \"sl-\" appears in English words denoting low-friction motion, like \"slide\", \"slick\" and \"sled\". A phonestheme is different from a phoneme (a basic unit of word-differentiating sound) or a morpheme (a basic unit of meaning) because it does not meet the normal criterion of compositionality. Within C.S. Peirce's \"theory of signs\" the phonestheme is considered to be an \"icon\" rather than a \"symbol\" or an \"index\"."
  },
  "Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo": {
   "title": "Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo",
   "about": "Sentence composed of homonyms",
-  "opens": "Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo is a sentence that is grammatically correct in English that is often presented as an example of how homonyms and homophones can be used to create complicated linguistic constructs through lexical ambiguity. It has been discussed in literature in various forms since 1967, when it appeared in Dmitri Borgmann's Beyond Language: Adventures in Word and Thought. In meaning, the sentence describes a cycle of violence among bovids: \"Buffalonian bison that other Buffalonian bison deceive do in turn also deceive Buffalonian bison.\" "
+  "opens": "Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo is a sentence that is grammatically correct in English that is often presented as an example of how homonyms and homophones can be used to create complicated linguistic constructs through lexical ambiguity. It has been discussed in literature in various forms since 1967, when it appeared in Dmitri Borgmann's Beyond Language: Adventures in Word and Thought. In meaning, the sentence describes a cycle of violence among bovids: \"Buffalonian bison that other Buffalonian bison deceive do in turn also deceive Buffalonian bison.\""
+ },
+ "Implicature": {
+  "title": "Implicature",
+  "about": "Information conveyed verbally yet not literally",
+  "opens": "In pragmatics, a subdiscipline of linguistics, an implicature is something the speaker suggests or implies with an utterance, even though it is not literally expressed. Implicatures can aid in communicating more efficiently than by explicitly saying everything we want to communicate. The philosopher H. P. Grice coined the term in 1975. Grice distinguished conversational implicatures, which arise because speakers are expected to respect general rules of conversation, and conventional ones, which are tied to certain words such as but or therefore. Take for example the following exchange: A (to passerby): I am out of gas. B: There is a gas station 'round the corner. Here, B does not say, but conversationally implicates, that the gas station is open, because otherwise his utterance would not be relevant in the context. Conversational implicatures are classically seen as contrasting with enta"
+ },
+ "Mondegreen": {
+  "title": "Mondegreen",
+  "about": "Misinterpretation of a spoken phrase",
+  "opens": "A mondegreen ( ) is a mishearing or misinterpretation of a phrase in a way that gives it a new meaning. Mondegreens are most often created by a person listening to a poem or a song; the listener, being unable to hear a lyric clearly, substitutes words that sound similar and make some kind of sense. The American writer Sylvia Wright coined the term in 1954, recalling a childhood memory of her mother reading the Scottish ballad \"The Bonnie Earl o' Moray\", and mishearing the words \"laid him on the green\" as \"Lady Mondegreen\". \"Mondegreen\" was included in the 2000 edition of the Random House Webster's College Dictionary, and in the Oxford English Dictionary in 2002. Merriam-Webster's Collegiate Dictionary added the word in 2008."
  },
  "Nicaraguan Sign Language": {
   "title": "Nicaraguan Sign Language",
   "about": "Deaf-community sign language",
-  "opens": "Nicaraguan Sign Language (ISN; Spanish: Idioma de Señas de Nicaragua) is a sign language developed by deaf children in several schools in Nicaragua. "
+  "opens": "Nicaraguan Sign Language (ISN; Spanish: Idioma de Señas de Nicaragua) is a sign language developed by deaf children in several schools in Nicaragua."
  },
  "Linguistic relativity": {
   "title": "Linguistic relativity",
@@ -547,12 +777,27 @@
  "Shibboleth": {
   "title": "Shibboleth",
   "about": "Custom or tradition that distinguishes one group from another",
-  "opens": "A shibboleth ( SHIB-əl-eth, -⁠ith;) is any custom or tradition—usually a choice of phrasing or single word—that distinguishes one group of people from another. Historically, shibboleths have been used as passwords, ways of self-identification, signals of loyalty and affinity, ways of maintaining traditional segregation, or protection from threats. The word has also come to mean a moral formula held tenaciously and unreflectingly. "
+  "opens": "A shibboleth ( SHIB-əl-eth, -⁠ith;) is any custom or tradition—usually a choice of phrasing or single word—that distinguishes one group of people from another. Historically, shibboleths have been used as passwords, ways of self-identification, signals of loyalty and affinity, ways of maintaining traditional segregation, or protection from threats. The word has also come to mean a moral formula held tenaciously and unreflectingly."
  },
  "Whistled language": {
   "title": "Whistled language",
   "about": "Emulation of speech by whistling",
-  "opens": "Whistled speech is a form of speech surrogacy in which whistling is used to mimic speech. Speakers of more than 80 languages have been found to practice various degrees of whistled speech, most of them in rugged topography or dense forests, where movement to carry messages is challenging, and whistling expands the distance of communication. The practice is generally threatened by increased modernization and faster roads, but successful conservation efforts are recorded. "
+  "opens": "Whistled speech is a form of speech surrogacy in which whistling is used to mimic speech. Speakers of more than 80 languages have been found to practice various degrees of whistled speech, most of them in rugged topography or dense forests, where movement to carry messages is challenging, and whistling expands the distance of communication. The practice is generally threatened by increased modernization and faster roads, but successful conservation efforts are recorded."
+ },
+ "Rebracketing": {
+  "title": "Rebracketing",
+  "about": "Process in historical linguistics",
+  "opens": "Rebracketing (also known as resegmentation or metanalysis) is a process in historical linguistics where a word originally derived from one set of morphemes is broken down or bracketed into a different set. For example, hamburger, originally from Hamburg+er, has been rebracketed into ham+burger, and burger was later reused as a productive morpheme in coinages such as cheeseburger. It is usually a form of folk etymology, or may seem to be the result of valid morphological processes. Rebracketing often focuses on highly probable word boundaries: \"a noodle\" might become \"an oodle\", since \"an oodle\" sounds just as grammatically correct as \"a noodle\", and likewise \"an eagle\" might become \"a neagle\", but \"the bowl\" would not become \"th ebowl\" and \"a kite\" would not become \"ak ite\". Technically, bracketing is the process of breaking an utterance into its constituent parts. The term is akin to pa"
+ },
+ "Euphemism": {
+  "title": "Euphemism",
+  "about": "Mild or indirect word or expression",
+  "opens": "A euphemism is the substitution of a potentially offensive or unpleasant word or expression with one that is more pleasant or inoffensive. Some euphemisms are humorous, while others use mild or neutral language to downplay certain concepts. They can often be used to soften profanity or discuss sensitive or taboo topics, such as disability, sex, bodily functions, pain, violence, illness, or death, in a more polite manner. "
+ },
+ "Great Vowel Shift": {
+  "title": "Great Vowel Shift",
+  "about": "Pronunciation change in English between 1350 and 1700",
+  "opens": "The Great Vowel Shift was a series of pronunciation changes in the vowels of the English language that took place primarily between 1400 and 1700 (the 15th century forming the transition period from Middle English to Early Modern English), beginning in southern England and having influenced effectively all dialects of English today. Through this extensive vowel shift, the pronunciation of all Middle English long vowels altered. Some consonant sounds also changed, specifically becoming silent; the term Great Vowel Shift is occasionally used to include these consonantal changes. The standardization of English spelling began in the 15th and 16th centuries; the Great Vowel Shift is the major reason English spellings now often deviate considerably from how they represent pronunciations. Notable early researchers of the Great Vowel Shift include Alexander J. Ellis, in On Early English Pronunci"
  },
  "Public-key cryptography": {
   "title": "Public-key cryptography",
@@ -579,15 +824,25 @@
   "about": "German cipher machine during World War II",
   "opens": "The Enigma machine is a cipher device developed and used in the early- to mid-20th century to protect commercial, diplomatic, and military communication. It was employed extensively by Nazi Germany during World War II, in all branches of the German military. The Enigma machine was considered so secure that it was used to encipher the most top-secret messages. The Enigma has an electromechanical rotor mechanism that scrambles the 26 letters of the Latin alphabet. In typical use, one person enters text on the Enigma's keyboard and another person writes down which of the 26 lights above the keyboard illuminated at each key press. If plaintext is entered, the illuminated letters are the ciphertext. Entering ciphertext transforms it back into readable plaintext. The rotor mechanism changes the electrical connections between the keys and the lights with each keypress. In essence, the rotor's m"
  },
+ "Linear B": {
+  "title": "Linear B",
+  "about": "Syllabic script used for writing Mycenaean Greek",
+  "opens": "Linear B is a syllabic script that was used for writing in Mycenaean Greek, the earliest attested form of the Greek language. The script predates the Greek alphabet by several centuries, the earliest known examples dating to around 1450 BC. It is adapted from the earlier Linear A, an undeciphered script, perhaps used for writing the Minoan language, as is the later Cypriot syllabary, which also recorded Greek. Linear B, found mainly in the palace archives at Knossos, Kydonia, Pylos, Thebes and Mycenae, disappeared with the fall of the Mycenaean civilization during the Late Bronze Age collapse. The succeeding period, known as the Greek Dark Ages, provides no conclusive evidence of the use of writing. Linear B was deciphered in 1952 by English architect and self-taught linguist Michael Ventris based on the research of the American classicist Alice Kober. It is the only Bronze Age Aegean sc"
+ },
+ "Huffman coding": {
+  "title": "Huffman coding",
+  "about": "Technique to compress data",
+  "opens": "In computer science and information theory, a Huffman code is a particular type of optimal prefix code that is commonly used for lossless data compression. The process of finding or using such a code is Huffman coding, an algorithm developed by David A. Huffman while he was a Sc.D. student at MIT, and published in the 1952 paper \"A Method for the Construction of Minimum-Redundancy Codes\". The output from Huffman's algorithm can be viewed as a variable-length code table for encoding a source symbol (such as a character in a file). The algorithm derives this table from the estimated probability or frequency of occurrence (weight) for each possible value of the source symbol. As in other entropy encoding methods, more common symbols are generally represented using fewer bits than less common symbols. Huffman's method can be efficiently implemented, finding a code in time linear to the numbe"
+ },
  "Quine (computing)": {
   "title": "Quine (computing)",
   "about": "Self-replicating program",
-  "opens": "A quine ( KWYN) is a computer program that takes no input and produces a copy of its own source code as its only output. The standard terms for these programs in the computability theory and computer science literature are \"self-replicating programs\", \"self-reproducing programs\", and \"self-copying programs\". A quine is a fixed point of an execution environment, when that environment is viewed as a function transforming programs into their outputs. Quines are possible in any Turing-complete programming language, as a direct consequence of Kleene's recursion theorem. For amusement, programmers sometimes attempt to develop the shortest possible quine in any given programming language."
+  "opens": "A quine ( KWYN) is a computer program that takes no input and produces a copy of its own source code as its only output. The standard terms for these programs in the computability theory and computer science literature are \"self-replicating programs\", \"self-reproducing programs\", and \"self-copying programs\". A quine is a fixed point of an execution environment, when that environment is viewed as a function transforming programs into their outputs. Quines are possible in any Turing-complete programming language, as a direct consequence of Kleene's recursion theorem. For amusement, programmers sometimes attempt to develop the shortest possible quine in any given programming language. "
  },
  "Liar paradox": {
   "title": "Liar paradox",
   "about": "Paradoxical assertion",
-  "opens": "In philosophy and logic, the classical liar paradox or liar's paradox or antinomy of the liar is the statement of a liar that they are lying: for instance, declaring that \"I am lying\". If the liar is indeed lying, then the liar is telling the truth. If the liar is telling the truth, then they are lying (by stating otherwise). In \"this sentence is a lie\", the paradox is strengthened in order to make it amenable to more rigorous logical analysis. It is still generally called the \"liar paradox\" although abstraction is made precisely from the liar making the statement. Trying to assign to this statement, the strengthened liar, a classical binary truth value leads to a contradiction. Assume that \"this sentence is false\" is true, then we can trust its content, which states the opposite and thus causes a contradiction. Similarly, we get a contradiction when we assume the opposite."
+  "opens": "In philosophy and logic, the classical liar paradox or liar's paradox or antinomy of the liar is the statement of a liar that they are lying: for instance, declaring that \"I am lying\". If the liar is indeed lying, then the liar is telling the truth. If the liar is telling the truth, then they are lying (by stating otherwise). In \"this sentence is a lie\", the paradox is strengthened in order to make it amenable to more rigorous logical analysis. It is still generally called the \"liar paradox\" although abstraction is made precisely from the liar making the statement. Trying to assign to this statement, the strengthened liar, a classical binary truth value leads to a contradiction. Assume that \"this sentence is false\" is true, then we can trust its content, which states the opposite and thus causes a contradiction. Similarly, we get a contradiction when we assume the opposite. "
  },
  "The Library of Babel": {
   "title": "The Library of Babel",
@@ -677,7 +932,7 @@
  "Trojan Room coffee pot": {
   "title": "Trojan Room coffee pot",
   "about": "Predecessor of the webcam",
-  "opens": "The Trojan Room coffee pot was a coffee machine located in the Computer Laboratory of the University of Cambridge, England. It was the subject of the world's first webcam, created by Quentin Stafford-Fraser and Paul Jardetzky in 1991. To save people working in the building the disappointment of finding the coffee machine empty after making the trip to the room, a camera was set up providing a live picture of the coffee pot to all desktop computers on the office network. After the camera was connected to the Internet a few years later, the coffee pot gained international renown as a feature of the fledgling World Wide Web, until being retired in 2001. "
+  "opens": "The Trojan Room coffee pot was a coffee machine located in the Computer Laboratory of the University of Cambridge, England. It was the subject of the world's first webcam, created by Quentin Stafford-Fraser and Paul Jardetzky in 1991. To save people working in the building the disappointment of finding the coffee machine empty after making the trip to the room, a camera was set up providing a live picture of the coffee pot to all desktop computers on the office network. After the camera was connected to the Internet a few years later, the coffee pot gained international renown as a feature of the fledgling World Wide Web, until being retired in 2001."
  },
  "Core rope memory": {
   "title": "Core rope memory",
@@ -752,12 +1007,12 @@
  "Gömböc": {
   "title": "Gömböc",
   "about": "Convex shape with one stable and one unstable position of equilibrium",
-  "opens": "A gömböc (Hungarian: [ˈɡømbøt͡s]) is any member of a class of convex, three-dimensional and homogeneous bodies that are mono-monostatic, meaning that they have just one stable and one unstable point of equilibrium when resting on a flat surface. The existence of this class was conjectured by the Russian mathematician Vladimir Arnold in 1995 and proven in 2006 by the Hungarian scientists Gábor Domokos and Péter Várkonyi by constructing at first a mathematical example and subsequently a physical example. The gömböc's shape helped to explain the body structure of some tortoises and their ability to return to an equilibrium position after being placed upside down. Copies of the first physically constructed example of a gömböc have been donated to institutions and museums, with largest one being presented to the World Expo 2010 in Shanghai, China."
+  "opens": "A gömböc (Hungarian: [ˈɡømbøt͡s]) is any member of a class of convex, three-dimensional and homogeneous bodies that are mono-monostatic, meaning that they have just one stable and one unstable point of equilibrium when resting on a flat surface. The existence of this class was conjectured by the Russian mathematician Vladimir Arnold in 1995 and proven in 2006 by the Hungarian scientists Gábor Domokos and Péter Várkonyi by constructing at first a mathematical example and subsequently a physical example. The gömböc's shape helped to explain the body structure of some tortoises and their ability to return to an equilibrium position after being placed upside down. Copies of the first physically constructed example of a gömböc have been donated to institutions and museums, with largest one being presented to the World Expo 2010 in Shanghai, China. "
  },
  "Hairy ball theorem": {
   "title": "Hairy ball theorem",
   "about": "Theorem in differential topology",
-  "opens": "The hairy ball theorem of algebraic topology (formally, the Sphere Vector Field Theory, sometimes called the hedgehog theorem) states that there is no non-vanishing continuous tangent vector field on even-dimensional n-spheres. For the ordinary sphere, or 2‑sphere, if f is a continuous function that assigns a vector in ℝ3 to every point p on a sphere such that f(p) is always tangent to the sphere at p, then there is at least one pole, a point where the field vanishes (a p such that f(p) = 0). The theorem was first proven by Henri Poincaré for the 2-sphere in 1885, and extended to higher even dimensions in 1912 by L. E. J. Brouwer. The theorem has been expressed colloquially as \"you can't comb a hairy ball flat without creating a cowlick\" or \"you can't comb the hair on a coconut\"."
+  "opens": "The hairy ball theorem of algebraic topology (formally, the Sphere Vector Field Theory, sometimes called the hedgehog theorem) states that there is no non-vanishing continuous tangent vector field on even-dimensional n-spheres. For the ordinary sphere, or 2‑sphere, if f is a continuous function that assigns a vector in ℝ3 to every point p on a sphere such that f(p) is always tangent to the sphere at p, then there is at least one pole, a point where the field vanishes (a p such that f(p) = 0). The theorem was first proven by Henri Poincaré for the 2-sphere in 1885, and extended to higher even dimensions in 1912 by L. E. J. Brouwer. The theorem has been expressed colloquially as \"you can't comb a hairy ball flat without creating a cowlick\" or \"you can't comb the hair on a coconut\". "
  },
  "Four color theorem": {
   "title": "Four color theorem",
@@ -772,7 +1027,7 @@
  "String girdling Earth": {
   "title": "String girdling Earth",
   "about": "Mathematical puzzle",
-  "opens": "String girdling Earth is a mathematical puzzle with a counterintuitive solution. In a version of this puzzle, string is tightly wrapped around the equator of a perfectly spherical Earth. If the string should be raised 1 metre (roughly 3 ft 3 in) off the ground, all the way along the equator, how much longer would the string be? Alternatively, 1 metre (3 ft 3 in) of string is spliced into the original string, and the extended string rearranged so that it is at a uniform height above the equator. The question that is then posed is whether the gap between string and Earth will allow the passage of a car, a cat or a thin knife blade. "
+  "opens": "String girdling Earth is a mathematical puzzle with a counterintuitive solution. In a version of this puzzle, string is tightly wrapped around the equator of a perfectly spherical Earth. If the string should be raised 1 metre (roughly 3 ft 3 in) off the ground, all the way along the equator, how much longer would the string be? Alternatively, 1 metre (3 ft 3 in) of string is spliced into the original string, and the extended string rearranged so that it is at a uniform height above the equator. The question that is then posed is whether the gap between string and Earth will allow the passage of a car, a cat or a thin knife blade."
  },
  "Hilbert's paradox of the Grand Hotel": {
   "title": "Hilbert's paradox of the Grand Hotel",
@@ -827,7 +1082,7 @@
  "Leidenfrost effect": {
   "title": "Leidenfrost effect",
   "about": "Physical phenomenon",
-  "opens": "The Leidenfrost effect or film boiling is a physical phenomenon in which a liquid, close to a solid surface of another body that is significantly hotter than the liquid's boiling point, produces an insulating vapor layer that keeps the liquid from boiling rapidly. Because of this repulsive force, a droplet hovers over the surface, rather than making physical contact with it. The effect is named after the German doctor Johann Gottlob Leidenfrost, who described it in A Tract About Some Qualities of Common Water. This is most commonly seen when cooking, when drops of water are sprinkled onto a hot pan. If the pan's temperature is at or above the Leidenfrost point, which is approximately 193 °C (379 °F) for water, the water skitters across the pan and takes longer to evaporate than it would take if the water droplets had been sprinkled onto a cooler pan."
+  "opens": "The Leidenfrost effect or film boiling is a physical phenomenon in which a liquid, close to a solid surface of another body that is significantly hotter than the liquid's boiling point, produces an insulating vapor layer that keeps the liquid from boiling rapidly. Because of this repulsive force, a droplet hovers over the surface, rather than making physical contact with it. The effect is named after the German doctor Johann Gottlob Leidenfrost, who described it in A Tract About Some Qualities of Common Water. This is most commonly seen when cooking, when drops of water are sprinkled onto a hot pan. If the pan's temperature is at or above the Leidenfrost point, which is approximately 193 °C (379 °F) for water, the water skitters across the pan and takes longer to evaporate than it would take if the water droplets had been sprinkled onto a cooler pan. "
  },
  "Kármán vortex street": {
   "title": "Kármán vortex street",
@@ -972,7 +1227,7 @@
  "Kuleshov effect": {
   "title": "Kuleshov effect",
   "about": "Concept in film editing",
-  "opens": "The Kuleshov effect (Russian: Эффект Кулешова) is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin experiment."
+  "opens": "The Kuleshov effect (Russian: Эффект Кулешова) is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin experiment. "
  },
  "Fountain (Duchamp)": {
   "title": "Fountain (Duchamp)",
@@ -1017,12 +1272,12 @@
  "Theremin": {
   "title": "Theremin",
   "about": "Electronic musical instrument",
-  "opens": "The theremin (; originally known as the ætherphone, etherphone, thereminophone or termenvox/thereminvox) is an electronic musical instrument controlled without physical contact by the performer (who is known as a thereminist). It is named after its inventor, Leon Theremin, who patented the device in 1928. The instrument's controlling section usually consists of two metal antennas that function not as radio antennas but rather as position sensors. Each antenna forms one half of a capacitor, with the thereminist's hand as the other half. These antennas capacitively sense the relative position of the hands and control oscillators, one hand determining frequency and the other amplitude (volume). The electric signals from the theremin are amplified and sent to a loudspeaker. The sound of the instrument is often associated with eerie situations."
+  "opens": "The theremin (; originally known as the ætherphone, etherphone, thereminophone or termenvox/thereminvox) is an electronic musical instrument controlled without physical contact by the performer (who is known as a thereminist). It is named after its inventor, Leon Theremin, who patented the device in 1928. The instrument's controlling section usually consists of two metal antennas that function not as radio antennas but rather as position sensors. Each antenna forms one half of a capacitor, with the thereminist's hand as the other half. These antennas capacitively sense the relative position of the hands and control oscillators, one hand determining frequency and the other amplitude (volume). The electric signals from the theremin are amplified and sent to a loudspeaker. The sound of the instrument is often associated with eerie situations. "
  },
  "Overtone singing": {
   "title": "Overtone singing",
   "about": "Style of multiphonic singing",
-  "opens": "Overtone singing, also known as overtone chanting, harmonic singing, polyphonic overtone singing, or diphonic singing, is a singing technique in which the vocalist produces two distinct pitches at the same time. From a fundamental pitch made by a human voice, harmonic overtones can be selectively amplified through manipulating the dimensions and the shape of the resonant cavities of the mouth and the pharynx. Overtone singing should not be confused with throat singing, although many throat singing techniques include overtone singing. While overtone singing involves careful manipulation of the vocal tract, throat singing mostly involves the voice source."
+  "opens": "Overtone singing, also known as overtone chanting, harmonic singing, polyphonic overtone singing, or diphonic singing, is a singing technique in which the vocalist produces two distinct pitches at the same time. From a fundamental pitch made by a human voice, harmonic overtones can be selectively amplified through manipulating the dimensions and the shape of the resonant cavities of the mouth and the pharynx. Overtone singing should not be confused with throat singing, although many throat singing techniques include overtone singing. While overtone singing involves careful manipulation of the vocal tract, throat singing mostly involves the voice source. "
  },
  "Pareidolia": {
   "title": "Pareidolia",
@@ -1042,7 +1297,7 @@
  "Phantom limb": {
   "title": "Phantom limb",
   "about": "Sensation that an amputated or missing limb is attached",
-  "opens": "Phantom limb refers to brain's perception of pain in a limb that has been surgically amputated and is one of the most common sequelae of limb loss, with prevalence estimates ranging from 50% to 80% of all individuals who undergo amputation. Phantom limb can also present itself in two ways: phantom limb pain (PLP) or phantom limb sensations. Phantom limb pain is a painful or unpleasant sensation experienced where the amputated limb was. Phantom sensations are any other, nonpainful sensations perceived in the amputated or missing limb area."
+  "opens": "Phantom limb refers to brain's perception of pain in a limb that has been surgically amputated and is one of the most common sequelae of limb loss, with prevalence estimates ranging from 50% to 80% of all individuals who undergo amputation. Phantom limb can also present itself in two ways: phantom limb pain (PLP) or phantom limb sensations. Phantom limb pain is a painful or unpleasant sensation experienced where the amputated limb was. Phantom sensations are any other, nonpainful sensations perceived in the amputated or missing limb area. "
  },
  "Change blindness": {
   "title": "Change blindness",
@@ -1063,7 +1318,7 @@
   "title": "Body transfer illusion",
   "part": "Rubber hand illusion",
   "about": "Illusion of owning either a part of a body or an entire body other than one's own",
-  "opens": "Body transfer illusion is the illusion of owning either a part of a body or an entire body other than one's own, thus it is sometimes referred to as \"body ownership\" in the research literature. It can be induced experimentally by manipulating the visual perspective of the subject and also supplying visual and sensory signals which correlate to the subject's body. For it to occur, bottom-up perceptual mechanisms, such as the input of visual information, must override top-down knowledge that the certain body (or part) does not belong. This is what results in an illusion of transfer of body ownership. It is typically induced using virtual reality."
+  "opens": "Body transfer illusion is the illusion of owning either a part of a body or an entire body other than one's own, thus it is sometimes referred to as \"body ownership\" in the research literature. It can be induced experimentally by manipulating the visual perspective of the subject and also supplying visual and sensory signals which correlate to the subject's body. For it to occur, bottom-up perceptual mechanisms, such as the input of visual information, must override top-down knowledge that the certain body (or part) does not belong. This is what results in an illusion of transfer of body ownership. It is typically induced using virtual reality. "
  },
  "Inattentional blindness": {
   "title": "Inattentional blindness",
@@ -1104,7 +1359,7 @@
  "Survivorship bias": {
   "title": "Survivorship bias",
   "about": "Statistical error resulting from focusing on successes over failures",
-  "opens": "Survivorship bias or survivor bias is a statistical error which results from concentrating on entities that passed a selection process over those that did not. This can lead to incorrect conclusions because of incomplete data. Survivorship bias may lead to overly optimistic beliefs because multiple failures are overlooked, such as when companies that no longer exist are excluded from analyses of financial performance. It can also lead to the false belief that the successes in a group have some special property, rather than just a coincidence, as in correlation \"proves\" causality."
+  "opens": "Survivorship bias or survivor bias is a statistical error which results from concentrating on entities that passed a selection process over those that did not. This can lead to incorrect conclusions because of incomplete data. Survivorship bias may lead to overly optimistic beliefs because multiple failures are overlooked, such as when companies that no longer exist are excluded from analyses of financial performance. It can also lead to the false belief that the successes in a group have some special property, rather than just a coincidence, as in correlation \"proves\" causality. "
  },
  "Sunk cost": {
   "title": "Sunk cost",
@@ -1114,7 +1369,7 @@
  "IKEA effect": {
   "title": "IKEA effect",
   "about": "Cognitive bias",
-  "opens": "The IKEA effect is a cognitive bias in which consumers place a disproportionately high value on products they partially created. The name refers to Swedish manufacturer and furniture retailer IKEA, which sells many items of furniture that require assembly. A 2011 study found that subjects were willing to pay 63% more for furniture they had assembled themselves than for equivalent pre-assembled items. "
+  "opens": "The IKEA effect is a cognitive bias in which consumers place a disproportionately high value on products they partially created. The name refers to Swedish manufacturer and furniture retailer IKEA, which sells many items of furniture that require assembly. A 2011 study found that subjects were willing to pay 63% more for furniture they had assembled themselves than for equivalent pre-assembled items."
  },
  "Anchoring effect": {
   "title": "Anchoring effect",
@@ -1179,7 +1434,7 @@
  "Deep time": {
   "title": "Deep time",
   "about": "Time scales on the billions of years",
-  "opens": "Deep time is the concept of geological time that spans billions of years, far beyond the scale of human experience. It provides the temporal framework for understanding the formation and evolution of Earth, the development of life, and the slow-moving processes that shape planetary change. First developed as a scientific idea in the 18th century and popularized in the 20th century by writers such as John McPhee, the concept of deep time has influenced fields ranging from geology and evolutionary biology to climate science, philosophy, education, and environmental ethics. Today, deep time is increasingly used in science communication and public engagement, offering a lens for understanding human impact during the Anthropocene."
+  "opens": "Deep time is the concept of geological time that spans billions of years, far beyond the scale of human experience. It provides the temporal framework for understanding the formation and evolution of Earth, the development of life, and the slow-moving processes that shape planetary change. First developed as a scientific idea in the 18th century and popularized in the 20th century by writers such as John McPhee, the concept of deep time has influenced fields ranging from geology and evolutionary biology to climate science, philosophy, education, and environmental ethics. Today, deep time is increasingly used in science communication and public engagement, offering a lens for understanding human impact during the Anthropocene. "
  },
  "Great Oxidation Event": {
   "title": "Great Oxidation Event",
@@ -1224,7 +1479,7 @@
  "International Date Line": {
   "title": "International Date Line",
   "about": "Line dividing one calendar day from the next",
-  "opens": "The International Date Line (IDL) is the line extending between the North and South Poles that is the boundary between one calendar day and the next. It passes through the Pacific Ocean, roughly following the 180.0° line of longitude and deviating to pass around some territories and island groups. Crossing the date line eastbound decreases the date by one day, while crossing the date line westbound increases the date. The line is a cartographic convention and is not defined by international law. This has made it difficult for cartographers to agree on its precise course and has allowed countries through whose waters it passes to move it at times for their convenience. "
+  "opens": "The International Date Line (IDL) is the line extending between the North and South Poles that is the boundary between one calendar day and the next. It passes through the Pacific Ocean, roughly following the 180.0° line of longitude and deviating to pass around some territories and island groups. Crossing the date line eastbound decreases the date by one day, while crossing the date line westbound increases the date. The line is a cartographic convention and is not defined by international law. This has made it difficult for cartographers to agree on its precise course and has allowed countries through whose waters it passes to move it at times for their convenience."
  },
  "Göbekli Tepe": {
   "title": "Göbekli Tepe",
