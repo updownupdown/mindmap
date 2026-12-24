@@ -1,0 +1,23 @@
+<p>In 1951, a professor at MIT gave his students a choice. They could sit the final exam, or they could write a paper. It was about a simple question: what’s the shortest way to write a message in zeros and ones?</p>
+<p>David Huffman chose the paper. The professor didn’t mention that it was an unsolved problem, and that he’d been working on it himself.</p>
+<h2>Short codes for common letters</h2>
+<p>Computers usually give every letter the same amount of space, eight zeros or ones. That’s tidy, but it’s wasteful. In English, there’s an E at every turn, and hardly ever a Z. Why should they cost the same?</p>
+<p>Samuel Morse’s code had already used that idea. E is a single dot. But Morse has a catch: you need pauses. Without them, dot-dot could be an I, or it could be two Es.</p>
+<p>Is there a code without pauses, that’s never ambiguous? Yes, if no code is the beginning of another. If E is 0, then nothing else may begin with 0. As soon as you’ve read a 0, you know that it’s an E.</p>
+<p>So which codes should you hand out, to make the whole message as short as possible? People had always started from the top. They split the letters into two groups of about the same weight, split those again, and so on. It worked well. It wasn’t perfect, and no one could say what perfect was.</p>
+<h2>Start at the other end</h2>
+<p>Huffman tried for months. He was about to give up and study for the exam. He’d thrown his notes in the trash, he said later, when it came to him.</p>
+<p>You have to begin at the <em>bottom</em>, with the rarest letters. Take the two rarest and tie them together. Now treat that pair as if it were a single letter, as common as the two of them put together. Again, take the two rarest things and tie them. Keep on until everything hangs on one string.</p>
+<p>That’s a tree. Go down from the top, and write 0 for each left turn and 1 for each right turn. The common letters hang close to the top, so their codes are short.</p>
+<div data-demo="huffman"></div>
+<div class="guess"><p>Which message can be squeezed the most by Huffman’s method?</p><button data-right>One that uses a few letters again and again</button><button>One that uses every letter equally often</button><button>One that’s as long as possible</button><p class="reveal">It lives on inequality. If every letter is just as common as the rest, there’s nothing to be gained, since no letter deserves a shorter code. That’s also why you can’t compress the same file twice. After the first time, all the unevenness has been used up.</p></div>
+<p>Huffman could prove that no other code of this kind does better. His professor, Robert Fano, had developed the older method together with Claude Shannon, the founder of the whole field. A student had beaten them both, with something that you can explain on a napkin.</p>
+<p>“It was the most singular moment of my life,” Huffman told a magazine decades later. He also said that he’d never have tried if he’d known that such people had struggled with it.</p>
+<h2>It’s in your pocket</h2>
+<p>You’ve used it today. When you open a photo, a JPEG, the last step in making it was this kind of code. It’s in ZIP files, in MP3s, in the way that web pages are sent to you. Usually it comes after another method that has already removed the repetitions, and it squeezes out what’s left.</p>
+<p>It isn’t the end of the story, though. Huffman has to spend a whole number of bits on each letter. If a letter is so common that it deserves only a third of a bit, he still has to give it one. Newer methods get around that, by turning the entire message into one long number. They get closer to the limit that Shannon showed can’t be passed.</p>
+<p>Huffman never took out a patent on it. He didn’t get rich from it, either. He got out of the exam.</p>
+<h2>The moral, if there is one</h2>
+<p>The story’s often told to show that you can do anything if nobody tells you it’s impossible. That’s nice, but thousands of students have failed at things that nobody warned them about.</p>
+<p>Maybe the better lesson is in the method. Everyone had been asking how to give the best codes to the most important letters. He asked which letters were the <em>least</em> important, and settled those first. After that, the rest fell into place.</p>
+<div data-near="hamming-code, bloom-filter, zipfs-law"></div>

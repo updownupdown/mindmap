@@ -1,8 +1,6 @@
 # Pearls in reserve: good ideas that missed the first 250. Move a line into catalog.txt to use it.
 # category | title | Wikipedia article | second category | hook
 L | Convergent evolution | Convergent evolution | D | Eyes like ours turned up separately in the octopus.
-L | Countershading | Countershading | M | A shark is dark on top so that it looks flat.
-L | Quorum sensing | Quorum sensing | P | Bacteria take a head count before they act.
 L | Eusociality | Eusociality | P | A whole colony can behave like one animal.
 L | Mimicry | Mimicry | M | Harmless flies survive by dressing as wasps.
 L | Keystone species | Keystone species | E | Take out one starfish and the shore falls apart.
@@ -50,14 +48,11 @@ D | Auxetics | Auxetics | N | Pull it and it gets fatter.
 D | Pneumatic tube | Pneumatic tube | P | Paris once posted its letters by air pressure.
 D | Automaton | Automaton | L | An 18th-century duck that seemed to eat and digest.
 D | Wabi-sabi | Wabi-sabi | E | Beauty that’s worn, crooked and not quite finished.
-W | Mondegreen | Mondegreen | M | The best lyrics are the ones you misheard.
 W | Contronyms | Auto-antonym | N | Dust a cake or dust a shelf: one word, two opposites.
 W | Tip of the tongue | Tip of the tongue | M | You know its first letter and how long it is.
 W | Eggcorn | Eggcorn | M | For all intensive purposes, a very good mistake.
 W | Words with no twin | Untranslatability | P | Some feelings only have a name in one language.
 W | Emoji | Emoji | P | The first popular set was drawn 12 pixels wide.
-W | Huffman coding | Huffman coding | N | Common letters get short codes, and files shrink.
-W | Linear B | Linear B | E | An amateur cracked it, and it was Greek.
 W | Turing test | Turing test | M | Could you tell, if it were good enough?
 W | All links lead to Philosophy | Wikipedia:Getting to Philosophy | N | Click the first link, and again. You’ll get there.
 E | Milankovitch cycles | Milankovitch cycles | C | Ice ages keep time with a wobble in Earth’s orbit.

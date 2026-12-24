@@ -150,11 +150,17 @@ Phyllotaxis | Phyllotaxis | N | Sunflowers pack their seeds by one stubborn angl
 Square–cube law | Square–cube law | N | Why no ant could ever be the size of a horse.
 Structural colour | Structural coloration | C | A morpho butterfly’s wing has no blue pigment in it.
 Crown shyness | Crown shyness | E | Some treetops refuse to touch each other.
+Countershading | Countershading | A | Dark back, pale belly: paint that cancels a shadow.
 - Living together
 Stigmergy | Stigmergy | P | Termites raise towers with no plan and no boss.
 Mycorrhizal network | Mycorrhizal network | E | Threads of fungus join the roots of different trees.
 Trophic cascade | Trophic cascade | E | Bring back a predator and even the plants change.
 Waggle dance | Waggle dance | N | A bee can dance you a map to the flowers.
+Murmuration | Flocking | T | Thousands of starlings, no leader, and each one watches seven others.
+Whale fall | Whale fall | E | One dead whale can feed the deep sea floor for fifty years.
+The avocado’s ghost | Evolutionary anachronism | F | Who was supposed to swallow that seed?
+Quorum sensing | Quorum sensing | T | Bacteria take a headcount before they act.
+Lichen | Lichen | B | It isn’t a plant. It’s a small society that looks like one.
 - Strange lives
 Slime mould | Slime mold | N | It has no brain, and it redrew Tokyo’s railway map.
 Tardigrade | Tardigrade | C | Dry it out for years, add water, and it walks off.
@@ -164,11 +170,17 @@ Pando | Pando (tree) | E | A forest of 47,000 trunks that is really one tree.
 Zombie-ant fungus | Ophiocordyceps unilateralis | M | A fungus that steers ants to a good place to die.
 Magnetoreception | Magnetoreception | E | Some birds may be able to see north.
 Periodical cicadas | Periodical cicadas | N | They count to 17 underground, then all come up at once.
+Supernormal stimulus | Supernormal stimulus | M | A bird will abandon its own egg for a bigger fake.
+The eel question | Eel life history | E | Nobody has ever seen an eel mate, and Freud looked hard.
+Mantis shrimp | Mantis shrimp | C | It punches so fast that the water boils.
 - Inside the machine
 Endosymbiosis | Endosymbiont | E | Your cells run on bacteria that moved in and stayed.
 Chimerism | Chimera (genetics) | M | One person can carry two sets of DNA.
 CRISPR | CRISPR | W | Bacteria keep a scrapbook of viruses that attacked them.
 Red Queen hypothesis | Red Queen hypothesis | P | You have to keep evolving just to stay where you are.
+The silver foxes | Domesticated silver fox | E | Breed only for tameness, and floppy ears turn up as well.
+Fisher’s principle | Fisher’s principle | N | Why there are as many males as females, even when it’s a waste.
+The giraffe’s detour | Recurrent laryngeal nerve | E | A nerve goes down the whole neck and back up, for no good reason.
 
 = W Words and codes
 - Sound and sense
@@ -177,18 +189,25 @@ Semantic satiation | Semantic satiation | M | Say a word thirty times and it tur
 Garden-path sentence | Garden-path sentence | M | The horse raced past the barn fell.
 Why gleam glows | Phonestheme | M | Glow, glitter, glint, glare. What is gl- up to?
 Buffalo buffalo | Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo | N | Eight buffalos in a row make a proper sentence.
+Implicature | Implicature | M | How “some of it was good” comes to mean that some of it wasn’t.
+Mondegreen | Mondegreen | A | The lyric you’ve been singing wrong has a name.
 - How language lives
 Nicaraguan Sign Language | Nicaraguan Sign Language | P | Deaf children invented a whole language, from nothing.
 Linguistic relativity | Linguistic relativity | M | Does your language change what you see?
 The mother tongue | Proto-Indo-European language | E | Hindi, Greek and English had the same grandmother.
 Shibboleth | Shibboleth | P | One word at the river decided who lived.
 Whistled language | Whistled language | E | On La Gomera, you can whistle across a valley.
+Rebracketing | Rebracketing | E | An apron used to be a napron.
+Euphemism treadmill | Euphemism | M | Every polite word for the toilet stops being polite.
+Great Vowel Shift | Great Vowel Shift | E | English spelling is a recording of how people spoke in 1400.
 - Codes and secrets
 Public-key cryptography | Public-key cryptography | N | Strangers can agree a secret while everyone listens.
 Steganography | Steganography | D | The best secret message doesn’t look like one.
 Rosetta Stone | Rosetta Stone | E | A dull royal decree that unlocked a lost script.
 Voynich manuscript | Voynich manuscript | E | A book nobody has ever been able to read.
 Enigma machine | Enigma machine | D | It could never turn a letter into itself, and codebreakers loved that.
+Linear B | Linear B | E | An architect cracked it, helped by 180,000 slips of paper.
+Huffman coding | Huffman coding | T | A student found the perfect code to get out of an exam.
 - Strange loops
 Quines | Quine (computing) | N | A program whose only output is itself.
 Liar paradox | Liar paradox | N | This sentence is false.
