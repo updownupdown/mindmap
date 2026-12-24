@@ -1495,6 +1495,21 @@
   "about": "Visual response in some blind people",
   "opens": "Blindsight is the ability of people who are cortically blind to respond to visual stimuli that they do not consciously see due to lesions in the primary visual cortex, also known as the striate cortex or Brodmann Area 17. The term was coined by Lawrence Weiskrantz and his colleagues in a paper published in a 1974 issue of Brain. A previous paper studying the discriminatory capacity of a cortically blind patient was published in Nature in 1973. The assumed existence of blindsight is controversial, with some arguing that it is merely degraded conscious vision. "
  },
+ "Hollow-Face illusion": {
+  "title": "Hollow-Face illusion",
+  "about": "Optical illusion",
+  "opens": "The Hollow-Face illusion (also known as Hollow-Mask illusion) is an optical illusion in which the perception of a concave mask of a face appears as a normal convex face. While a convex face will appear to look in a single direction, and the gaze of a flat face, such as the Lord Kitchener Wants You poster, can appear to track a moving viewer, a hollow face can appear to move its eyes faster than the viewer: looking forward when the viewer is directly ahead, but looking at an extreme angle when the viewer is only at a moderate angle. According to Richard Gregory, \"The strong visual bias of favouring seeing a hollow mask as a normal convex face is evidence for the power of top-down knowledge for vision\". This bias of seeing faces as convex is so strong it counters competing monocular depth cues, such as shading and shadows, and also very considerable unambiguous information from the two eye"
+ },
+ "Moon illusion": {
+  "title": "Moon illusion",
+  "about": "Perceived variation in the Moon's size",
+  "opens": "The Moon illusion is the optical illusion of the Moon appearing larger near the horizon than it does higher up in the sky. It has been known since ancient times and recorded by various cultures. The illusion is seen also with other celestial objects (such as in a sunset or sunrise, and constellations) and remains inconclusively explained, with the ponzo illusion as a popular explanation. "
+ },
+ "Chronostasis": {
+  "title": "Chronostasis",
+  "about": "Distortion in the perception of time",
+  "opens": "Chronostasis (from Greek χρόνος, chrónos, 'time' and στάσις, stásis, 'standing') is a type of temporal illusion in which the first impression following the introduction of a new event or task-demand to the brain can appear to be extended in time. For example, chronostasis temporarily occurs when fixating on a target stimulus, immediately following a saccade (i.e., quick eye movement). This elicits an overestimation in the temporal duration for which that target stimulus (i.e., postsaccadic stimulus) was perceived. This effect can extend apparent durations by up to half a second and is consistent with the idea that the visual system models events prior to perception. A common occurrence of this illusion is known as the stopped-clock illusion, where the second hand of an analog clock appears to stay still for longer than normal when first looked at. This illusion can also occur in the audi"
+ },
  "Zeigarnik effect": {
   "title": "Zeigarnik effect",
   "about": "Activity that has been interrupted may be more readily recalled",
@@ -1521,6 +1536,16 @@
   "about": "Kind of cognitive bias",
   "opens": "The frequency illusion, also known as the Baader–Meinhof phenomenon, is a cognitive bias in which a person notices a specific concept, word, or product more frequently after recently becoming aware of it. The name \"Baader–Meinhof phenomenon\" was coined in 1994 by Terry Mullen in a letter to the St. Paul Pioneer Press. The letter describes how, after mentioning the name of the German militant group Baader–Meinhof once, he kept noticing it. This led to other readers sharing their own experiences of the phenomenon, leading it to gain recognition. It was not until 2005, when Stanford linguistics professor Arnold Zwicky wrote about this effect on his blog, that the name \"frequency illusion\" was coined. The occurrence of this phenomenon has increased in frequency among the general public, mainly because of the large increase in algorithmic curation across the internet. "
  },
+ "Testing effect": {
+  "title": "Testing effect",
+  "about": "Memory effect in educational psychology",
+  "opens": "The testing effect (also known as retrieval practice, active recall, practice testing, or test-enhanced learning) suggests long-term memory is increased when part of the learning period is devoted to retrieving information from memory. It is different from the more general practice effect, defined in the APA Dictionary of Psychology as \"any change or improvement that results from practice or repetition of task items or activities.\" Cognitive psychologists are working with educators to look at how to take advantage of tests—not as an assessment tool, but as a teaching tool since testing prior knowledge is more beneficial for learning when compared to only reading or passively studying material (even more so when the test is more challenging for memory). "
+ },
+ "False memory": {
+  "title": "False memory",
+  "about": "Psychological occurrence",
+  "opens": "In the field of psychology, a false memory is a phenomenon in which someone recalls something that did not actually happen or recalls it differently from the way it actually happened. Suggestibility, activation of associated information, the incorporation of misinformation, and source misattribution have been suggested as mechanisms that underlie a variety of types of false memory."
+ },
  "Survivorship bias": {
   "title": "Survivorship bias",
   "about": "Statistical error resulting from focusing on successes over failures",
@@ -1546,6 +1571,11 @@
   "about": "Cognitive bias of assuming others share your knowledge",
   "opens": "The curse of knowledge, also called the curse of expertise or expert's curse, is a cognitive bias that occurs when a person who has specialized knowledge assumes that others share in that knowledge. For example, in a classroom setting, teachers may struggle if they cannot put themselves in the position of the student. A knowledgeable professor might no longer remember the difficulties that a student faces when learning a new subject. This curse of knowledge also explains the danger behind thinking about student learning based on what seems best to faculty members, as opposed to what has been verified with students."
  },
+ "Dunning–Kruger effect": {
+  "title": "Dunning–Kruger effect",
+  "about": "Cognitive bias about one's own skill",
+  "opens": "The Dunning–Kruger effect is a cognitive bias that describes the systematic tendency of people with low ability in a specific area to give overly positive assessments of their ability. The term may also refer to the tendency of high performers to underestimate their skills. The effect was formalized and empirically studied by the psychologists David Dunning and Justin Kruger in 1999. In popular culture, the Dunning–Kruger effect is sometimes misunderstood as claiming that people with low intelligence are generally overconfident, instead of denoting specific overconfidence of people unskilled in particular areas. The original study by Dunning and Kruger focused on logical reasoning, grammar, and social skills. Later, the effect has been demonstrated across multiple studies in a wide range of tasks from fields such as business, politics, medicine, driving, aviation, spatial memory, examina"
+ },
  "Flow (psychology)": {
   "title": "Flow (psychology)",
   "about": "Full immersion in an activity",
@@ -1565,6 +1595,16 @@
   "title": "Phineas Gage",
   "about": "American brain injury survivor (1823–1860)",
   "opens": "Phineas P. Gage (1823–1860) was an American railroad construction foreman remembered for his improbable[B1] survival of an accident in which a large iron rod was driven completely through his head, destroying much of his brain's left frontal lobe, and for that injury's reported effects on his personality and behavior over the remaining 12 years of his life‍—‌effects sufficiently profound that friends saw him (for a time at least) as \"no longer Gage\". Long known as the \"American Crowbar Case\"‍—‌once termed \"the case which more than all others is cal­cu­lated to excite our wonder, impair the value of prognosis, and even to subvert our phys­i­o­log­i­cal doctrines\" ‍—‌Phineas Gage influenced 19th-century discussion about the mind and brain, par­tic­u­larly debate on cerebral local­i­za­tion,​[M][B] and was perhaps the first case to suggest the brain's role in deter­min­ing per­son­al­ity, a"
+ },
+ "Theory of mind": {
+  "title": "Theory of mind",
+  "about": "Ability to attribute mental states to oneself and others",
+  "opens": "In psychology and philosophy, theory of mind (often abbreviated to ToM) is the capacity to understand other individuals by ascribing mental states to them. A theory of mind includes the understanding that others' beliefs, desires, intentions, emotions, and thoughts may be different from one's own. Possessing a functional theory of mind is crucial for success in everyday human social interactions. People use a theory of mind when analyzing, judging, and inferring other people's behaviors. Theory of mind was first conceptualized by researchers evaluating the presence of theory of mind in non-human animals. Today, theory of mind research also investigates factors affecting theory of mind in humans, such as whether drug and alcohol consumption, language development, cognitive delays, age, and culture can affect a person's capacity to display theory of mind. It has been proposed that deficits"
+ },
+ "Aphantasia": {
+  "title": "Aphantasia",
+  "about": "Inability to mentally picture something",
+  "opens": "Aphantasia ( AY-fan-TAY-zhə, AF-an-TAY-zhə) is the inability to voluntarily visualize mental images. Aphantasia can be considered the opposite of hyperphantasia, the condition of having extremely vivid mental imagery. The phenomenon was first described by Francis Galton in 1880, but it remained largely unstudied until 2005. Interest in the phenomenon was renewed after the publication of a study in 2015 by a team led by the neurologist Adam Zeman of the University of Exeter. Zeman's team coined the term aphantasia, derived from the Ancient Greek word phantasia (φαντασία), which means 'appearance/image', and the prefix a- (ἀ-), which means 'without'. People with aphantasia are called aphantasics, or less commonly aphants, or aphantasiacs."
  },
  "Catatumbo lightning": {
   "title": "Catatumbo lightning",
@@ -1596,6 +1636,21 @@
   "about": "Atmospheric electrical phenomenon",
   "opens": "Ball lightning is a rare and unexplained phenomenon described as luminescent spherical objects that vary from pea-sized to several meters (yards) in diameter. Though usually associated with thunderstorms, the observed phenomenon is reported to last considerably longer than the split-second flash of a lightning bolt and is distinct from St. Elmo's fire and will-o'-the-wisp. Some 20th-century reports describe balls that eventually explode and leave behind an odor of sulfur. Descriptions of ball lightning appear in a variety of accounts over the centuries and have received attention from scientists. An optical spectrum of what appears to have been a ball lightning event was published in January 2014 and included a video at high frame rate. Nevertheless, scientific data on ball lightning remain scarce. Although laboratory experiments have produced effects that are visually similar to reports"
  },
+ "Lake Nyos disaster": {
+  "title": "Lake Nyos disaster",
+  "about": "1986 limnic eruption in Cameroon",
+  "opens": "On 21 August 1986, a limnic eruption at Lake Nyos in northwestern Cameroon killed 1,746 people and 3,500 livestock. The eruption triggered the sudden release of about 100,000–300,000 tons of carbon dioxide (CO2). The gas cloud initially rose at nearly 100 km/h (62 mph; 28 m/s) and then, being heavier than air, descended onto nearby villages, suffocating people and livestock within 25 km (16 miles) of the lake. A degassing system has since been installed at the lake, with the aim of reducing the concentration of CO2 in the waters and therefore the risk of further eruptions. Along with the Lake Monoun disaster two years earlier, it is one of only two recorded limnic eruptions in modern human history. "
+ },
+ "Carrington Event": {
+  "title": "Carrington Event",
+  "about": "Geomagnetic storm in 1859",
+  "opens": "The Carrington Event was the most intense geomagnetic storm in recorded history, peaking on 1–2 September 1859 during solar cycle 10. It created strong auroral displays that were reported globally and caused sparking and even fires in telegraph stations. The geomagnetic storm was most likely the result of a coronal mass ejection (CME) from the Sun colliding with Earth's magnetosphere. The geomagnetic storm was associated with a very bright solar flare on 1 September 1859. It was observed and recorded independently by British astronomers Richard Carrington and Richard Hodgson—the first records of a solar flare. A geomagnetic storm of this magnitude occurring today has the potential to cause widespread electrical disruptions and blackouts as well as damage to the electrical power grid and satellites. "
+ },
+ "1700 Cascadia earthquake": {
+  "title": "1700 Cascadia earthquake",
+  "about": "Megathrust earthquake in the Pacific Northwest region",
+  "opens": "The 1700 Cascadia earthquake occurred along the Cascadia subduction zone on January 26, 1700, with an estimated moment magnitude of 8.7–9.2. The megathrust earthquake involved the Juan de Fuca plate from mid-Vancouver Island, south along the Pacific Northwest coast as far as northern California. The plate slipped an average of 20 meters (66 feet) along a fault rupture about 1,000 kilometers (600 miles) long. The earthquake caused a tsunami which struck the west coast of North America and the coast of Japan. Japanese tsunami records, along with reconstructions of the wave moving across the ocean, put the earthquake at about 9:00 PM Pacific Time on the evening of 26 January 1700."
+ },
  "Deep time": {
   "title": "Deep time",
   "about": "Time scales on the billions of years",
@@ -1620,6 +1675,16 @@
   "title": "Doggerland",
   "about": "Former landmass in Northern Europe",
   "opens": "Doggerland was a large area of land in Northern Europe, now submerged beneath the southern North Sea. This region was repeatedly exposed at various times during the Pleistocene epoch due to the lowering of sea levels during glacial periods. However, the term \"Doggerland\" is generally used for this region during the Late Pleistocene and Early Holocene. During the early Holocene following the glacial retreat at the end of the Last Glacial Period, the exposed land area of Doggerland stretched across the region between what is now the east coast of Great Britain, northern France, Belgium, the Netherlands, north-western Germany, and the Danish peninsula of Jutland. Between 10,000 and 7,000 years ago, Doggerland was inundated by rising sea levels, disintegrating initially into a series of low-lying islands before submerging completely. The impact of the tsunami generated by the Storegga underw"
+ },
+ "Messinian salinity crisis": {
+  "title": "Messinian salinity crisis",
+  "about": "Drying-up of the Mediterranean Sea 5.96–5.33 million years ago",
+  "opens": "The Messinian salinity crisis (also referred to as the Messinian event, and in its latest stage as the Lago Mare event) was an event in which the Mediterranean Sea dried up, in a cycle of partial or nearly complete desiccation throughout the latter part of the Messinian age of the Miocene epoch, from 5.96 to 5.33 Ma (million years ago). It ended with the Zanclean flood, when the Atlantic reclaimed the basin. Sediment samples from below the deep seafloor of the Mediterranean Sea, which include evaporite minerals, soils, and fossil plants, show that the precursor of the Strait of Gibraltar closed about 5.96 million years ago, sealing the Mediterranean off from the Atlantic. This resulted in a period of partial desiccation of the Mediterranean Sea, the first of several such periods during the late Miocene. After the strait closed for the last time around 5.6 Ma, the region's generally dry c"
+ },
+ "Missoula floods": {
+  "title": "Missoula floods",
+  "about": "Heavy floods of the last ice age",
+  "opens": "The Missoula floods (also known as the Spokane floods, the Bretz floods, or Bretz's floods) were a series of cataclysmic glacial lake outburst floods that swept periodically across the area that would become eastern Washington, northern Idaho and northern Oregon, and down the Columbia River Gorge at the end of the last ice age. These floods were the result of periodic sudden ruptures of the ice dam on the Clark Fork River that created Glacial Lake Missoula. After each ice dam rupture, the waters of the lake would rush down the Clark Fork and the Columbia River, flooding much of eastern Washington and the Willamette Valley in western Oregon. After the lake drained, the ice would reform, creating glacial Lake Missoula again. "
  },
  "Adoption of the Gregorian calendar": {
   "title": "Adoption of the Gregorian calendar",
@@ -1670,5 +1735,20 @@
   "title": "Palimpsest",
   "about": "Reused manuscript with visible prior text",
   "opens": "In textual studies, a palimpsest () is a manuscript page, either from a scroll or a book, from which the text has been scraped or washed off in preparation for reuse in the form of another document. Parchment was made of lamb, calf, or goat skin and was expensive and not readily available, so, in the interest of economy, a page was often reused by scraping off the previous writing. In colloquial usage, the term palimpsest is also used in architecture, archaeology and geomorphology to denote an object made or worked upon for one purpose and later reused for another; for example, a monumental brass on which the blank reverse side has been re-engraved."
+ },
+ "Herculaneum papyri": {
+  "title": "Herculaneum papyri",
+  "about": "Scrolls from ancient Italy",
+  "opens": "The Herculaneum papyri are more than 1,800 scrolls of papyrus discovered in the 18th century in the Villa of the Papyri in Herculaneum. They had been carbonized when the villa was engulfed by the eruption of Mount Vesuvius in 79 AD. The papyri, containing a number of Greek philosophical texts, come from the only surviving library from antiquity that exists in its entirety. In its current state, reading of the scrolls is extremely difficult and can risk destroying the information it holds. Techniques to decipher the writings on the scrolls are still being developed. For the first time, researchers recovered all the surviving text from a single scroll in 2026. The majority of classical texts referred to by other classical authors are lost, and there is hope that the continuing work on the library scrolls will discover some of these. For example, as many as 44 works discovered were written "
+ },
+ "Polynesian navigation": {
+  "title": "Polynesian navigation",
+  "about": "Methods to navigate the Pacific Ocean",
+  "opens": "Polynesian navigation or Polynesian wayfinding was used for thousands of years to enable long voyages across thousands of kilometres of the open Pacific Ocean. Polynesians made contact with nearly every island within the vast Polynesian Triangle, using outrigger canoes or double-hulled canoes. The double-hulled canoes were two large hulls, equal in length, and lashed side by side. The space between the paralleled canoes allowed for storage of food, hunting materials, and nets when embarking on long voyages. Polynesian navigators used wayfinding techniques such as the navigation by the stars, and observations of birds, ocean swells, and wind patterns, and relied on a large body of knowledge from oral tradition. This island hopping was a solution to the scarcity of useful resources, such as food, wood, water, and available land, on the small islands in the Pacific Ocean. When an island’s r"
+ },
+ "Long-term nuclear waste warning messages": {
+  "title": "Long-term nuclear waste warning messages",
+  "about": "",
+  "opens": "Long-term nuclear waste warning messages are communication attempts intended to deter human intrusion at nuclear waste repositories in the far future, within or above the order of magnitude of 10,000 years. Nuclear semiotics is an interdisciplinary field of research that aims to study and design optimal signage techniques and messages for this purpose; it was first established by the American Human Interference Task Force in 1981. A 1993 report from Sandia National Laboratories recommended that such messages be constructed at several levels of complexity. They suggested that the sites should include foreboding physical features which would immediately convey to future visitors that the site was both man-made and dangerous, as well as providing pictographic information attempting to convey some details of the danger, and written explanations for those able to read it. "
  }
 }
