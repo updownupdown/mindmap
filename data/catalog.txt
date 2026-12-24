@@ -223,6 +223,9 @@ PageRank | PageRank | P | A page matters if pages that matter point to it.
 Zero-knowledge proof | Zero-knowledge proof | W | Prove that you know the secret without telling it.
 Ant colony optimisation | Ant colony optimization algorithms | L | Imaginary ants are good at finding real shortcuts.
 Simulated annealing | Simulated annealing | C | Shake the problem hard, then let it cool.
+Two Generals’ Problem | Two Generals’ Problem | P | No number of messages can make two people certain.
+Perlin noise | Perlin noise | A | It makes mountains out of random numbers, and it won an Oscar.
+Fast inverse square root | Fast inverse square root | N | A line of code so odd that its comment is a swear word.
 - When machines learn
 Moravec’s paradox | Moravec’s paradox | M | Chess is easy for a machine. Folding a towel is hard.
 Reward hacking | Reward hacking | P | Ask a robot for points and it will find the loophole.
@@ -231,11 +234,14 @@ Adversarial example | Adversarial machine learning | M | Change a few pixels and
 ELIZA effect | ELIZA effect | M | People poured their hearts out to a chatbot in the 1960s.
 Uncanny valley | Uncanny valley | M | Almost human can feel worse than not human at all.
 Move 37 | AlphaGo versus Lee Sedol | P | The move looked like a mistake. It wasn’t.
+reCAPTCHA | reCAPTCHA | P | Those squiggly words were a job, and you did it for free.
+Evolved antenna | Evolved antenna | L | It looks like a bent paperclip, and no human would have drawn it.
 - Odd histories
 Year 2038 problem | Year 2038 problem | E | Some clocks run out of numbers in January 2038.
 Trojan Room coffee pot | Trojan Room coffee pot | F | The first webcam watched a coffee pot.
 Core rope memory | Core rope memory | D | The code that flew to the Moon was woven by hand.
 Internet by pigeon | IP over Avian Carriers | L | There’s an official standard for it.
+Therac-25 | Therac-25 | B | The operator typed too fast, and the machine killed the patient.
 - Rules of scale
 Conway’s law | Conway’s law | D | Software ends up shaped like the team that made it.
 Brooks’s law | Brooks’s law | P | Add people to a late project and it gets later.
@@ -249,6 +255,10 @@ Benford’s law | Benford’s law | P | Real-world numbers start with 1 far too 
 Regression toward the mean | Regression toward the mean | M | Why the follow-up is usually worse.
 Base rate fallacy | Base rate fallacy | L | A good test can still be wrong most of the time.
 Secretary problem | Secretary problem | P | Look at the first 37%, then take the next one that beats them.
+Nontransitive dice | Intransitive dice | P | Red beats blue, blue beats green, and green beats red.
+German tank problem | German tank problem | E | The spies were wrong. The serial numbers were right.
+St. Petersburg paradox | St. Petersburg paradox | M | This bet is worth an infinite amount, and you wouldn’t pay $20 for it.
+Buffon’s needle | Buffon’s needle problem | D | Drop needles on a wooden floor, and pi comes out.
 - Shapes
 Coastline paradox | Coastline paradox | E | Nobody can say how long the coast of Britain is.
 The einstein tile | Einstein problem | D | A hobbyist found the tile whose pattern never repeats.
@@ -258,6 +268,8 @@ Hairy ball theorem | Hairy ball theorem | E | You can’t comb a coconut flat.
 Four colour theorem | Four color theorem | E | Four colours are enough for any map.
 Gabriel’s horn | Gabriel’s horn | C | You can fill it with paint, but you can’t paint it.
 String around the Earth | String girdling Earth | E | Add six metres of rope and the whole planet has a gap.
+Seven Bridges of Königsberg | Seven Bridges of Königsberg | E | A Sunday stroll that couldn’t be done started a new kind of maths.
+Reuleaux triangle | Reuleaux triangle | D | It has corners, and it still rolls.
 - Infinity and proof
 Hilbert’s hotel | Hilbert’s paradox of the Grand Hotel | P | The hotel is full, and there’s always another room.
 Sizes of infinity | Cantor’s diagonal argument | W | Some infinities are bigger than others.
@@ -265,10 +277,14 @@ Gödel’s incompleteness | Gödel’s incompleteness theorems | W | Some true t
 Banach–Tarski paradox | Banach–Tarski paradox | C | Cut up one ball and rebuild it as two.
 Collatz conjecture | Collatz conjecture | W | A child can state it. Nobody can prove it.
 0.999… equals 1 | 0.999... | W | It isn’t nearly one. It is one.
+Zeno’s paradoxes | Zeno’s paradoxes | C | To cross the room, you first have to get halfway.
 - Order from rules
 Conway’s Game of Life | Conway’s Game of Life | L | Four rules, and things start to crawl.
 Six degrees of separation | Six degrees of separation | P | You’re a few handshakes from almost everyone.
 Zipf’s law | Zipf’s law | W | The top word appears about twice as often as the next.
+Strange attractor | Lorenz system | E | Never the same twice, and always the same butterfly.
+Percolation | Percolation theory | C | A few more holes, and suddenly water gets all the way through.
+Fourier’s circles | Fourier series | A | Any shape you can draw is a sum of circles.
 
 = C Matter and cosmos
 - Close to home

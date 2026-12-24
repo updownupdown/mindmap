@@ -19,13 +19,7 @@ M | Hedonic treadmill | Hedonic treadmill | P | Win the lottery, and before long
 M | Theory of mind | Theory of mind | L | At about four, you find out other people can be wrong.
 M | Cocktail party effect | Cocktail party effect | P | Your name cuts through a room full of noise.
 N | Gambler’s fallacy | Gambler’s fallacy | M | The coin has no idea what it did last time.
-N | St. Petersburg paradox | St. Petersburg paradox | P | A game worth infinite money that nobody will pay to play.
-N | Reuleaux triangle | Reuleaux triangle | D | A wheel that isn’t round and still rolls smoothly.
-N | Zeno’s paradoxes | Zeno’s paradoxes | C | To cross the room, first go halfway.
-N | Strange attractor | Strange attractor | E | Chaos has a shape, and it looks like a butterfly.
-N | Percolation theory | Percolation theory | E | One more hole, and suddenly water gets through.
 N | Pigeonhole principle | Pigeonhole principle | P | Two people in London have the same number of hairs.
-N | Buffon’s needle | Buffon’s needle problem | D | Drop needles on the floor and out comes pi.
 P | Parkinson’s law | Parkinson’s law | E | Work swells to fill the time you give it.
 P | Peter principle | Peter principle | N | People get promoted until they’re bad at the job.
 P | Free-rider problem | Free-rider problem | N | Everyone wants the lighthouse. Who’s paying?

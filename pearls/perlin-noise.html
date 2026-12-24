@@ -1,0 +1,20 @@
+<p>After working on the film <em>Tron</em>, which came out in 1982, a young programmer called Ken Perlin was fed up. Everything that computers drew looked like plastic. The balls were perfectly round, the surfaces were perfectly smooth, and nothing had ever been dirty.</p>
+<p>The real world isn’t like that. So he went looking for the right kind of mess.</p>
+<h2>Not that random</h2>
+<p>You’d think that it’s easy to make a mess with a computer. Just use random numbers. Give each point on a surface a random brightness, and see what you get.</p>
+<p>What you get is the snow on an old television. In real things, a point isn’t independent of its neighbours. If you’re standing on a hill, then a step further you’re still on roughly the same hill. Clouds, marble, bark and rust all change by chance, but <em>gradually</em>.</p>
+<div data-demo="terrain"></div>
+<p>Perlin’s trick was to use chance only here and there. Imagine a grid. At each crossing, you roll the dice, but not for a height. You roll for a <em>slope</em>: which way does the ground tilt here, and how steeply? Then you fill in everything between the crossings as smoothly as you can.</p>
+<p>The result rolls gently up and down, never repeats itself in any obvious way, and has no seams. All the bumps are about the same size. That sounds like a flaw, but it’s the best thing about it.</p>
+<div class="guess"><p>How do you turn Perlin’s soft, even bumps into rugged mountains?</p><button>By making the grid random as well</button><button data-right>By adding smaller and smaller copies of the same noise on top</button><button>By cutting off the tops of the hills</button><p class="reveal">A big, slow layer gives you the mountains. A layer half as wide and half as high gives you the hills on them. Then come rocks, then pebbles. Nature often looks like that, similar at every scale, so our eyes accept it at once.</p></div>
+<h2>An Oscar for a formula</h2>
+<p>You can do almost anything with it. Use it as height, and you have a landscape. Use it as brightness, and you have clouds. Use it to push the lines in a striped pattern to and fro, and you have marble or wood. If you let it change over time, there’s fire, smoke and water.</p>
+<p>Perlin described it in 1985. Soon there was hardly a film with computer effects that didn’t use it somewhere. In 1997, he was given an Academy Award for it. He’d never patented the original method, so anyone could use it, and everyone did.</p>
+<p>Games are where you’re most likely to have met it. The worlds of <em>Minecraft</em> are made with noise of this kind. No one drew those valleys. When you walk to the edge of what’s been built so far, the computer works out the next piece on the spot.</p>
+<p>And here’s a lovely detail. The dice aren’t really dice. The program always “rolls” the same numbers for the same place, starting from one number called the seed. So a world larger than the surface of the Earth doesn’t have to be stored anywhere. If you give a friend the seed, they can walk through the same valley and find the same tree.</p>
+<h2>Why does it look right?</h2>
+<p>It’s a cheap trick, if you think about it. Real mountains have been folded up by moving continents, and then rain and ice have worked on them for millions of years. Noise knows nothing about any of that. If you look closely, you’ll notice that something’s missing. Rivers, for instance: water runs downhill and carves valleys that join up, and noise can’t do that.</p>
+<p>But we rarely look that closely. What we recognize in a landscape isn’t a particular mountain, but a certain mixture of order and accident. Too much order, and it’s wallpaper. Too much accident, and it’s static. Somewhere in between lies the thing that we call natural.</p>
+<p>Perlin found a knob for it.</p>
+<p>Next time you look at clouds, you might catch yourself thinking: five layers, maybe six.</p>
+<div data-near="turing-pattern, coastline-paradox, moire-pattern"></div>

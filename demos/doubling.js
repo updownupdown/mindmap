@@ -3,7 +3,7 @@ import { panel } from './kit.js';
 
 export default function doubling(box, { ink }) {
   const $ = panel(box, `<div id="f" style="display:flex;gap:6px;flex-wrap:wrap;min-height:38px"></div><p class="big" id="b" aria-live="polite">What would you pay to play?</p>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px"><button class="btn main" data-n="1">Play once</button><button class="btn" data-n="100">100 games</button><button class="btn" data-n="10000">10,000</button></div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px"><button class="btn main" data-n="1">Once</button><button class="btn" data-n="100">100</button><button class="btn" data-n="10000">10,000</button></div>
     <p class="note" id="n" style="min-height:4.2em;margin-top:14px">Heads at once pays $2. One tail first, $4. Two tails, $8. And so on, without a limit.</p>`);
   let games = 0, won = 0, top = 0; const money = (v) => `$${v.toLocaleString('en-CA')}`;
   const play = () => { let tails = 0; while (Math.random() < 0.5) tails++; const prize = 2 ** (tails + 1); games++; won += prize; top = Math.max(top, prize); return [tails, prize]; };
