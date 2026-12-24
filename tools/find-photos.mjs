@@ -15,8 +15,9 @@ const wait = (seconds) => new Promise((done) => setTimeout(done, seconds * 1000)
 async function ask(url) {
   for (let tries = 0; tries < 5; tries++) {
     const answer = await fetch(url, { headers: HEADERS });
-    if (answer.ok) return answer;
-    if (answer.status !== 429) throw new Error(`status ${answer.status}`);
+    const found = answer.ok ? await answer.json() : null;
+    if (found && !found.error) return found; // a busy search server says so in a normal answer
+    if (!answer.ok && answer.status !== 429) throw new Error(`status ${answer.status}`);
     await wait(Number(answer.headers.get('retry-after')) || 15 * (tries + 1));
   }
   throw new Error('too many requests');
@@ -27,8 +28,8 @@ async function search(words) {
     action: 'query', format: 'json', generator: 'search', gsrnamespace: '6', gsrlimit: '8',
     gsrsearch: `filetype:bitmap ${words}`, prop: 'imageinfo', iiprop: 'size|extmetadata',
   });
-  const answer = await ask(`${API}?${query}`);
-  const pages = Object.values((await answer.json()).query?.pages ?? {});
+  const found = await ask(`${API}?${query}`);
+  const pages = Object.values(found.query?.pages ?? {});
   return pages.sort((a, b) => a.index - b.index).map((page) => {
     const info = page.imageinfo[0], about = info.extmetadata;
     const text = plain(about.ImageDescription?.value).slice(0, 140);
