@@ -4,7 +4,7 @@ const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', n = (c) => A.indexOf(c), R = [['EKMFLGDQ
 export default function enigma(box, { color, ink }) {
   const $ = panel(box, `
     <div style="display:flex;justify-content:center;gap:10px;margin-bottom:12px" id="r"></div>
-    <div id="k" style="display:grid;gap:6px">${['QWERTZUIO', 'ASDFGHJK', 'PYXCVBNML'].map((l) => `<div style="display:flex;justify-content:center;gap:5px">${[...l].map((c) => `<button data-c="${c}" style="flex:0 1 32px;height:40px;min-width:0;padding:0;border-radius:10px;border:1px solid #3A4147;background:#1A1F23;color:#F3F1EC;font:600 16px Outfit,sans-serif">${c}</button>`).join('')}</div>`).join('')}</div>
+    <div id="k" style="display:grid;gap:6px">${['QWERTZUIO', 'ASDFGHJK', 'PYXCVBNML'].map((l) => `<div style="display:flex;justify-content:center;gap:5px">${[...l].map((c) => `<button data-c="${c}" style="flex:0 1 32px;height:40px;min-width:0;padding:0;border-radius:10px;border:0;background:var(--plate-2);color:#F3F1EC;font:500 16px Outfit,sans-serif">${c}</button>`).join('')}</div>`).join('')}</div>
     <p style="margin:14px 0 0;font:600 17px/1.5 ui-monospace,monospace;min-height:3em;overflow-wrap:anywhere"><span id="i" style="color:#A9AFB3"></span><br><span id="o" style="color:${color}"></span></p>
     <button class="btn wide" id="re">Turn the rotors back to the start</button><p class="note" id="t"></p>`);
   let p = [0, 0, 0], inp = '', out = '', kept = '';

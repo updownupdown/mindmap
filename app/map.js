@@ -10,7 +10,7 @@ import { go } from './main.js';
 let root, view = '', picked = null, clock, size = { w: 0, h: 0 }, geo = {}, target = null;
 const spot = { top: null, over: 0 }; // where the stream's canvas sits, and how far it reaches past the screen
 const el = {};
-const HEAD = 56;
+const HEAD = 58;
 const VIEWS = [['stream', 'Pebbles', 'pebbles'], ['whole', 'The whole map', 'whole'], ['list', 'List and search', 'list']];
 
 export function start(box) {
@@ -52,13 +52,13 @@ function measure() {
   const keep = geo.z && el.stream.scrollTop / geo.z;
   size = { w, h };
   // The names, a gap, then the pebbles.
-  const name = w > 420 ? 92 : 74, rail = 14 + name + 22, z = Math.min(1.5, (w - rail - 8) / D.w);
+  const name = w > 420 ? 92 : 74, rail = 16 + name + 20, z = Math.min(1.5, (w - rail - 8) / D.w);
   geo = { ...geo, x: rail, y: 12, z };
   el.flow.style.height = `${D.h * z + 170}px`;
   // The canvas is taller than the screen and scrolls with the page, so pebbles and names move as one.
   spot.over = Math.round((h - HEAD) * 0.32); spot.top = null;
   fit(el.cv, w, h - HEAD + 2 * spot.over);
-  el.names.innerHTML = D.cats.map((c, i) => { const y = geo.y + c.top * z, end = i < D.cats.length - 1 ? geo.y + D.cats[i + 1].top * z : D.h * z; return `<div style="top:${y}px;height:${Math.max(76, end - y - 8)}px;width:${name}px"><h2 style="color:${INK[c.k]}">${CAT[c.k]}${esc(c.name)}</h2></div>`; }).join('');
+  el.names.innerHTML = D.cats.map((c, i) => { const y = geo.y + c.top * z, end = i < D.cats.length - 1 ? geo.y + D.cats[i + 1].top * z : D.h * z; return `<div style="top:${y}px;height:${Math.max(76, end - y - 8)}px;width:${name}px"><h2><span style="color:${INK[c.k]}">${CAT[c.k]}</span>${esc(c.name)}</h2></div>`; }).join('');
   if (keep) el.stream.scrollTop = keep * z;
   if (view === 'whole') whole();
 }
@@ -124,7 +124,7 @@ function whole() {
   for (let i = y.length - 2; i >= 0; i--) y[i] = Math.min(y[i], y[i + 1] - gap);
   el.wnames.innerHTML = D.cats.map((c, i) => {
     const mine = c.pearls.filter((p) => store.has(p.id)).sort((a, b) => store.got()[b.id] - store.got()[a.id]);
-    return `<button data-k="${c.k}" style="top:${y[i]}px;left:${geo.wx + D.w * z + 20}px;height:${gap}px"><b style="color:${INK[c.k]}">${CAT[c.k]}${esc(c.name)}</b>${mine.length && gap > 40 ? `<span>${esc(mine[0].t)}</span>` : ''}</button>`;
+    return `<button data-k="${c.k}" style="top:${y[i]}px;left:${geo.wx + D.w * z + 20}px;height:${gap}px"><b><i style="color:${INK[c.k]}">${CAT[c.k]}</i>${esc(c.name)}</b>${mine.length && gap > 40 ? `<span>${esc(mine[0].t)}</span>` : ''}</button>`;
   }).join('');
   el.wnames.onclick = (e) => { const b = e.target.closest('[data-k]'); if (b) { target = cat(b.dataset.k).top + size.h * 0.22 / geo.z; go('#/'); } };
 }
@@ -134,7 +134,7 @@ const L = { q: '', show: 'all', open: new Set() };
 const FILTERS = [['all', 'All'], ['read', 'To read'], ['got', 'Collected']];
 function list(fresh) {
   if (fresh || !el.list.firstChild) {
-    el.list.innerHTML = `<div class="find"><label class="field">${ICON.search}<input type="search" placeholder="Search ${D.pearls.length} pearls" aria-label="Search pearls" value="${esc(L.q)}"></label><div class="chips" role="group" aria-label="Show">${FILTERS.map(([k, n]) => `<button class="chip" data-f="${k}">${n}</button>`).join('')}</div></div><div class="rows"></div>`;
+    el.list.innerHTML = `<div class="find"><label class="field">${ICON.search}<input type="search" placeholder="Search ${D.pearls.length} pearls" aria-label="Search pearls" value="${esc(L.q)}"></label><div class="tabs" role="group" aria-label="Show">${FILTERS.map(([k, n]) => `<button data-f="${k}">${n}</button>`).join('')}</div></div><div class="rows"></div>`;
     $('input', el.list).addEventListener('input', (e) => { L.q = e.target.value; rows(); });
     el.list.onclick = (e) => {
       const f = e.target.closest('[data-f]'), c = e.target.closest('[data-c]');
@@ -145,6 +145,8 @@ function list(fresh) {
   rows();
 }
 const plain = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').toLowerCase();
+/** Three pebbles to stand for a category: the latest collected, or its first ones. */
+const few = (c) => { const at = store.got(), mine = c.pearls.filter((p) => store.has(p.id)).sort((a, b) => at[b.id] - at[a.id]); return [...mine, ...c.pearls.filter((p) => !store.has(p.id))].slice(0, 3); };
 function rows() {
   el.list.querySelectorAll('[data-f]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.f === L.show)));
   const q = plain(L.q.trim()), keep = (p) => (L.show === 'all' || (L.show === 'got' ? store.has(p.id) : p.written && !store.has(p.id))) && (!q || plain(`${p.t} ${p.h} ${D.groups[p.g]}`).includes(q));
@@ -156,9 +158,8 @@ function rows() {
   } else {
     box.innerHTML = D.cats.map((c) => {
       const open = L.open.has(c.k); let g = -1;
-      return `<section class="sec${open ? ' open' : ''}" style="--c:${HUE[c.k]}"><h2><button data-c="${c.k}" aria-expanded="${open}"><canvas data-s="${c.k}" width="176" height="108" aria-hidden="true"></canvas><span class="cat" style="color:${INK[c.k]}">${CAT[c.k]}</span><span>${esc(c.name)}</span>${ICON.next}</button></h2>${open ? c.pearls.map((p) => { const h = p.g !== g ? `${g >= 0 ? '</ul>' : ''}<h3 style="color:${INK[c.k]}">${esc(D.groups[p.g])}</h3><ul>` : ''; g = p.g; return h + row(p); }).join('') + '</ul>' : ''}</section>`;
+      return `<section class="sec${open ? ' open' : ''}" style="--c:${HUE[c.k]}"><h2><button data-c="${c.k}" aria-expanded="${open}"><span style="color:${INK[c.k]}">${CAT[c.k]}</span><span class="name">${esc(c.name)}</span><span class="few" aria-hidden="true">${few(c).map((p) => `<canvas data-p="${p.i}" width="66" height="66"></canvas>`).join('')}</span></button></h2>${open ? c.pearls.map((p) => { const h = p.g !== g ? `${g >= 0 ? '</ul>' : ''}<h3>${esc(D.groups[p.g])}</h3><ul>` : ''; g = p.g; return h + row(p); }).join('') + '</ul>' : ''}</section>`;
     }).join('');
-    box.querySelectorAll('canvas[data-s]').forEach((cv) => { const c = cat(cv.dataset.s), y = c.pearls.reduce((s, p) => s + p.y, 0) / c.pearls.length, w = 150, h = w * cv.height / cv.width; glass.render(cv, { x: 70, y: y - h / 2, z: cv.width / w }, cv.width, cv.height, 3); });
   }
   box.querySelectorAll('canvas[data-p]').forEach((cv) => glass.piece(cv, D.pearls[cv.dataset.p]));
 }

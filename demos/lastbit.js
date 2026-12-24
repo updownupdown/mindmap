@@ -4,7 +4,7 @@ const W = 300, H = 180;
 export default function lastbit(box) {
   const $ = panel(box, `
     <canvas width="${W}" height="${H}" style="width:100%;height:auto;border-radius:14px;display:block" role="img" aria-label="A painted sunset over hills"></canvas>
-    <label class="slide"><span>Your message</span><input id="m" type="text" maxlength="24" value="Meet me at noon" autocomplete="off" style="width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;border:1px solid #3A4147;background:#15181B;color:#F3F1EC;font:inherit"></label>
+    <label class="slide"><span>Your message</span><input id="m" type="text" maxlength="24" value="Meet me at noon" autocomplete="off" style="width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;border:0;background:var(--plate-2);color:#F3F1EC;font:inherit"></label>
     <button class="btn wide main" id="go"></button><p class="note" id="n"></p>`);
   const g = $('canvas').getContext('2d'), hid = Object.assign(document.createElement('canvas'), { width: W, height: H }), hg = hid.getContext('2d', { willReadFrequently: true });
   const base = new Uint8Array(W * H * 3), r = dice(4); let open = false;
