@@ -28,12 +28,8 @@ P | Hanlon’s razor | Hanlon’s razor | M | Don’t blame malice when careless
 P | Pareto principle | Pareto principle | N | A small part of the work does most of the good.
 P | Broken windows theory | Broken windows theory | D | One smashed pane is an invitation.
 P | Gift economy | Gift economy | L | The way to get rich is to give it all away.
-C | Mpemba effect | Mpemba effect | N | Hot water sometimes seems to freeze first.
 C | Cherenkov radiation | Cherenkov radiation | N | The blue glow of something outrunning light in water.
-C | Gravitational lens | Gravitational lens | N | A galaxy can be a magnifying glass.
-C | Triboluminescence | Triboluminescence | L | Crunch a mint in the dark and it sparks.
 C | Green flash | Green flash | E | For one second, the setting sun turns green.
-C | Black hole | Black hole | N | Nothing gets out, not even the news.
 C | Rogue planet | Rogue planet | E | Some worlds drift in the dark with no sun at all.
 C | Emergence | Emergence | L | No water molecule is wet.
 D | Corbel arch | Corbel arch | E | Build an arch with no glue and no curve.
@@ -64,13 +60,10 @@ B | Phantom vibration syndrome | Phantom vibration syndrome | T | Your pocket bu
 B | Alien hand syndrome | Alien hand syndrome | M | One hand buttons the shirt. The other undoes it.
 F | Baker’s dozen | Baker’s dozen | N | Thirteen loaves kept the baker out of trouble.
 F | Stone soup | Stone Soup | P | A soup made from nothing, as long as everyone helps.
-F | Supercooling | Supercooling | C | Water can sit below freezing, waiting for a nudge.
 A | Droste effect | Droste effect | N | A picture that holds itself, that holds itself.
 A | Sfumato | Sfumato | D | The Mona Lisa’s smile has no outline.
 A | Lost-wax casting | Lost-wax casting | D | To keep the sculpture, melt it.
-A | Negative space | Negative space | M | Draw the gaps, and the chair draws itself.
 A | Syncopation | Syncopation | M | The beat that moves you is the one that’s missing.
-A | Polyrhythm | Polyrhythm | N | Three against two, and both are right.
 A | Tritone paradox | Tritone paradox | M | Two notes that rise for you may fall for your friend.
 A | Aeolian harp | Aeolian harp | E | An instrument that only the wind can play.
 T | Heisenbug | Heisenbug | C | The bug that goes away when you look for it.

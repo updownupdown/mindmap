@@ -1264,17 +1264,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ammoniak-Reaktor_1913_Oppau_(retuschiert).jpg",
   "about": "First ammonia reactor (9,000 tpy) from BASF during assembly at the factory Oppau"
  },
- "murmuration.jpg": {
-  "file": "Murmuration 11-2025.jpg",
-  "width": 1000,
-  "w": 1000,
-  "h": 666,
-  "by": "Skander zarrad",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Murmuration_11-2025.jpg",
-  "about": "a murmuration of starlings, several hundred birds"
- },
  "cuckoo-chick.jpg": {
   "file": "Reed warbler cuckoo.jpg",
   "width": 446,
@@ -1484,17 +1473,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:A_starling_murmuration_at_Eyemouth_-_geograph.org.uk_-_6378649.jpg",
   "about": "A starling murmuration at Eyemouth"
  },
- "murmuration-b.jpg": {
-  "file": "A starling murmuration at Prestwick - geograph.org.uk - 5991171.jpg",
-  "width": 1000,
-  "w": 1000,
-  "h": 663,
-  "by": "Walter Baxter",
-  "licence": "CC BY-SA 2.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:A_starling_murmuration_at_Prestwick_-_geograph.org.uk_-_5991171.jpg",
-  "about": "A starling murmuration at Prestwick"
- },
  "fresnel-lens.jpg": {
   "file": "MuseeMarine-phareFresnel-p1000466.jpg",
   "width": 800,
@@ -1509,8 +1487,8 @@
  "sholes-typewriter.jpg": {
   "file": "Sholes typewriter.jpg",
   "width": 1000,
-  "w": 1000,
-  "h": 1130,
+  "w": 745,
+  "h": 842,
   "by": "George Iles",
   "licence": "Public domain",
   "licenceUrl": "",
@@ -1520,8 +1498,8 @@
  "triglyph.jpg": {
   "file": "DoricParthenon.jpg",
   "width": 1000,
-  "w": 1000,
-  "h": 1677,
+  "w": 279,
+  "h": 468,
   "by": "unknown engraver",
   "licence": "Public domain",
   "licenceUrl": "",
@@ -1539,19 +1517,11 @@
   "page": "https://commons.wikimedia.org/wiki/File:Whalefall_hires.jpg",
   "about": "Chemoautotrophic whale-fall community, including bacteria mats, vesicomyid clams in the sediments, galatheid crabs, polynoids, and a variety of other invertebrates. The 35-ton gray whale was originally implanted on the sea floor at 1,674 m depth in the Santa Cruz Basin in 1998. This image was captur"
  },
- "bobtail-squid.jpg": {
-  "file": "Euprymna scolopes - image.pbio.v12i02.g001.png",
-  "missing": true
- },
- "trojan-archer.jpg": {
-  "file": "Istanbul - Museo archeol. - Mostra sul colore nell'antichità 08 - Foto G. Dall'Orto 28-5-2006.jpg",
-  "missing": true
- },
  "quasi-diffraction.jpg": {
   "file": "Zn-Mg-HoDiffraction.JPG",
   "width": 900,
-  "w": 900,
-  "h": 920,
+  "w": 364,
+  "h": 372,
   "by": "Materialscientist",
   "licence": "CC BY-SA 3.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -1562,16 +1532,12 @@
   "file": "Триболюминесценция в кварце.jpg",
   "width": 1000,
   "w": 1000,
-  "h": 667,
+  "h": 666,
   "by": "Yaroslav Ulyushin",
   "licence": "CC BY 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B8%D0%B1%D0%BE%D0%BB%D1%8E%D0%BC%D0%B8%D0%BD%D0%B5%D1%81%D1%86%D0%B5%D0%BD%D1%86%D0%B8%D1%8F_%D0%B2_%D0%BA%D0%B2%D0%B0%D1%80%D1%86%D0%B5.jpg",
   "about": "On the left in the image: a quartz crystal in normal light. On the right in the image: triboluminescence in quartz after being hit by a hammer (long exposure, ISO1600, f / 2)"
- },
- "dry-falls.jpg": {
-  "file": "Dry Falls, Washington.jpg",
-  "missing": true
  },
  "dry-falls-b.jpg": {
   "file": "DryFalls.jpg",
@@ -1588,16 +1554,12 @@
   "file": "Hokule'a.jpg",
   "width": 1000,
   "w": 1000,
-  "h": 667,
+  "h": 666,
   "by": "Phil Uhl",
   "licence": "CC BY-SA 3.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Hokule%27a.jpg",
   "about": "Hokule'a arrival in Honolulu from Tahiti in 1976"
- },
- "hokulea-b.jpg": {
-  "file": "Hokulea.jpg",
-  "missing": true
  },
  "stick-chart.jpg": {
   "file": "Micronesian navigational chart.jpg",
@@ -1610,22 +1572,11 @@
   "page": "https://commons.wikimedia.org/wiki/File:Micronesian_navigational_chart.jpg",
   "about": "A navigational chart from the Marshall Islands, on display at the Berkeley Art Museum and Pacific Film Archive. It is made of wood, sennit fiber and cowrie shells. From the collection of the Phoebe A. Hearst Museum of Anthropology at the University of California, Berkeley. Date not known. Photo by J"
  },
- "nyos-cow.jpg": {
-  "file": "Cow killed by Lake Nyos gasses.jpg",
-  "width": 900,
-  "w": 900,
-  "h": 1354,
-  "by": "Photo by Jack Lockwood of the US Geological Survey.",
-  "licence": "Public domain",
-  "licenceUrl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Cow_killed_by_Lake_Nyos_gasses.jpg",
-  "about": "Cow suffocated by CO 2 from Lake Nyos."
- },
  "nyos-lake.jpg": {
   "file": "Nyos Lake.jpg",
   "width": 1000,
-  "w": 1000,
-  "h": 669,
+  "w": 640,
+  "h": 428,
   "by": "Jack Lockwood, USGS",
   "licence": "Public domain",
   "licenceUrl": "",

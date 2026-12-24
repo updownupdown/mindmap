@@ -115,7 +115,6 @@ dazzle-ship.jpg | USS West Mahomet - 19-N-1733 cropped.jpg | 1000
 nutmeg-fruit.jpg | Nutmeg fruit with mace.jpg | 1000
 edmond-albius.jpg | Edmond-Albius-Antoine-Roussin-modifié.png | 700
 ammonia-reactor-1913.jpg | Ammoniak-Reaktor 1913 Oppau (retuschiert).jpg | 800
-murmuration.jpg | Murmuration 11-2025.jpg | 1000
 cuckoo-chick.jpg | Reed warbler cuckoo.jpg | 446
 van-meegeren.jpg | HanVanMeegerenOct1945.jpg | 1000
 camas-ripples.jpg | Aerial View Camas Prairie Ripples Montana.jpg | 1000
@@ -135,20 +134,15 @@ map-lichen.jpg | Rhizocarpon geographicum01.jpg | 1000
 carrington-sunspots.jpg | Carrington Richard sunspots 1859.jpg | 1000
 avocado-half.jpg | Avocado Hass - single and halved.jpg | 1000
 murmuration-a.jpg | A starling murmuration at Eyemouth - geograph.org.uk - 6378649.jpg | 1000
-murmuration-b.jpg | A starling murmuration at Prestwick - geograph.org.uk - 5991171.jpg | 1000
 fresnel-lens.jpg | MuseeMarine-phareFresnel-p1000466.jpg | 800
 sholes-typewriter.jpg | Sholes typewriter.jpg | 1000
 triglyph.jpg | DoricParthenon.jpg | 1000
 whale-fall.jpg | Whalefall hires.jpg | 1000
-bobtail-squid.jpg | Euprymna scolopes - image.pbio.v12i02.g001.png | 1000
-trojan-archer.jpg | Istanbul - Museo archeol. - Mostra sul colore nell'antichità 08 - Foto G. Dall'Orto 28-5-2006.jpg | 900
 quasi-diffraction.jpg | Zn-Mg-HoDiffraction.JPG | 900
 quartz-glow.jpg | Триболюминесценция в кварце.jpg | 1000
-dry-falls.jpg | Dry Falls, Washington.jpg | 1000
 dry-falls-b.jpg | DryFalls.jpg | 1000
 hokulea.jpg | Hokule'a.jpg | 1000
-hokulea-b.jpg | Hokulea.jpg | 1000
 stick-chart.jpg | Micronesian navigational chart.jpg | 900
-nyos-cow.jpg | Cow killed by Lake Nyos gasses.jpg | 900
 nyos-lake.jpg | Nyos Lake.jpg | 1000
 einstein-cross.jpg | Einstein cross.jpg | 800
+painted-archer.jpg | Aphaia pediment polychrome model W-XI Glyptothek Munich.jpg | 900

@@ -295,17 +295,24 @@ Coffee ring effect | Coffee ring effect | D | A spill dries darkest at its edge.
 Oobleck | Non-Newtonian fluid | D | Walk on it and it holds. Stand still and you sink.
 Tea leaf paradox | Tea leaf paradox | E | Stir the cup and the leaves go to the wrong place.
 Prince Rupert’s drop | Prince Rupert’s drop | D | Hit it with a hammer: fine. Nick its tail: dust.
+Oklo’s natural reactor | Natural nuclear fission reactor | E | Two billion years before us, a hill in Africa split the atom.
+Mpemba effect | Mpemba effect | M | A schoolboy said that hot water freezes first. Maybe.
+Supercooling | Supercooling | L | Water can be far below freezing and still be waiting for a reason.
 - Light
 Olbers’ paradox | Olbers’s paradox | N | Why is the night sky dark?
 Why the sky is blue | Rayleigh scattering | M | The sky is blue for the same reason sunsets are red.
 Double-slit experiment | Double-slit experiment | M | One particle, two doors, and it uses both.
 Camera obscura | Camera obscura | D | A dark room with a hole in it is already a camera.
+Triboluminescence | Triboluminescence | F | Crunch a mint in the dark and it sparks.
 - Deep space
 Fermi paradox | Fermi paradox | L | So where is everybody?
 Star stuff | Stellar nucleosynthesis | L | The iron in your blood was made in a star.
 Time dilation | Time dilation | E | Your head is a little older than your feet.
 The oldest light | Cosmic microwave background | E | Some of the static on an old TV was the Big Bang.
 Golden Record | Voyager Golden Record | W | We posted a mixtape to the stars in 1977.
+Gravitational lens | Gravitational lens | A | A galaxy can be a magnifying glass for the one behind it.
+Black hole | Black hole | E | It doesn’t suck. It’s just a place that you can’t leave.
+Lagrange points | Lagrange point | T | Five parking spots in space, and only two have brakes.
 - The rulebook
 Noether’s theorem | Noether’s theorem | N | Behind every law of conservation hides a symmetry.
 Entropy | Entropy | E | There are so many more ways to be a mess.
@@ -313,6 +320,9 @@ Maxwell’s demon | Maxwell’s demon | W | A tiny doorman who could break physi
 Quantum entanglement | Quantum entanglement | W | Two coins that always agree, however far apart.
 Boltzmann brain | Boltzmann brain | M | You might be a lonely accident that thinks it’s you.
 Schrödinger’s cat | Schrödinger’s cat | M | It was meant to show how silly the idea was.
+Tennis racket theorem | Tennis racket theorem | N | Flip your phone, and it’ll turn round behind your back.
+Quasicrystal | Quasicrystal | N | “There are no quasicrystals, only quasi-scientists.” There were.
+Equivalence principle | Equivalence principle | M | Einstein’s happiest thought was about falling off a roof.
 
 = A Art and music
 - Tricks of the eye
@@ -322,22 +332,29 @@ Checker shadow illusion | Checker shadow illusion | M | The dark square and the 
 Penrose triangle | Penrose triangle | N | Every corner makes sense. The triangle doesn’t.
 Moiré pattern | Moiré pattern | N | Two dull grids can make one wild pattern.
 Pointillism | Pointillism | M | The dots are on the canvas. The colour is in your eye.
+Autostereogram | Autostereogram | M | There’s a shape in the dots, and only your brain can draw it.
+Negative space | Negative space | D | The arrow you’ve never noticed, and why the gaps matter.
 - Making pictures
 Hockney–Falco thesis | Hockney–Falco thesis | C | Did the old masters trace?
 Ultramarine | Ultramarine | E | A blue ground from stone and once prized like gold.
 Kuleshov effect | Kuleshov effect | M | The next shot decides what the face was feeling.
 Fountain | Fountain (Duchamp) | P | A urinal, signed and sent in as sculpture.
+Painted marble | Gods in Color | E | Those white Greek statues were as bright as a fairground.
+Golden ratio | Golden ratio | N | It isn’t in the Parthenon. It’s somewhere better.
+The fake Vermeers | Han van Meegeren | P | To save his neck, he had to prove that he was a forger.
 - How music works
 Pythagorean comma | Pythagorean comma | N | Stack twelve perfect fifths and you miss by a hair.
 Missing fundamental | Missing fundamental | M | Your ear adds a bass note that isn’t there.
 Earworm | Earworm | M | Finishing the song can help to get rid of it.
 Auto-Tune | Auto-Tune | T | It was made by someone who used sound to find oil.
+Polyrhythm | Polyrhythm | N | Speed up a rhythm enough, and it turns into a chord.
 - Strange scores
 4′33″ | 4′33″ | P | Four and a half minutes of everything except the piano.
 As Slow as Possible | As Slow as Possible | E | One performance is due to end in the year 2640.
 Musical dice game | Musikalisches Würfelspiel | N | Roll the dice and you’ve written a waltz.
 Theremin | Theremin | T | You play it by not touching it.
 Overtone singing | Overtone singing | B | One singer, two notes at once.
+Amen break | Amen break | T | Seven seconds of drumming, in thousands of songs, for no money.
 
 = M Mind and senses
 - Tricks of the senses
