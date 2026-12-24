@@ -65,17 +65,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:LaPedreraParabola.jpg",
   "about": "Casa Milà , Barcelona ."
  },
- "hanging-chain.jpg": {
-  "file": "Kette Kettenkurve Catenary 2008 PD.JPG",
-  "width": 1000,
-  "w": 1080,
-  "h": 810,
-  "by": "Kamel15",
-  "licence": "CC BY-SA 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Kette_Kettenkurve_Catenary_2008_PD.JPG",
-  "about": "Kette Kettenkurve Catenary"
- },
  "gaudi-model.jpg": {
   "file": "Maqueta funicular.jpg",
   "width": 1000,
@@ -1539,17 +1528,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B8%D0%B1%D0%BE%D0%BB%D1%8E%D0%BC%D0%B8%D0%BD%D0%B5%D1%81%D1%86%D0%B5%D0%BD%D1%86%D0%B8%D1%8F_%D0%B2_%D0%BA%D0%B2%D0%B0%D1%80%D1%86%D0%B5.jpg",
   "about": "On the left in the image: a quartz crystal in normal light. On the right in the image: triboluminescence in quartz after being hit by a hammer (long exposure, ISO1600, f / 2)"
  },
- "dry-falls-b.jpg": {
-  "file": "DryFalls.jpg",
-  "width": 1000,
-  "w": 1000,
-  "h": 818,
-  "by": "",
-  "licence": "Attribution",
-  "licenceUrl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:DryFalls.jpg",
-  "about": ""
- },
  "hokulea.jpg": {
   "file": "Hokule'a.jpg",
   "width": 1000,
@@ -1605,50 +1583,15 @@
   "page": "https://commons.wikimedia.org/wiki/File:Aphaia_pediment_polychrome_model_W-XI_Glyptothek_Munich.jpg",
   "about": "Polychrome small-scale model of the archer XI of the west pediment of the Temple of Aphaia, ca. 505–500 BC."
  },
- "dry-falls-c.jpg": {
-  "file": "Dry Falls Washington.jpg",
-  "missing": true
- },
- "dry-falls-d.jpg": {
-  "file": "Dry Falls, Washington.jpg",
-  "missing": true
- },
  "dry-falls-e.jpg": {
   "file": "Dry Falls WA.jpg",
   "width": 1000,
   "w": 1000,
-  "h": 637,
+  "h": 638,
   "by": "Photo by and (c)2007 Jina Lee",
   "licence": "CC BY-SA 3.0",
   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Dry_Falls_WA.jpg",
   "about": "Photo taken from Dry Falls en Visitor Center Lookout in Washington State. Camera and Exposure Details: Camera: Fujifilm FinePix S5000 Lens: Fujinon 10x Zoom f2.8-3.2 37-370mm equivalent Exposure: 5.7mm (37mm in 35mm equivalent ) f/4 @ 1/300 s. (200 ISO)"
- },
- "dry-falls-f.jpg": {
-  "file": "Dry Falls, WA.jpg",
-  "missing": true
- },
- "dry-falls-g.jpg": {
-  "file": "Dry Falls 1.jpg",
-  "missing": true
- },
- "dry-falls-h.jpg": {
-  "file": "Dry Falls Panorama.jpg",
-  "width": 1000,
-  "w": 1000,
-  "h": 135,
-  "by": "Chris Light",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Dry_Falls_Panorama.jpg",
-  "about": "Dry Falls crest from the observation area. The falls crest is nearly 6 miles (9.7 km), of which 3.5 miles (5.6 km) is protected in the State Park."
- },
- "dry-falls-i.jpg": {
-  "file": "Dry Falls.JPG",
-  "missing": true
- },
- "dry-falls-j.jpg": {
-  "file": "Sun Lakes-Dry Falls State Park.jpg",
-  "missing": true
  }
 }
