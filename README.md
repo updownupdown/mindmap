@@ -15,7 +15,7 @@ There's no build step for the app: plain HTML, CSS and JavaScript modules.
 | `demos/<name>.js` | Things to try inside a pearl |
 | `photos/`, `data/photos.txt` | Photos from Wikimedia Commons, with their credits |
 | `data/questions.json` | Guess questions reworded for “Test me”, where they need their pearl to make sense (`null` leaves one out) |
-| `data/bench.txt` | Spare ideas that didn't make the first 250 |
+| `data/bench.txt` | Spare ideas that didn’t make the 350 |
 | `tools/build.py` | Cuts the pebbles to fit, and writes `data/pearls.json` |
 | `tools/search.py` | Gathers the pearls’ text into `data/search.json` for the search. The publishing job runs it; run it yourself to try the search locally |
 | `tools/icons.mjs` | Draws the logo and the app icons with the app's own glass (needs Playwright) |

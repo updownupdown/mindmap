@@ -1593,5 +1593,16 @@
   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Dry_Falls_WA.jpg",
   "about": "Photo taken from Dry Falls en Visitor Center Lookout in Washington State. Camera and Exposure Details: Camera: Fujifilm FinePix S5000 Lens: Fujinon 10x Zoom f2.8-3.2 37-370mm equivalent Exposure: 5.7mm (37mm in 35mm equivalent ) f/4 @ 1/300 s. (200 ISO)"
+ },
+ "hanging-chain.jpg": {
+  "file": "Kette Kettenkurve Catenary 2008 PD.JPG",
+  "width": 1000,
+  "w": 1080,
+  "h": 810,
+  "by": "Kamel15",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kette_Kettenkurve_Catenary_2008_PD.JPG",
+  "about": "Kette Kettenkurve Catenary"
  }
 }
