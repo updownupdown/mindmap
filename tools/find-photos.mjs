@@ -9,13 +9,25 @@ const API = 'https://commons.wikimedia.org/w/api.php';
 const HEADERS = { 'User-Agent': 'pearl-photo-search/1.0' };
 const plain = (html = '') => html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 
+const wait = (seconds) => new Promise((done) => setTimeout(done, seconds * 1000));
+
+/** Asks politely: when Commons says "too many requests", waits as long as it wants before trying again. */
+async function ask(url) {
+  for (let tries = 0; tries < 5; tries++) {
+    const answer = await fetch(url, { headers: HEADERS });
+    if (answer.ok) return answer;
+    if (answer.status !== 429) throw new Error(`status ${answer.status}`);
+    await wait(Number(answer.headers.get('retry-after')) || 15 * (tries + 1));
+  }
+  throw new Error('too many requests');
+}
+
 async function search(words) {
   const query = new URLSearchParams({
     action: 'query', format: 'json', generator: 'search', gsrnamespace: '6', gsrlimit: '8',
     gsrsearch: `filetype:bitmap ${words}`, prop: 'imageinfo', iiprop: 'size|extmetadata',
   });
-  const answer = await fetch(`${API}?${query}`, { headers: HEADERS });
-  if (!answer.ok) throw new Error(`${answer.status} for ${words}`);
+  const answer = await ask(`${API}?${query}`);
   const pages = Object.values((await answer.json()).query?.pages ?? {});
   return pages.sort((a, b) => a.index - b.index).map((page) => {
     const info = page.imageinfo[0], about = info.extmetadata;
@@ -28,6 +40,6 @@ const lines = (await readFile('data/photo-search.txt', 'utf8')).split('\n').map(
 const out = [];
 for (const words of lines.filter((l) => l && !l.startsWith('#'))) {
   try { out.push(words, ...(await search(words))); } catch (error) { out.push(words, `  failed: ${error.message}`); }
-  await new Promise((done) => setTimeout(done, 300));
+  await wait(2);
 }
 await writeFile('data/photo-finds.txt', `${out.join('\n')}\n`);
