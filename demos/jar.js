@@ -8,7 +8,7 @@ export default function jar(box, { ink }) {
   let coins = 0, bids = null, spots = [];
   function fill() {
     coins = 18 + Math.floor(Math.random() * 25); bids = null;
-    spots = Array.from({ length: coins }, (_, i) => [((i * 5 + Math.floor(i / 5)) % 9) / 8, Math.floor(i / 5) + Math.random() * 0.6, Math.random()]);
+    spots = Array.from({ length: coins }, (_, i) => [((i % 5) + (Math.floor(i / 5) % 2) * 0.5) / 4.5, Math.floor(i / 5) + Math.random() * 0.3, Math.random()]);
     $('#n').textContent = 'Every coin is worth $1. Twelve people bid, and the highest bid gets the jar.'; $('#go').textContent = 'Bid'; draw();
   }
   function draw() {
