@@ -83,6 +83,8 @@ Jevons paradox | Jevons paradox | E | Better engines made Britain burn more coal
 Cobra effect | Perverse incentive | L | Pay for dead cobras, the story goes, and people start breeding them.
 Streisand effect | Streisand effect | W | Try to hide it and everybody looks.
 Tragedy of the commons | Tragedy of the commons | E | Everyone acts sensibly, and the field turns to mud.
+Winner’s curse | Winner’s curse | N | If you won the auction, you probably overpaid.
+Hawthorne effect | Hawthorne effect | M | Workers do better when they’re watched. The proof fell apart.
 - Games people play
 Prisoner’s dilemma | Prisoner’s dilemma | N | Two sensible people choose the worse outcome.
 Focal points | Focal point (game theory) | M | Meet a stranger in New York tomorrow. Where?
@@ -92,6 +94,9 @@ Arrow’s theorem | Arrow’s impossibility theorem | N | No way of voting is fa
 Hawks and doves | Chicken (game) | L | Why most fights are mostly shouting.
 Dollar auction | Dollar auction | M | How to sell a dollar for far more than a dollar.
 Comparative advantage | Comparative advantage | N | Trade helps you even if you’re worse at everything.
+Ultimatum game | Ultimatum game | M | People throw away free money when the split is unfair.
+Gerrymandering | Gerrymandering | N | Same voters, same votes. Move the lines and the other side wins.
+Stable matching | Stable marriage problem | N | A way to pair everyone up so that nobody wants to swap.
 - Crowds
 Desire path | Desire path | D | Worn grass shows where the path should have gone.
 Dunbar’s number | Dunbar’s number | M | You may only have room for about 150 people.
@@ -99,10 +104,14 @@ Wisdom of the crowd | Wisdom of the crowd | N | Eight hundred guesses found the 
 Pluralistic ignorance | Pluralistic ignorance | M | Everyone’s confused, and everyone thinks it’s just them.
 Schelling’s neighbourhoods | Schelling’s model of segregation | N | Mild tastes can split a whole town in two.
 Friendship paradox | Friendship paradox | N | Your friends have more friends than you do.
+Bystander effect | Bystander effect | M | More witnesses can mean less help, but the famous case was wrong.
+Hotelling’s law | Hotelling’s law | N | Why rival shops, and rival parties, end up side by side.
+Tulip mania | Tulip mania | L | One bulb cost more than ten years’ wages. Then nobody came.
 - Rules of thumb
 Chesterton’s fence | G. K. Chesterton | E | Don’t pull down a fence until you know why it’s there.
 Lindy effect | Lindy effect | E | The longer it has lasted, the longer it will.
 Potemkin village | Potemkin village | D | The most famous fake in history is itself a fake.
+Trolley problem | Trolley problem | M | Would you kill one to save five? It depends how.
 
 = F Food and drink
 - Kitchen chemistry
@@ -111,6 +120,8 @@ Umami | Umami | M | The fifth taste was named over a bowl of broth.
 Capsaicin | Capsaicin | B | Chilli isn’t hot. It just presses the heat button.
 Miraculin | Miraculin | M | One berry makes lemons taste sweet.
 Nixtamalization | Nixtamalization | B | Soaking maize in limewater keeps people healthy.
+One plant, many vegetables | Brassica oleracea | L | Kale, cabbage, broccoli and sprouts are the same species.
+Bread from air | Haber process | C | About half the nitrogen in your body came through a factory.
 - Old recipes
 Sourdough | Sourdough | L | Bread raised by a pet that you have to feed.
 Garum | Garum | E | Ancient Rome was mad for fermented fish sauce.
@@ -120,11 +131,16 @@ Fortune cookie | Fortune cookie | P | The Chinese restaurant classic that comes 
 Hawaiian pizza | Hawaiian pizza | P | A Greek immigrant invented it in Canada.
 Cavendish banana | Cavendish banana | L | Nearly every banana in the shop is a clone.
 Spaghetti-tree hoax | Spaghetti-tree hoax | W | In 1957 the BBC showed viewers a spaghetti harvest.
+The boy who solved vanilla | Edmond Albius | L | Aged twelve and enslaved, he found the trick with a stick and a thumb.
+The island swapped for Manhattan | Run (island) | E | It was three kilometres long and covered in nutmeg.
+Johnny Appleseed | Johnny Appleseed | L | Plant an apple’s seeds, and you won’t get that apple.
 - Food for thought
 Potato paradox | Potato paradox | N | Dry your potatoes by one percent and lose half the weight.
 Paradox of choice | The Paradox of Choice | M | More kinds of jam can mean fewer jars sold.
 Delboeuf illusion | Delboeuf illusion | M | The same supper looks smaller on a big plate.
 Egg of Columbus | Egg of Columbus | D | Anyone can stand an egg on end, once they’ve seen how.
+Fugu | Fugu | B | Dinner, cooked by someone licensed not to poison you.
+Carrots and night vision | John Cunningham (RAF officer) | B | Britain’s night fighters had a secret, and it wasn’t carrots.
 
 = L Living things
 - Shape and pattern

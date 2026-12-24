@@ -30,9 +30,7 @@ N | Pigeonhole principle | Pigeonhole principle | P | Two people in London have 
 N | Buffon’s needle | Buffon’s needle problem | D | Drop needles on the floor and out comes pi.
 P | Parkinson’s law | Parkinson’s law | E | Work swells to fill the time you give it.
 P | Peter principle | Peter principle | N | People get promoted until they’re bad at the job.
-P | Winner’s curse | Winner’s curse | N | If you won the auction, you probably overpaid.
 P | Free-rider problem | Free-rider problem | N | Everyone wants the lighthouse. Who’s paying?
-P | Bystander effect | Bystander effect | M | More witnesses, less help.
 P | Overton window | Overton window | W | The unthinkable moves to normal, a step at a time.
 P | Hanlon’s razor | Hanlon’s razor | M | Don’t blame malice when carelessness will do.
 P | Pareto principle | Pareto principle | N | A small part of the work does most of the good.
@@ -75,7 +73,6 @@ B | Palmar grasp reflex | Palmar grasp reflex | L | A newborn’s grip can hold 
 B | Fingerprint | Fingerprint | L | Koalas have them too, and they look like ours.
 B | Phantom vibration syndrome | Phantom vibration syndrome | T | Your pocket buzzed. Your phone is in the kitchen.
 B | Alien hand syndrome | Alien hand syndrome | M | One hand buttons the shirt. The other undoes it.
-F | Fugu | Fugu | B | Dinner, cooked by someone licensed not to poison you.
 F | Baker’s dozen | Baker’s dozen | N | Thirteen loaves kept the baker out of trouble.
 F | Stone soup | Stone Soup | P | A soup made from nothing, as long as everyone helps.
 F | Supercooling | Supercooling | C | Water can sit below freezing, waiting for a nudge.

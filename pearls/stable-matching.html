@@ -1,0 +1,26 @@
+<p>Every spring in the United States, tens of thousands of new doctors open an envelope or an email at the same moment. It tells them where they’ll be working for the next few years. The decision was made by a computer.</p>
+<p>The doctors had listed the hospitals that they’d like. The hospitals had listed the doctors. And the method that brings the two together makes a remarkable promise: you’ll never find a doctor and a hospital who’d both have preferred each other.</p>
+<h2>What can go wrong</h2>
+<p>Suppose Ana has a place at North and Ben has one at Lake. But Ana would rather be at Lake, and Lake would rather have Ana. They’ll find out sooner or later. Then Ana leaves, Ben is out on the street, and North has a gap to fill. One broken pair breaks others, and so on.</p>
+<p>A matching is called <b>stable</b> if there’s no such couple anywhere. That doesn’t mean everyone’s happy. You may wish for somebody better. But the ones you’d prefer are all with someone <em>they</em> prefer to you.</p>
+<p>Does a stable matching always exist? With three or four on each side you can puzzle it out. With 40,000, it isn’t obvious at all.</p>
+<h2>Say maybe</h2>
+<p>In 1962, the mathematicians David Gale and Lloyd Shapley proved that there always is one, and gave a recipe for finding it. It takes half a minute to explain.</p>
+<ul>
+<li>Everyone on one side applies to their first choice.</li>
+<li>Everyone on the other side keeps the best applicant so far, and turns the rest away. But they don’t say yes. They only say “maybe”.</li>
+<li>Whoever was turned away applies to the next one on their list. If a better applicant comes along, the “maybe” goes to them, and the earlier one has to move on.</li>
+<li>When nobody is left to turn away, every “maybe” becomes a “yes”.</li>
+</ul>
+<div data-demo="matches"></div>
+<p>The secret is in that “maybe”. Students only ever move down their lists. Hospitals only ever trade up. Neither can go on forever, so it has to stop.</p>
+<div class="guess"><p>Two groups are being matched by the Gale-Shapley method: one side applies, and the other side chooses among its applicants. Who gets the better deal?</p><button data-right>The side that applies</button><button>The side that chooses</button><button>It’s always the same for both</button><p class="reveal">It feels as if those who receive the offers hold all the cards. But it can be proved that every applicant gets the best partner possible in any stable matching, and every chooser gets the worst possible in any stable matching. It pays to ask first.</p></div>
+<p>And why is the result stable? Say that Ana would rather have been at Lake. Then she must have applied there earlier, since she goes down her list in order. So Lake turned her down for someone it liked better, and it has only traded up since then. Lake doesn’t want her. There’s no couple to run away together.</p>
+<h2>From dances to doctors</h2>
+<p>Gale and Shapley wrote about marriages, with men who propose and women who choose. It’s still called the stable marriage problem. They thought of it mostly as a nice piece of mathematics.</p>
+<p>It turned out that American hospitals had been using nearly the same method since the early 1950s. They’d arrived at it by trial and error, after years of chaos in which students were pressed to accept offers earlier and earlier. The economist Alvin Roth noticed that. In that system, the hospitals played the part of the applicants, so the rules leaned their way. In the 1990s, it was turned around in favour of the students.</p>
+<p>Roth went on to use similar ideas for placing children in schools, and for finding chains of kidney donors. In 2012, he and Shapley shared the Nobel Prize in economics.</p>
+<h2>Honesty pays, for some</h2>
+<p>The side that applies has another advantage. There’s nothing to be gained by lying. You don’t need to be tactical, or to avoid your dream because you probably won’t get it. If they turn you down, you’ve lost nothing, and you’ll have the same chance at number two as if you’d put it first.</p>
+<p>How often in life can you say that? Usually, asking for what you want most comes at a price. Here, somebody proved that it doesn’t.</p>
+<div data-near="arrows-theorem, secretary-problem, focal-points"></div>

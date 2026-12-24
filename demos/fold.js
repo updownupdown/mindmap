@@ -18,7 +18,7 @@ export default function fold(box, { color, ink }) {
       g.beginPath(); g.rect(6, h - 6 - long * scale, short * scale, long * scale); g.fill(); g.stroke();
     }
     // The current sheet again, enlarged to full height, so that only its shape is left to compare.
-    const [long, short] = size(folds), tall = h - 40, x = w * 0.72;
+    const [long, short] = size(folds), tall = Math.min(h - 40, (w * 0.46 * long) / short), x = w * 0.74;
     g.strokeStyle = ink; g.lineWidth = 2; g.strokeRect(x - (tall * short) / long / 2, 8, (tall * short) / long, tall);
     g.fillStyle = '#A9AFB3'; g.font = '13px Outfit, sans-serif'; g.textAlign = 'center'; g.fillText('its shape, enlarged', x, h - 10);
   }
