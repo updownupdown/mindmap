@@ -1,0 +1,74 @@
+# Searches for photos on Wikimedia Commons, one per line. The Wikipedia job writes what it finds to data/photo-finds.txt.
+dazzle camouflage ship 1918
+USS West Mahomet dazzle
+Fresnel lens lighthouse first order
+Cordouan lighthouse
+Taipei 101 tuned mass damper
+Sholes Glidden typewriter
+Triglyph temple Doric frieze
+tactile curb cut ramp sidewalk
+smallpox inoculation Lady Mary Montagu
+sickle cells red blood micrograph
+Helicobacter pylori electron micrograph
+Tulip Semper Augustus
+Gerry-Mander 1812 cartoon
+Western Electric Hawthorne Works women
+fugu pufferfish sashimi
+Vanilla planifolia hand pollination
+Edmond Albius
+Romanesco broccoli
+wild cabbage Brassica oleracea cliff
+Pulau Run island Banda
+nutmeg fruit mace
+grafting apple tree
+Haber ammonia apparatus
+starling murmuration
+whale fall skeleton deep sea
+domesticated silver fox Belyaev
+avocado halved seed
+glass eel elver
+Leptocephalus eel larva
+mantis shrimp peacock eyes
+lichen crustose rock map lichen
+giraffe neck dissection recurrent laryngeal nerve
+bobtail squid Euprymna scolopes
+shark countershading from below
+reed warbler feeding cuckoo chick
+Linear B tablet Pylos
+Kober Ventris Linear B
+evolved antenna NASA ST5
+Therac-25
+Konigsberg bridges map Merian
+Efron dice nontransitive
+Reuleaux triangle manhole
+Panther tank 1943
+Oklo reactor Gabon
+Einstein ring gravitational lens Hubble
+Event Horizon Telescope M87 black hole
+quasicrystal Ho-Mg-Zn dodecahedron
+quasicrystal electron diffraction pattern Shechtman
+triboluminescence
+wing nut T-handle rotating microgravity
+Peplos Kore polychrome reconstruction
+Bunte Gotter Trojan archer painted
+Parthenon marbles colour traces
+Han van Meegeren Supper at Emmaus
+Han van Meegeren painting trial
+Parthenon golden ratio overlay
+Rubin vase
+autostereogram
+hollow face illusion mask
+moon horizon rising large building
+Carrington Richard sunspots 1859 drawing
+Dry Falls Washington Channeled Scablands
+giant ripples Camas Prairie
+Lake Nyos 1986
+gypsum Realmonte salt mine
+Messinian salinity Sicily gypsum
+Herculaneum papyrus scroll carbonized
+Vesuvius Challenge scroll
+Hokulea canoe
+Marshall Islands stick chart
+Waste Isolation Pilot Plant marker spikes
+ghost forest Copalis Washington
+Great Wave Orphan tsunami 1700

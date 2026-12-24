@@ -1,14 +1,16 @@
 name: Check against Wikipedia
 
 # Looks up every article named in the catalog, and downloads the photos listed in data/photos.txt
-# with their credits. Runs when either list changes, and by hand. The findings go in
+# with their credits. It also runs the photo searches in data/photo-search.txt. Runs when a list changes, and by hand. The findings go in
 # data/wikipedia.json, and the photos in photos/.
 on:
   push:
     paths:
       - data/catalog.txt
       - data/photos.txt
+      - data/photo-search.txt
       - tools/wikipedia.mjs
+      - tools/find-photos.mjs
   workflow_dispatch:
 
 concurrency:
@@ -28,11 +30,12 @@ jobs:
         with:
           node-version: 22
       - run: node tools/wikipedia.mjs
+      - run: node tools/find-photos.mjs
       - name: Save
         run: |
           git config user.name "Mindmap Wikipedia job"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/wikipedia.json photos
+          git add data/wikipedia.json data/photo-finds.txt photos
           git diff --cached --quiet && exit 0
           git commit -m "Wikipedia check, $(date -u +%Y-%m-%d)"
           git pull --rebase origin "${GITHUB_REF_NAME}"
