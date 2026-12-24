@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mindmap</title>
+<meta name="description" content="Neat ideas from every corner, one glass pebble each. Read a pearl, collect it, and light up the map.">
+<meta name="theme-color" content="#060708">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mindmap">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon-64.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="preload" href="./fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./data/pearls.json" as="fetch" type="application/json" crossorigin>
+<link rel="preconnect" href="https://en.wikipedia.org" crossorigin>
+<link rel="stylesheet" href="./app/styles.css">
+<link rel="stylesheet" href="./app/features.css">
+</head>
+<body>
+<main id="app">
+  <section id="map" aria-label="The map"><p class="empty">Loading the map…</p></section>
+  <div id="aura" aria-hidden="true"></div>
+  <section id="page" tabindex="-1" aria-label="Reading"></section>
+</main>
+<noscript><p class="empty">Mindmap needs JavaScript to draw the map.</p></noscript>
+<script type="module" src="./app/main.js"></script>
+</body>
+</html>

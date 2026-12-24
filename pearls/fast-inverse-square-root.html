@@ -1,0 +1,21 @@
+<p>In 2005, the source code of the computer game <em>Quake III</em> was made public. People read through it with admiration. And then they came to one short function, and stopped.</p>
+<p>In the middle of it was a line with a strange number, 0x5f3759df. Beside it, somebody had left a comment. It said, roughly, “What the <em>hell</em>?” The original’s a bit ruder.</p>
+<h2>Light on every wall</h2>
+<p>Why does a game need this? To make a scene look real, you have to know how the light falls on each surface. For that, you need to know which way the surface is facing, and for <em>that</em> you have to divide by a square root. Not once, but millions of times a second.</p>
+<p>In the 1990s, that was a problem. Adding was quick, and so was multiplying. Dividing was slow, and roots were slower.</p>
+<p>The function with the odd line gives you one divided by the square root of any number, and it uses neither a root nor a division. It isn’t exact, but it’s never off by more than about 0.2%, and nobody notices that on a wall. It was around four times as fast as doing it properly.</p>
+<div data-demo="rootguess"></div>
+<h2>Reading a number wrong on purpose</h2>
+<p>How does it work? You have to know how computers store numbers like 0.15625. It’s like in science: a few digits, and a power that says how big the whole thing is. Something like 1.25 × 2⁻³. The power goes in one part of the 32 bits, and the digits go in another.</p>
+<p>Now comes the outrageous part. The code takes those 32 bits and pretends that they’re an ordinary whole number. That’s like taking a phone number and reading it as a price. It should be nonsense.</p>
+<p>But it isn’t quite. Since the power is at the front, that false whole number is roughly the <em>logarithm</em> of the true one. And with logarithms, hard things get easy. To get one over the square root, you only have to take half of the logarithm and flip the sign.</p>
+<p>Halving is the easiest thing in the world for a computer: you shift all the bits one place to the right. Flipping the sign is a subtraction. What you subtract it from is the magic number, which puts everything back where it belongs. Then you read the bits as a proper number again.</p>
+<div class="guess"><p>After the odd line, the code does one more small calculation. What’s it for?</p><button>To check for mistakes</button><button data-right>To turn a rough guess into a good one</button><button>To make the code harder to copy</button><p class="reveal">The odd line gives you a first guess that’s up to 3.4% off. Then comes a method invented in the 1600s by Isaac Newton, which takes a guess and makes a better one. A single round brings the error down to less than 0.2%. In the game’s code, there’s a second round as well, but it’s been switched off, since nobody needed it.</p></div>
+<h2>Whose number?</h2>
+<p>Everybody assumed that it was the work of John Carmack, the legendary programmer of the game. He said that it wasn’t his. So people started digging. The trail led from one programmer to another, from company to company, backwards through the 1990s.</p>
+<p>At last, in 2006, Greg Walsh was found to have written it, at a computer maker in the late 1980s. He’d been inspired by a colleague, who had it from two mathematicians. It had been passed from hand to hand ever since, without a name on it, the way a good joke travels.</p>
+<p>How did he find the number? The mathematician Chris Lomont calculated in 2003 what the best one would be, and got a slightly different result. Then he tried it, and it did a tiny bit <em>worse</em> than the old one. Only after trying out many numbers did he find one that was better. By a hair.</p>
+<h2>No longer needed</h2>
+<p>In 1999, the year that the game came out, processors appeared that could do the whole thing with a single instruction, faster and more precisely. The trick had become obsolete. Today, you’d only use it to show off.</p>
+<p>But people still love it. It has a sort of beauty that’s rare: it’s completely wrong at every step, and it comes out right. You take a number for something that it’s not. You subtract it from something that no one can explain. And light falls on a wall.</p>
+<div data-near="core-rope-memory, simulated-annealing, quines"></div>

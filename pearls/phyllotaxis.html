@@ -1,0 +1,22 @@
+<p>Look closely at a sunflower and you’ll see spirals, some curling left and some curling right. Count them and you’ll usually get two neighbours from one famous list of numbers, such as 34 and 55.</p>
+<p>The flower isn’t doing arithmetic. It’s following a single rule about where the next seed goes, and the spirals fall out of it for free.</p>
+<figure data-photo="sunflower.jpg"><img src="./photos/sunflower.jpg" width="640" height="480" alt="The centre of a sunflower, with its florets in two sets of crossing spirals" loading="lazy"><figcaption>Two sets of spirals cross each other in every sunflower head.</figcaption></figure>
+<h2>One turn at a time</h2>
+<p>Picture seeds forming in the middle and being pushed outwards as more arrive. (In a real sunflower the pattern fills in from the rim towards the middle, but the geometry is the same.) Each seed appears a certain turn around from the one before. So the whole pattern depends on just one number: the size of that turn.</p>
+<p>Try some. A third of a circle (120°) is a good place to start.</p>
+<div data-demo="seeds"></div>
+<h2>Why most angles fail</h2>
+<p>At 120°, the fourth seed lands in line with the first. You get three crowded arms with bare gaps between them. At 90° you’d get four. Any simple fraction of a circle has this problem, because after a few turns you’re back where you began.</p>
+<p>So a good angle has to avoid coming back. You might think any untidy number would do, but 137° has the same trouble in slow motion: the seeds nearly line up, and long curved gaps open between the arms.</p>
+<p>The best angle is the one that stays as far as possible from every simple fraction. That’s about 137.5°, the <a data-wiki="Golden angle">golden angle</a>. It comes from splitting a circle by the <a data-wiki="Golden ratio">golden ratio</a>, which mathematicians call the “most irrational” number, because fractions are so bad at approximating it. Each new seed lands in the widest space that’s left, and the head fills evenly from the middle to the edge.</p>
+<h2>Where the famous numbers come from</h2>
+<p>The list is the <a data-wiki="Fibonacci sequence">Fibonacci sequence</a>: 1, 2, 3, 5, 8, 13, 21, 34, 55, 89. Each number is the sum of the two before it.</p>
+<p>The fractions that come <em>closest</em> to the golden angle all have Fibonacci numbers on the bottom. After 34 turns you’re nearly back at the start, and after 55 you’re nearer still. So a seed’s closest neighbours are the ones 34 and 55 places away, and your eye joins those neighbours into spirals. Turn on the spirals above and you’ll see it.</p>
+<h2>How does a plant know?</h2>
+<p>It doesn’t need to. In 1868 the botanist Wilhelm Hofmeister noticed that each new bud forms wherever there’s the most room, away from the last few. That’s the whole rule.</p>
+<p>In 1992 two physicists, Stéphane Douady and Yves Couder, showed that living things aren’t even required. When new arrivals push away from older ones as they all drift outwards, golden spirals organize themselves.</p>
+<p>In a real plant, the push seems to come from a growth hormone called <a data-wiki="Auxin">auxin</a>. A young bud draws it in from around itself, leaving too little nearby for another bud to start. The next one has to form where the hormone has built up again, which is in the biggest gap.</p>
+<h2>The exceptions prove it</h2>
+<p>If the numbers were a code written in the plant, every flower would obey. They don’t. When volunteers grew 657 sunflowers and counted their spirals, about three in four counts were Fibonacci numbers. Others were off by one, and some fitted no pattern at all.</p>
+<p>That’s just what you’d expect from a rule about elbow room. It usually lands on the golden angle, and now and then a knock early in life sends it somewhere else.</p>
+<div data-near="turing-pattern, slime-mould, coffee-ring-effect"></div>

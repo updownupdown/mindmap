@@ -1,0 +1,27 @@
+<p>You start a program. It’s been ten minutes, and the little wheel is still spinning. Is it working on something hard, or is it stuck for ever?</p>
+<p>It would be useful to have a tool that could tell you. You’d give it any program, and it would say “this one will finish” or “this one never will”. In 1936, Alan Turing proved that there can’t be one. It isn’t that nobody’s managed it yet. It can’t exist.</p>
+<h2>Some easy ones</h2>
+<p>For a lot of programs, it’s obvious. <em>Print “hello”, then stop.</em> That stops. <em>Print “hello”, then go back to the beginning.</em> That doesn’t.</p>
+<p>Others look simple and aren’t. Here’s a program: go through the even numbers one after another, 4, 6, 8, and check that each is the sum of two primes. If you find one that isn’t, stop.</p>
+<p>Will it stop? That’s Goldbach’s conjecture, and people have been stuck on it since 1742. If you had the magic tool, you’d only need to ask. “It never stops” would mean that Goldbach was right. In one afternoon, you could settle a good part of the open questions in mathematics.</p>
+<p>That ought to make you suspicious.</p>
+<h2>The proof</h2>
+<p>It’s short, and you can follow it. Suppose that somebody has built the tool. Call it the Oracle. Give it any program, and it tells you, always correctly, whether that program will stop.</p>
+<p>Now I write a small program of my own, the Contrarian. It does this:</p>
+<ul>
+<li>Ask the Oracle about <em>me</em>.</li>
+<li>If the Oracle says “it will stop”, then go round in circles for ever.</li>
+<li>If the Oracle says “it will go on for ever”, then stop.</li>
+</ul>
+<figure class="art"><svg viewBox="0 0 320 166" role="img" aria-label="The Oracle says it stops, and the Contrarian runs for ever. The Oracle says it runs for ever, and the Contrarian stops."><g font-size="14" fill="#A9AFB3"><text x="70" y="20" text-anchor="middle">The Oracle says</text><text x="250" y="20" text-anchor="middle">The Contrarian does</text></g><g><rect x="6" y="34" width="128" height="50" rx="14" fill="#20262B"/><rect x="186" y="34" width="128" height="50" rx="14" fill="#FF7FA3"/><rect x="6" y="104" width="128" height="50" rx="14" fill="#20262B"/><rect x="186" y="104" width="128" height="50" rx="14" fill="#6FD3FF"/></g><g font-size="16" font-weight="600" text-anchor="middle"><text x="70" y="65" fill="#F3F1EC">“It stops”</text><text x="250" y="65" fill="#0B0C0E">runs for ever</text><text x="70" y="135" fill="#F3F1EC">“It never stops”</text><text x="250" y="135" fill="#0B0C0E">stops</text></g><g stroke="#7C8790" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M144 59h30m-8 -7 8 7 -8 7M144 129h30m-8 -7 8 7 -8 7"/></g></svg><figcaption>Whatever it’s told, it does the opposite.</figcaption></figure>
+<p>What does the Oracle say about the Contrarian? If it says “stops”, it’s wrong. If it says “never stops”, it’s wrong. But we said that it’s <em>always right</em>. So there’s no such thing.</p>
+<p>You can’t mend it by making the Oracle cleverer. Whatever you build, somebody can write a Contrarian for it.</p>
+<div class="guess"><p>Couldn’t you just run the program and see?</p><button>Yes, that always works</button><button data-right>Only if it does stop</button><button>Only on a fast computer</button><p class="reveal">If it stops, you’ve got your answer. If it hasn’t stopped after a year, you know nothing. It might stop tomorrow. That’s the whole difficulty: you can see a “yes”, and you can never quite see a “no”.</p></div>
+<h2>Before there were computers</h2>
+<p>Here’s what’s remarkable. When Turing wrote that paper, there weren’t any computers. He was 23, and he’d invented an imaginary one, a machine with a long paper tape, in order to pin down what it means to calculate something. It was the design on paper of everything that you’ve ever used. In the same paper, he showed what it could never do.</p>
+<p>(He didn’t call it the halting problem. That name came in the 1950s.)</p>
+<h2>What you can’t have</h2>
+<p>It spreads. Nearly any interesting question about what a program will <em>do</em>, in general, runs into the same wall. Will it ever show this message? Do these two programs always give the same answer? Is it completely free of viruses? No tool can be right about that for every program. There’ll always be some that get past it, or some that it blames for nothing.</p>
+<p>That’s no reason to give up. For many real programs, you <em>can</em> prove that they stop. There are tools that do it every day for the software in aeroplanes and in Windows drivers. They’re just allowed to say a third thing: “I don’t know.”</p>
+<p>It’s rather a cheerful result, when you think about it. A computer is a machine that does exactly what it’s told. You can read every line of its instructions. And still there’s no way, in general, to know what it’ll do except to let it run and find out.</p>
+<div data-near="godels-incompleteness, liar-paradox, collatz-conjecture"></div>

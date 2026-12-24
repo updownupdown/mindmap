@@ -1,0 +1,23 @@
+<p>In 1996, the web had millions of pages, and it was nearly impossible to find anything. The search engines counted words. If you looked for “university”, you’d get the page that said “university” the most often. Anyone could cheat, and everyone did.</p>
+<p>Two students at Stanford, Larry Page and Sergey Brin, thought of something else to count. Not what a page says about itself, but who points to it.</p>
+<h2>Not all votes are equal</h2>
+<p>A link is a kind of vote. When somebody links to a page, they’re saying that it’s worth a look. So count the links.</p>
+<p>That’s nearly it, but it’s still easy to cheat. You could make a thousand empty pages that all point to yours. So there’s a second part, and that’s the clever one. A vote from an <em>important</em> page is worth more. And what makes a page important? Well, the votes that it gets from important pages.</p>
+<p>It sounds like a snake that’s swallowing its tail. How can you know how important anyone is, before you know how important everyone else is?</p>
+<div data-demo="pagerank"></div>
+<p>Take a link away, and see what happens to pages that you never touched. Notice, too, that A gets three links and F only two, and yet F is far ahead. One of F’s comes from A. And E has just a single link, but it’s from F.</p>
+<h2>The bored surfer</h2>
+<p>Here’s how to make sense of the circle. Imagine somebody who clicks on links at random, for ever. On each page they pick any link and follow it. Now and then, they get bored, and jump to some page out of the blue.</p>
+<p>Let them go on for a very long time, and count where they’ve been. Some pages will come up again and again, because many roads lead there. That share of their time <em>is</em> the rank.</p>
+<p>You don’t need a surfer to work it out. Start by giving every page the same score. Then let each one share out its score among the pages that it links to. Do that again, and again. The numbers jump about at first, and then they settle. In the first tests, with 322 million links, it took about fifty rounds.</p>
+<div class="guess"><p>The surfer gets bored about 15% of the time. Why not have them only follow links?</p><button>To make it more like real people</button><button data-right>Because they’d get stuck</button><button>To save time</button><p class="reveal">There are pages with no way out, and little groups that only link to one another. Without the jumps, a surfer who wandered in there would never leave, and those pages would soak up everything.</p></div>
+<h2>An old idea</h2>
+<p>Others had been close. In 1895, a teenage mathematician, Edmund Landau, used it to score chess tournaments. Beating a strong player ought to be worth more than beating a weak one, and how strong is he? The same circle. In the 1970s, it was used to rank scientific journals. And in the same year as Page and Brin, Robin Li made something like it in America. He went on to found Baidu, China’s big search engine.</p>
+<p>Stanford owned the patent, and let Google use it in exchange for some shares. In 2005, it sold them for 336 million dollars.</p>
+<h2>The trouble with being measured</h2>
+<p>As soon as a link became worth money, it stopped being just a link. People sold them. They built “farms” of thousands of pages that pointed at each other. Every blog had its comments filled with adverts.</p>
+<p>Google fought back, and it’s been fighting ever since. PageRank is now only one small thing among hundreds that decide what you see. You can no longer look up a page’s score.</p>
+<h2>It isn’t only for the web</h2>
+<p>The same sum has been used to find which species a food web can’t do without, which genes matter in an illness, and which street corners will be crowded. It works wherever importance is something that’s handed on.</p>
+<p>And that’s a good description of ordinary life. Who’s a respected chef? The one whom respected chefs respect. There’s nobody at the bottom of it who decided. It goes round and round, and in the end it settles.</p>
+<div data-near="goodharts-law, friendship-paradox, six-degrees-of-separation"></div>

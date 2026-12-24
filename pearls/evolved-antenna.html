@@ -1,0 +1,28 @@
+<p>In 2006, NASA launched three small satellites. Each one carried an antenna about as big as a walnut. It looked as if somebody had been on the phone for too long, with a paperclip in one hand.</p>
+<p>No engineer had drawn it. It had been bred.</p>
+<figure data-photo="evolved-antenna.jpg"><img src="./photos/evolved-antenna.jpg" width="435" height="558" alt="A small piece of wire bent at odd angles, on a small brass plug, with a scale in centimetres" loading="lazy" style="max-height:74vh;object-fit:cover"><figcaption>The antenna of the ST5 mission. Every bend is there for a reason, but nobody can quite tell you which.</figcaption></figure>
+<h2>Why not ask an expert?</h2>
+<p>An antenna has a simple job. It turns electricity into radio waves. But how well it does that, and in which directions, depends on its shape, in a way that’s awfully hard to foresee. Bend a wire a little on one side, and everything changes everywhere.</p>
+<p>So designers stick to families of shapes that they understand: rods, dishes, spirals. The satellites of the mission, called ST5, had awkward demands. The antenna had to be tiny. It had to send in nearly all directions at once, because the satellites spin. And it had to work on two different frequencies.</p>
+<p>A computer can’t draw a good antenna either. But it can do something that’s much easier. It can calculate how good a <em>given</em> antenna is. And that’s all evolution needs.</p>
+<h2>Survival of the bent</h2>
+<p>The team at NASA’s Ames Research Center let the program begin with random pieces of wire, a couple of hundred of them. Nearly all of them were dreadful.</p>
+<ul>
+<li>Each one gets a score: how well does it send in the directions we need?</li>
+<li>The worst are thrown away.</li>
+<li>The best have children. Two designs are mixed, or one is changed a little at random, with a bend here and a longer piece there.</li>
+<li>The children are scored, and so on, for many generations.</li>
+</ul>
+<p>Nobody tells the program what an antenna is, or why a spiral might be nice. It only knows “better” and “worse”.</p>
+<div class="guess"><p>NASA’s program was free to try any shape of wire. Why did the winning antennas look so lopsided?</p><button data-right>Because nothing in the rules rewards a tidy design</button><button>Because the wire was bent during launch</button><button>Because random shapes always send better than regular ones</button><p class="reveal">People like symmetry. It’s pretty, it’s easier to calculate and it’s easier to explain to your boss. The program had no boss. If a crooked bend gave a slightly better score, it stayed. That’s how it wandered into corners where no designer had ever looked.</p></div>
+<p>Then came a nice test. The satellites’ orbit was changed, and with it what the antenna had to do. For a designer, that means starting over. The team changed the scoring and let evolution run again. Within about a month, they had a new antenna, built and tested.</p>
+<p>It flew alongside a conventional one, a neat spiral that experts had designed. It was, as far as anybody knows, the first thing in space that had come out of artificial evolution.</p>
+<h2>Nobody knows why</h2>
+<p>Ask the engineers why the third bend goes to the left, and they’ll shrug. You can measure that it works. You can take the bend away, and it’ll be worse. But there’s no idea behind it that you could write in a textbook.</p>
+<p>That’s uncomfortable. When a bridge holds, we’d like to know why, so that we know when it won’t. With evolved designs, you have to test very carefully instead of understanding.</p>
+<p>And evolution takes you at your word. In a well-known experiment, a researcher bred circuits on a chip that were supposed to tell two tones apart. The best one worked, though part of it wasn’t connected to anything. When he removed that part, the circuit failed. It had made use of tiny side effects of that particular chip. On a different one, it hardly worked.</p>
+<h2>The old way of doing it</h2>
+<p>We tend to think of design as something that needs a designer: first the idea, then the thing. This turns it around. First come a great many things without any idea. Then you keep what works.</p>
+<p>It’s slow, wasteful and blind, and it doesn’t mind being ugly. On the other hand, it has no prejudices.</p>
+<p>A dragonfly was made like that, and so was your ear. When you look at that crooked little wire, what’s strange isn’t that it works. It’s that it seems so alive.</p>
+<div data-near="ant-colony-optimisation, reward-hacking, simulated-annealing"></div>

@@ -1,0 +1,27 @@
+<p>Write a computer program that prints out its own source code, letter for letter. It isn’t allowed to look at itself, or to open the file that it’s in.</p>
+<p>Try to think how you’d begin. <em>Print the following:</em> and then what? You’d have to put the whole program inside the quotes. But the program includes the quotes, with the whole program in them, and <em>that</em> program…</p>
+<p>It seems to go on for ever. But it can be done, and here’s one that does it.</p>
+<div data-demo="quine"></div>
+<h2>The recipe</h2>
+<p>The way out was found by thinking about sentences. Here’s one from the philosopher Willard Van Orman Quine:</p>
+<p><em>“Yields falsehood when preceded by its quotation” yields falsehood when preceded by its quotation.</em></p>
+<p>Read it twice. It tells you to take a phrase, and put the same phrase in quotes in front of it. If you do, you get… that very sentence. It talks about itself without ever saying “this sentence”.</p>
+<p>So a program that copies itself has two parts. One is a piece of text. The other is a set of instructions: <em>print this text, and then print it again in quotes.</em> And the text happens to be the instructions.</p>
+<p>The trick is that the same text gets used twice in two different ways. Once it’s something to be <em>done</em>, and once it’s something to be <em>copied</em>. Douglas Hofstadter named these programs quines in 1979, in his book <em>Gödel, Escher, Bach</em>.</p>
+<div class="guess"><p>Something else in the world works in just this way: a text that’s read once as instructions and once simply to be copied. What is it?</p><button>A mirror</button><button>A photocopier</button><button data-right>DNA</button><p class="reveal">In a cell, the DNA is read by one machine that follows it to build proteins, and by another that copies it without caring what it says. The mathematician John von Neumann worked out in the 1940s that any machine that builds copies of itself would have to do it like this. The structure of DNA was found a few years later.</p></div>
+<h2>It always works</h2>
+<p>You can write one in any proper programming language. That isn’t luck. It follows from a theorem of Stephen Kleene’s, from the 1930s: anything that can compute can get hold of its own description. There’s no language that’s too simple, as long as it can do what a computer does.</p>
+<p>So of course, people have made a sport of it.</p>
+<ul>
+<li><b>The shortest.</b> In some old languages, an empty file counts as a program that prints nothing. Somebody entered that in a contest in 1994 and won a prize for the worst abuse of the rules.</li>
+<li><b>The tough one.</b> A Japanese programmer, Yusuke Endoh, wrote a quine from which you can delete <em>any one character</em>. It still prints the original, unharmed.</li>
+<li><b>The long way round.</b> He also wrote a program in one language that prints a program in a second, which prints one in a third, and so on through more than a hundred languages. The last one prints the first.</li>
+</ul>
+<h2>Not only a game</h2>
+<p>There’s a darker side to it. A computer virus is a program that copies itself. That’s most of what it is.</p>
+<p>In 1984, Ken Thompson, one of the people who made Unix, showed something worse. He altered the program that turns source code into working programs, so that it slipped a secret back door into the login screen. Then he taught it to recognize when it was building <em>a new copy of itself</em>, and slip in the trick again. After that, he could take it out of the source code. You could read every line and find nothing wrong. It would still be there, handing itself down from copy to copy, for ever.</p>
+<p>His conclusion was that you can’t really trust any code that you didn’t write yourself.</p>
+<h2>Looking in the mirror</h2>
+<p>What makes a quine so pleasing is that it seems to break a rule. A box can’t contain itself. A picture of a room can’t hang in the room and show everything, because then it would have to show the picture.</p>
+<p>And yet it can, as long as you don’t try to put the <em>whole</em> thing inside. You only need a small seed, and the rule for growing it. You’ve done it yourself. It took about nine months.</p>
+<div data-near="godels-incompleteness, liar-paradox, crispr"></div>

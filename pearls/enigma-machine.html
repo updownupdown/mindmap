@@ -1,0 +1,23 @@
+<p>You press A, and a lamp lights up under another letter, say G. Press A again, and it’s Q. Press it a third time, and it’s something else. The code changes after every single letter.</p>
+<p>The German army trusted this machine with everything. It had more settings than there are grains of sand on Earth. It also had one small flaw.</p>
+<figure data-photo="enigma.jpg"><img src="./photos/enigma.jpg" width="1000" height="1090" alt="A wooden box with typewriter keys, round lamps, metal wheels at the top and cables plugged into the front" loading="lazy"><figcaption>An Enigma I, used by the German army. The wheels are at the top. The cables at the front swap pairs of letters.</figcaption></figure>
+<h2>Try one</h2>
+<p>This one works like the real thing, with three wheels but without the cables. Type a message, write down what comes out, turn the wheels back, and type <em>that</em>.</p>
+<div data-demo="enigma"></div>
+<p>Inside, each wheel is a tangle of 26 wires that swaps every letter for another. The current goes through all three, hits a <em>reflector</em> on the far side, and comes back through them by another way. After each key, a wheel turns, and all of the paths are different.</p>
+<p>It’s lovely to use. Because of the reflector, the same machine with the same settings both codes and decodes. But the reflector sends the current back along a <em>different</em> wire. It can’t return the way that it came. So no letter can ever come out as itself.</p>
+<div class="guess"><p>A codebreaker thinks that the word WETTER, German for “weather”, is somewhere in a message. How does the flaw help?</p><button>It shows which wheel is turning</button><button data-right>It rules out places where any letter would match</button><button>It makes W more common</button><p class="reveal">Slide the word along underneath the code. Wherever one of the letters is the same as the one above it, WETTER can’t be there. Most positions fall away. What’s left is a place to start.</p></div>
+<h2>First, the Poles</h2>
+<p>You’ll often hear that Enigma was broken at Bletchley Park, by Alan Turing. It was broken in Poland, seven years before the war.</p>
+<p>In 1932, Marian Rejewski, a mathematician of 27, worked out the wiring of the wheels with pure algebra and some papers that a French spy had bought. The Poles read German messages for years. In July 1939, with an invasion weeks away, they invited the French and the British to a wood near Warsaw and gave them everything.</p>
+<h2>Then, the bombe</h2>
+<p>By then, the Germans had made it harder. Every night at midnight, the settings changed, and all the work began again.</p>
+<p>Turing’s idea was to use guessed words, or <em>cribs</em>. Suppose that this bit says WETTER. Then which settings would make that possible? He designed a machine, the <em>bombe</em>, that ran through them and stopped when there was no contradiction. Gordon Welchman found an improvement that made it far faster. Two hundred or so were built, and most of the people who worked with them were women.</p>
+<p>The guesses came from human habits. A weather report went out at the same time every morning and began in the same way. One officer always opened with the same grand greeting. An outpost in the desert would send, day after day, “nothing to report”. Some operators picked AAA as their key, or their girlfriend’s name.</p>
+<p>One evening, a nineteen-year-old called Mavis Lever had a long message in front of her, and noticed that it didn’t have a single L in it. With 26 letters, that’s as good as impossible. Then she saw it. An operator had been told to send a dummy message, and couldn’t be bothered. He’d leaned on the L key until the page was full. It gave them the wiring of a new wheel.</p>
+<h2>What it was worth</h2>
+<p>Nobody can say exactly. It helped convoys to go round the submarines, and it helped in the desert and before D-Day. Some historians think that it shortened the war by a year or two. It was a secret until the 1970s. Thousands of people had gone home, and told their families that they’d done “office work”.</p>
+<h2>The lesson</h2>
+<p>The machine was very good. On paper, the cables alone gave 150 million million combinations. If it had been used perfectly, it might have held.</p>
+<p>But a lock isn’t only the lock. It’s also the person who’s bored on a Tuesday, and picks the same key as yesterday.</p>
+<div data-near="public-key-cryptography, rosetta-stone, hamming-code"></div>
