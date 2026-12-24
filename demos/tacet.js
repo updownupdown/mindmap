@@ -1,0 +1,9 @@
+// Perform 4'33".
+import { panel, loop, pen } from './kit.js';
+const M = [30, 143, 100];
+export default function tacet(box, { color, ink }) {
+  const $ = panel(box, `<canvas class="wide" id="c" style="height:120px" role="img" aria-label="A closed piano lid and a clock"></canvas><div class="chips" id="k"><button class="chip" data-k="0">I. 30″</button><button class="chip" data-k="1">II. 2′23″</button><button class="chip" data-k="2">III. 1′40″</button></div><button class="btn wide main" id="go"></button><p class="note" id="n"></p>`); let k = 0, t = 0, on = false;
+  const say = () => { $('#go').textContent = on ? 'Open the lid and stop' : 'Close the lid and begin'; box.querySelectorAll('.chip').forEach((b) => b.setAttribute('aria-pressed', +b.dataset.k === k)); $('#n').textContent = on ? 'Listen.' : t >= M[k] ? 'That was the movement. What did you hear?' : 'Choose a movement. The first is only half a minute long.'; };
+  $('#k').onclick = (e) => { if (e.target.dataset.k) { k = +e.target.dataset.k; t = 0; on = false; say(); } }; $('#go').onclick = () => { on = !on; t = 0; say(); }; say();
+  return loop($('#c'), (dt) => { if (on) { t += dt; if (t >= M[k]) { on = false; say(); } } const [g, w, h] = pen($('#c')), left = Math.max(0, Math.ceil(M[k] - t)); g.fillStyle = '#1B1F22'; g.beginPath(); g.roundRect(0, h - 46, w, 40, 6); g.fill(); if (!on) { g.fillStyle = '#F3F1EC'; const n = 22, s = (w - 16) / n; for (let i = 0; i < n; i++) g.fillRect(8 + i * s, h - 38, s - 1.5, 28); g.fillStyle = '#0B0C0E'; for (let i = 0; i < n - 1; i++) if (![2, 6].includes(i % 7)) g.fillRect(8 + (i + 0.68) * s, h - 38, s * 0.62, 17); } else { g.fillStyle = '#2A3035'; g.fillRect(8, h - 40, w - 16, 3); } g.fillStyle = ink; g.font = '600 38px Outfit,sans-serif'; g.textAlign = 'center'; g.fillText(`${left / 60 | 0}′${String(left % 60).padStart(2, '0')}″`, w / 2, 50); });
+}
