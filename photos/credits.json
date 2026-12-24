@@ -1604,5 +1604,51 @@
   "licenceUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Aphaia_pediment_polychrome_model_W-XI_Glyptothek_Munich.jpg",
   "about": "Polychrome small-scale model of the archer XI of the west pediment of the Temple of Aphaia, ca. 505–500 BC."
+ },
+ "dry-falls-c.jpg": {
+  "file": "Dry Falls Washington.jpg",
+  "missing": true
+ },
+ "dry-falls-d.jpg": {
+  "file": "Dry Falls, Washington.jpg",
+  "missing": true
+ },
+ "dry-falls-e.jpg": {
+  "file": "Dry Falls WA.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 637,
+  "by": "Photo by and (c)2007 Jina Lee",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Dry_Falls_WA.jpg",
+  "about": "Photo taken from Dry Falls en Visitor Center Lookout in Washington State. Camera and Exposure Details: Camera: Fujifilm FinePix S5000 Lens: Fujinon 10x Zoom f2.8-3.2 37-370mm equivalent Exposure: 5.7mm (37mm in 35mm equivalent ) f/4 @ 1/300 s. (200 ISO)"
+ },
+ "dry-falls-f.jpg": {
+  "file": "Dry Falls, WA.jpg",
+  "missing": true
+ },
+ "dry-falls-g.jpg": {
+  "file": "Dry Falls 1.jpg",
+  "missing": true
+ },
+ "dry-falls-h.jpg": {
+  "file": "Dry Falls Panorama.jpg",
+  "width": 1000,
+  "w": 1000,
+  "h": 135,
+  "by": "Chris Light",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dry_Falls_Panorama.jpg",
+  "about": "Dry Falls crest from the observation area. The falls crest is nearly 6 miles (9.7 km), of which 3.5 miles (5.6 km) is protected in the State Park."
+ },
+ "dry-falls-i.jpg": {
+  "file": "Dry Falls.JPG",
+  "missing": true
+ },
+ "dry-falls-j.jpg": {
+  "file": "Sun Lakes-Dry Falls State Park.jpg",
+  "missing": true
  }
 }
