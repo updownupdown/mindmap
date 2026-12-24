@@ -13,7 +13,7 @@ const wait = (seconds) => new Promise((done) => setTimeout(done, seconds * 1000)
 
 /** Asks politely: when Commons says "too many requests", waits as long as it wants before trying again. */
 async function ask(url) {
-  for (let tries = 0; tries < 5; tries++) {
+  for (let tries = 0; tries < 3; tries++) {
     const answer = await fetch(url, { headers: HEADERS });
     const found = answer.ok ? await answer.json() : null;
     if (found && !found.error) return found; // a busy search server says so in a normal answer
@@ -38,8 +38,9 @@ async function search(words) {
 }
 
 const lines = (await readFile('data/photo-search.txt', 'utf8')).split('\n').map((l) => l.trim());
-const out = [];
+const out = [], end = Date.now() + 5 * 60 * 1000; // the job has other work to save, so this can't go on for ever
 for (const words of lines.filter((l) => l && !l.startsWith('#'))) {
+  if (Date.now() > end) { out.push(words, '  not searched: out of time'); continue; }
   try { out.push(words, ...(await search(words))); } catch (error) { out.push(words, `  failed: ${error.message}`); }
   await wait(2);
 }

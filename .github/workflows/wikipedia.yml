@@ -31,6 +31,8 @@ jobs:
           node-version: 22
       - run: node tools/wikipedia.mjs
       - run: node tools/find-photos.mjs
+        if: github.ref_name != 'main'
+        continue-on-error: true
       - name: Save
         run: |
           git config user.name "Mindmap Wikipedia job"

@@ -13,7 +13,7 @@ export default function glow(box) {
   $('#go').onclick = () => { cells = cells.flatMap((c) => [c, cell(Math.min(1, Math.max(0, c.x + (Math.random() - 0.5) * 0.2)), Math.min(1, Math.max(0, c.y + (Math.random() - 0.5) * 0.2)))]); tell(); };
   $('#out').onclick = () => { start(); tell(); }; start(); tell();
   return loop($('#c'), (dt, t) => {
-    let g; [g, w, h] = pen($('#c')); level += (Math.min(1, cells.length / 120) - level) * Math.min(1, dt * 1.5);
+    let g; [g, w, h] = pen($('#c')); level += (Math.min(1, cells.length / 120) - level) * Math.min(1, dt * 3);
     const before = light > 0.5; light += ((level > ENOUGH ? 1 : 0) - light) * Math.min(1, dt * 2); if (light > 0.5 !== before) tell();
     g.fillStyle = '#071019'; g.beginPath(); g.roundRect(0, 0, w, h, 14); g.fill();
     if (light > 0.02) { const m = g.createRadialGradient(w / 2, h / 2, 10, w / 2, h / 2, w * 0.7); m.addColorStop(0, `rgba(70,220,235,${0.34 * light})`); m.addColorStop(1, 'rgba(70,220,235,0)'); g.fillStyle = m; g.fillRect(0, 0, w, h); }

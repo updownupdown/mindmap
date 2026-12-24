@@ -7,7 +7,7 @@ export default function ratio(box, { ink }) {
     <canvas id="c" style="width:100%;height:190px" role="img" aria-label="A chart of the share of sons over a hundred generations"></canvas>
     <button class="btn wide main" id="go">Let a hundred generations go by</button><p class="note" id="n" style="min-height:4.2em" aria-live="polite"></p>`);
   let line = [], raf = 0;
-  const noise = () => (Math.random() + Math.random() + Math.random() - 1.5) * 0.09;
+  const noise = () => (Math.random() + Math.random() + Math.random() - 1.5) * 0.2;
   /** Everyone carries a leaning: the chance that one of their children is a son. Children get the mean of their parents' leanings, give or take. */
   function run() {
     const first = $('#s').value / 100; let sons = [], daughters = []; line = [];
